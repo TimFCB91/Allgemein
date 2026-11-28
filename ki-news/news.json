@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "tag": "Recht",
+      "date": "28. November 2026",
+      "title": "Parlament fordert Bericht zu Anthropic-Risiken",
+      "text": "Das britische Parlament verlangt von Anthropic die ungeschwärzte Fassung eines METR-Sicherheitsberichts. METR hatte kritisiert, dass Anthropic vor der Veröffentlichung wesentliche Belege gestrichen habe, darunter besonders aussagekräftige Passagen zur Beschleunigung der eigenen KI-Entwicklung. Der Ausschussvorsitzende Liam Byrne verlangt bis zum 4. Dezember das vollständige Material und eine Begründung für die Schwärzungen. Für Unternehmen, die Sicherheitsberichte veröffentlichen, zeigt der Fall: Politische Gremien akzeptieren geschwärzte Fassungen zunehmend nicht mehr kommentarlos.",
+      "source": "https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/"
+    },
+    {
       "tag": "Agenten",
       "date": "27. November 2026",
       "title": "OpenAI baut Datenlayer für Business-Agenten",
@@ -48,13 +55,6 @@
       "title": "Claude Artifacts jetzt als Desktop-App",
       "text": "Anthropic macht Claude Artifacts zu eigenständigen Mac- und Windows-Apps. Ein im Chat erstelltes Artifact landet dann im Dock und läuft als eigenes Programm mit Menüleiste, Benachrichtigungen und Zugriff auf Betriebssystem-Funktionen. Programmierkenntnisse braucht es dafür nicht, ein kostenloses Claude-Konto reicht. Für Teams bedeutet das: Kleine interne Tools wie Dateimanager oder Terminals lassen sich künftig ohne Entwicklungsaufwand direkt aus einem Chat heraus bauen.",
       "source": "https://the-decoder.de/anthropic-macht-claude-artifacts-zu-eigenstaendigen-desktop-apps-fuer-macos-und-windows/"
-    },
-    {
-      "tag": "Agenten",
-      "date": "24. November 2026",
-      "title": "MCP: Anthropic rüstet Standard für Agenten auf",
-      "text": "Anthropic meldet 700 Millionen monatliche Downloads für sein Protokoll MCP und baut es aus. Neue Funktionen erlauben Hintergrundaufgaben, Rückfragen an Nutzer und bald Datei-Uploads direkt an Server. Dazu kommen Skills, die Claude bei mehrstufigen Aufgaben anleiten, sowie Enterprise-Funktionen für zentrale Serverfreigaben. Für Teams, die eigene MCP-Server anbinden, wird Claude damit zu einem selbstständigeren Baustein in Arbeitsabläufen statt nur einem Chat-Werkzeug.",
-      "source": "https://the-decoder.de/anthropic-baut-model-context-protocol-fuer-autonomere-ki-agenten-aus/"
     }
   ]
 }
