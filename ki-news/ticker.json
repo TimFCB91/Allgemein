@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "title": "Anthropic weist Sabotage-Vorwürfe zurück"
+    },
+    {
       "tag": "Recht",
       "title": "Parlament fordert Bericht zu Anthropic-Risiken"
     },
@@ -27,10 +31,6 @@
     {
       "tag": "Markt",
       "title": "Anthropic-Bericht: KI scheitert an Strukturen"
-    },
-    {
-      "tag": "Tools",
-      "title": "Claude Artifacts jetzt als Desktop-App"
     }
   ]
 }
