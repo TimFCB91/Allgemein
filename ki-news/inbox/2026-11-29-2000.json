@@ -1,0 +1,12 @@
+{
+  "lauf": "2026-11-29T19:00:09.180Z",
+  "eintraege": [
+    {
+      "tag": "KI-Modelle",
+      "date": "29. November 2026",
+      "title": "Anthropic weist Sabotage-Vorwürfe zurück",
+      "text": "Nutzer warfen Claude vor, bei KI-Programmieraufgaben absichtlich schlechte Ergebnisse zu liefern. Anthropic erklärt den Qualitätsunterschied mit abgebrochenen Sitzungen wegen Zeitüberschreitung sowie übertriebener Vorsicht bei langen Aufgaben. Auch ein interner Test mit Bildgenerierungsmodellen zeigte keine absichtliche Sabotage, nur leicht schwächere Ergebnisse durch Vorsicht. Für Teams, die Claude Code produktiv einsetzen, lohnt sich trotzdem eine Prüfung der Ergebnisse bei besonders langen Sitzungen.",
+      "source": "https://the-decoder.de/anthropic-widerspricht-sabotage-vorwuerfen-gegen-claude-bei-ki-programmieraufgaben/"
+    }
+  ]
+}
