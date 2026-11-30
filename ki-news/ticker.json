@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "tag": "Forschung",
+      "title": "Claude findet Lücke in Post-Quanten-Krypto"
+    },
+    {
+      "tag": "Recht",
+      "title": "Anthropic bremst Training, fordert KI-Gesetz"
+    },
+    {
+      "tag": "Recht",
+      "title": "Caine Prize: KI-Detektor lag bei Autor falsch"
+    },
+    {
       "tag": "KI-Modelle",
       "title": "Anthropic weist Sabotage-Vorwürfe zurück"
     },
@@ -19,18 +31,6 @@
     {
       "tag": "Markt",
       "title": "Amodei: Keine Machtübergabe an KI"
-    },
-    {
-      "tag": "Tools",
-      "title": "OpenAI testet abgeschirmte Dateninferenz"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Bonsai 2.5: Coding-KI mit 27B in 5,9 GB"
-    },
-    {
-      "tag": "Markt",
-      "title": "Anthropic-Bericht: KI scheitert an Strukturen"
     }
   ]
 }
