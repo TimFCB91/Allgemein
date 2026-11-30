@@ -1,0 +1,26 @@
+{
+  "lauf": "2026-11-30T19:00:20.813Z",
+  "eintraege": [
+    {
+      "tag": "Forschung",
+      "date": "30. November 2026",
+      "title": "Claude findet Lücke in Post-Quanten-Krypto",
+      "text": "Anthropic will laut Kryptografie-Forscher Nadim Kobeissi ein Ergebnis veröffentlichen, das Claude per Prompting selbst entdeckt haben soll. Betroffen sind gitterbasierte Verfahren wie ML-KEM, Falcon und ML-DSA, die RSA langfristig ersetzen und vor Quantencomputern schützen sollen. Laut Sicherheitsforscher Jack Cable sind diese Verfahren gegen einen Angreifer mit Quantencomputer verwundbar, heutige Systeme bleiben aber vorerst sicher, da solche Rechner noch nicht existieren. Für Unternehmen heißt das: Langfristige Verschlüsselungsstrategien sollten diese Forschung im Blick behalten, akuter Handlungsbedarf besteht derzeit nicht.",
+      "source": "https://the-decoder.de/claude-soll-laut-kryptografie-forscher-eigenstaendig-schwachstelle-in-gitterbasierten-verschluesselungsverfahren-entdeckt-haben/"
+    },
+    {
+      "tag": "Recht",
+      "date": "30. November 2026",
+      "title": "Anthropic bremst Training, fordert KI-Gesetz",
+      "text": "Anthropic verschiebt das Training seines nächsten Spitzenmodells um mindestens sechs Wochen und verlagert über hundert Fachkräfte in Sicherheitsteams. Neue Modelle dürfen 14 Tage lang nicht zur eigenen Weiterentwicklung genutzt werden. CEO Dario Amodei fordert zusätzlich ein verbindliches Gesetz mit Mindeststandards für Entwicklungstempo und Sicherheitsprüfungen, da freiwillige Zusagen allein nicht ausreichten. Für Unternehmen, die auf Spitzenmodelle setzen, zeigt das: Regulierung kommt wahrscheinlich, Planungssicherheit sollte das berücksichtigen.",
+      "source": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/"
+    },
+    {
+      "tag": "Recht",
+      "date": "30. November 2026",
+      "title": "Caine Prize: KI-Detektor lag bei Autor falsch",
+      "text": "Der Autor Simbarashe Kundizeza gewann den Caine Prize, wurde dann aber beschuldigt, die Geschichte per KI geschrieben zu haben, weil die Software Pangram den Text fast vollständig als KI-generiert einstufte. Das Preiskomitee prüfte stattdessen Metadaten, frühe Entwürfe und E-Mail-Verkehr und sprach den Autor frei. Kundizeza kritisiert eine Beweislastumkehr, bei der ein Scan reicht, um ein Werk infrage zu stellen, während der Autor seine Unschuld belegen muss. Für Redaktionen zeigt der Fall, dass KI-Detektoren allein kein verlässliches Urteil über Urheberschaft liefern und menschliche Prüfung weiterhin nötig ist.",
+      "source": "https://the-decoder.de/wenn-die-pruefsoftware-irrt-ausgezeichneter-autor-musste-nach-ki-verdacht-seine-unschuld-beweisen/"
+    }
+  ]
+}
