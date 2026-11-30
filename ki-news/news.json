@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "tag": "Forschung",
+      "date": "30. November 2026",
+      "title": "Claude findet Lücke in Post-Quanten-Krypto",
+      "text": "Anthropic will laut Kryptografie-Forscher Nadim Kobeissi ein Ergebnis veröffentlichen, das Claude per Prompting selbst entdeckt haben soll. Betroffen sind gitterbasierte Verfahren wie ML-KEM, Falcon und ML-DSA, die RSA langfristig ersetzen und vor Quantencomputern schützen sollen. Laut Sicherheitsforscher Jack Cable sind diese Verfahren gegen einen Angreifer mit Quantencomputer verwundbar, heutige Systeme bleiben aber vorerst sicher, da solche Rechner noch nicht existieren. Für Unternehmen heißt das: Langfristige Verschlüsselungsstrategien sollten diese Forschung im Blick behalten, akuter Handlungsbedarf besteht derzeit nicht.",
+      "source": "https://the-decoder.de/claude-soll-laut-kryptografie-forscher-eigenstaendig-schwachstelle-in-gitterbasierten-verschluesselungsverfahren-entdeckt-haben/"
+    },
+    {
+      "tag": "Recht",
+      "date": "30. November 2026",
+      "title": "Anthropic bremst Training, fordert KI-Gesetz",
+      "text": "Anthropic verschiebt das Training seines nächsten Spitzenmodells um mindestens sechs Wochen und verlagert über hundert Fachkräfte in Sicherheitsteams. Neue Modelle dürfen 14 Tage lang nicht zur eigenen Weiterentwicklung genutzt werden. CEO Dario Amodei fordert zusätzlich ein verbindliches Gesetz mit Mindeststandards für Entwicklungstempo und Sicherheitsprüfungen, da freiwillige Zusagen allein nicht ausreichten. Für Unternehmen, die auf Spitzenmodelle setzen, zeigt das: Regulierung kommt wahrscheinlich, Planungssicherheit sollte das berücksichtigen.",
+      "source": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/"
+    },
+    {
+      "tag": "Recht",
+      "date": "30. November 2026",
+      "title": "Caine Prize: KI-Detektor lag bei Autor falsch",
+      "text": "Der Autor Simbarashe Kundizeza gewann den Caine Prize, wurde dann aber beschuldigt, die Geschichte per KI geschrieben zu haben, weil die Software Pangram den Text fast vollständig als KI-generiert einstufte. Das Preiskomitee prüfte stattdessen Metadaten, frühe Entwürfe und E-Mail-Verkehr und sprach den Autor frei. Kundizeza kritisiert eine Beweislastumkehr, bei der ein Scan reicht, um ein Werk infrage zu stellen, während der Autor seine Unschuld belegen muss. Für Redaktionen zeigt der Fall, dass KI-Detektoren allein kein verlässliches Urteil über Urheberschaft liefern und menschliche Prüfung weiterhin nötig ist.",
+      "source": "https://the-decoder.de/wenn-die-pruefsoftware-irrt-ausgezeichneter-autor-musste-nach-ki-verdacht-seine-unschuld-beweisen/"
+    },
+    {
       "tag": "KI-Modelle",
       "date": "29. November 2026",
       "title": "Anthropic weist Sabotage-Vorwürfe zurück",
@@ -34,27 +55,6 @@
       "title": "Amodei: Keine Machtübergabe an KI",
       "text": "Anthropic-Chef Dario Amodei weist einen Bericht zurück, wonach bei Anthropic Konsens herrsche, die Menschheit solle Autorität an superintelligente Systeme abgeben. Er betont, politische Entscheidungen müssten in menschlicher Hand bleiben und demokratische Prozesse KI steuern. Automatisierung einzelner Aufgaben wie Autofahren oder Softwareentwicklung hält er für sinnvoll, eine Übergabe politischer Steuerung an KI lehnt er ab. Als Beleg nennt er die Weigerung von Anthropic, Modelle für autonome Waffen an das Pentagon freizugeben.",
       "source": "https://the-decoder.de/anthropic-ceo-amodei-wehrt-sich-gegen-vorwurf-der-machtuebergabe-an-ki/"
-    },
-    {
-      "tag": "Tools",
-      "date": "25. November 2026",
-      "title": "OpenAI testet abgeschirmte Dateninferenz",
-      "text": "OpenAI testet mit ersten Firmenkunden Private Inference. Anfragen laufen auf abgeschirmter Hardware, deren Schutz überprüfbar sein soll, OpenAI selbst bekommt die Daten nicht zu sehen. Ein zusätzliches System soll trotzdem automatisiert nach Missbrauch suchen, verdächtige Inhalte bleiben dabei verschlüsselt und nur für ein gesondertes Prüfsystem lesbar. Für Unternehmen mit sensiblen Daten senkt das eine wichtige Hürde beim Einsatz starker Modelle.",
-      "source": "https://the-decoder.de/openai-will-firmendaten-mit-private-inference-vor-sich-selbst-verstecken/"
-    },
-    {
-      "tag": "KI-Modelle",
-      "date": "25. November 2026",
-      "title": "Bonsai 2.5: Coding-KI mit 27B in 5,9 GB",
-      "text": "PrismML komprimiert sein 27-Milliarden-Parameter-Modell per ternärer Quantisierung auf 5,9 GB, statt der üblichen 54 GB bei voller Genauigkeit. Bei agentischen Aufgaben mit vielen Tool-Aufrufen arbeitet die neue Version deutlich zuverlässiger als der Vorgänger und kommt nah an das große Basismodell Qwen3.8-27B heran. Die Gewichte sind offen lizenziert und laufen auf gängiger Consumer-Hardware bis hin zum iPhone. Für Teams mit begrenztem Budget wird dadurch leistungsfähiges Coding-Tooling auch ohne teure Server-Infrastruktur nutzbar.",
-      "source": "https://the-decoder.de/prismml-packt-ein-agentisches-coding-modell-mit-27-milliarden-parametern-in-59-gb/"
-    },
-    {
-      "tag": "Markt",
-      "date": "25. November 2026",
-      "title": "Anthropic-Bericht: KI scheitert an Strukturen",
-      "text": "Anthropic hat für einen neuen Bericht 66 Interviews in 58 US-Unternehmen geführt. Ergebnis: Fast jede fünfte KI-Anwendung bringt bisher keinen geschäftlichen Nutzen, weil Prüfaufwand, Widerstand der Belegschaft und fehlende IT-Infrastruktur die Vorteile auffressen. Größtes Problem ist nicht die Technik, sondern dass neue Werkzeuge in alte Abläufe gepresst werden. Für Unternehmen heißt das: Ohne Anpassung von Rollen und Prozessen bleibt der Produktivitätsgewinn aus.",
-      "source": "https://the-decoder.de/neuer-anthropic-bericht-zeigt-den-ganzen-schmerz-der-ki-adaption-in-unternehmen/"
     }
   ]
 }
