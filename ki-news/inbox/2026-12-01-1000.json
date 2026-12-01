@@ -1,0 +1,33 @@
+{
+  "lauf": "2026-12-01T09:00:26.184Z",
+  "eintraege": [
+    {
+      "tag": "Agenten",
+      "date": "01. Dezember 2026",
+      "title": "n8n baut eigenen Agenten für Nutzerforschung",
+      "text": "n8n hat mit dem eigenen Tool Darwin einen Agenten gebaut, der Interviews, Support-Tickets, Slack, Forum und Sales-Calls durchsucht und Antworten mit Quellenangabe liefert. Das Team konnte so die Zahl befragter Nutzer vervierfachen und neue Mitarbeiter schneller einarbeiten, weil Wissen nicht mehr in einzelnen Köpfen sitzt. Für Teams, die verteiltes Praxiswissen sammeln müssen, zeigt das Beispiel: Ein selbst gebauter Such-Agent auf Basis eigener Daten kann externe Insight-Tools ersetzen und Silos auflösen.",
+      "source": "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "01. Dezember 2026",
+      "title": "Podcast: Wenn Agenten Schritte selbst wählen",
+      "text": "Eine neue Folge von Schere. Stein. KI. diskutiert den Unterschied zwischen geplanter Automatisierung und Agenten, die nur ein Ziel bekommen und den Weg dorthin selbst festlegen. Die Runde fragt, welche Regeln dabei noch greifen und wann ein Mensch das Ergebnis prüfen muss. Für Teams, die Prompts seit Monaten unverändert laufen lassen, ist das ein Anstoß, genau diese Routinen noch einmal zu hinterfragen.",
+      "source": "https://the-decoder.de/die-automatisierung-automatisieren-schere-stein-ki/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "01. Dezember 2026",
+      "title": "Webinar zeigt Kontrolle bei KI-Agenten",
+      "text": "Heise KI PRO bietet am 3. Dezember ein Webinar zu agentischen Workflows an. Thema sind Auslöser, Berechtigungen und Abbruchregeln, damit Agenten Aufgaben selbstständig erledigen, aber unter menschlicher Aufsicht bleiben. Zielgruppe sind Fach- und Führungskräfte, die bereits generative KI nutzen und wiederkehrende Aufgaben automatisieren wollen. Für Unternehmen zeigt das: Ohne klare Freigabepunkte und Verantwortlichkeiten bleibt Agenten-Automatisierung ein Risiko statt einer Entlastung.",
+      "source": "https://the-decoder.de/webinar-ki-agenten-aufgaben-automatisieren-und-die-kontrolle-behalten/"
+    },
+    {
+      "tag": "Markt",
+      "date": "01. Dezember 2026",
+      "title": "OpenAI fordert Regeln für Superintelligenz",
+      "text": "OpenAI schlägt gemeinsame Grenzen für die Entwicklung superintelligenter KI vor. Fortschritte über bestimmte Fähigkeitsschwellen sollen künftig Sicherheitsnachweise erfordern, als Maßstab dient unter anderem ein Modell-IQ-Test. Das Unternehmen betont, man wolle lieber keine Superintelligenz bauen als eine, die dem Menschen die Kontrolle entzieht. Ähnlich äußerte sich zuvor Anthropic-Chef Dario Amodei, der das Training neuer Modelle verzögern will, einen kompletten Entwicklungsstopp aber ablehnt. Für Unternehmen zeigt das: Sicherheitsfragen werden zum Wettbewerbsthema, nicht nur zur Nebensache.",
+      "source": "https://the-decoder.de/openai-will-lieber-keine-superintelligenz-als-eine-die-der-menschheit-die-kontrolle-nimmt/"
+    }
+  ]
+}
