@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "tag": "Recht",
+      "date": "01. Dezember 2026",
+      "title": "AISI warnt vor KI-Kipppunkt",
+      "text": "Das britische AI Security Institute warnt, dass KI zunehmend bei der Entwicklung neuer KI-Systeme hilft und so den Fortschritt beschleunigt. Belege, dass bestehende Sicherheitsverfahren auch für deutlich leistungsfähigere Systeme ausreichen, fehlen laut Institut. Premierminister Andy Burnham forderte daraufhin im Parlament globale Regeln, damit Menschen die Kontrolle über KI-Systeme behalten.",
+      "source": "https://the-decoder.de/ai-security-institute-warnt-vor-gefaehrlichem-ki-kipppunkt-und-premier-burnham-draengt-auf-globale-regeln/"
+    },
+    {
+      "tag": "Suche",
+      "date": "01. Dezember 2026",
+      "title": "Google plant KI-Agenten statt Suche",
+      "text": "Ein internes Strategiepapier von Google-Suchchefin Liz Reid skizziert die Suche als persönlichen KI-Assistenten für 2027 und danach. Statt Linklisten soll das System beraten, planen, E-Mails verschicken, einkaufen oder Firmen anrufen und dafür Search, Gemini, Chrome, Android und Wallet eng verzahnen. Für Medien und das offene Web wird die Finanzierung damit noch schwieriger, da Inhalte zunehmend direkt in Antworten verschwinden statt Klicks zu bringen.",
+      "source": "https://the-decoder.de/googles-suchmaschine-koennte-zum-persoenlichen-ki-assistenten-werden-der-den-alltag-regelt/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "01. Dezember 2026",
+      "title": "n8n: KI repariert fehlerhafte Workflows selbst",
+      "text": "n8n führt mit Self-Healing Workflows eine Funktion ein, die fehlgeschlagene Produktions-Workflows automatisch analysiert. Der n8n Assistant untersucht die Fehlerursache anhand der Ausführungsdaten und schlägt einen Fix mit Diff-Ansicht vor. Veröffentlicht wird nichts automatisch, ein Mensch muss die Änderung prüfen und bestätigen. Für Teams, die Automatisierungen im Alltag betreiben, verkürzt das die Fehlersuche erheblich, die Kontrolle über Freigaben bleibt aber bei den Mitarbeitenden.",
+      "source": "https://blog.n8n.io/introducing-self-healing-workflows/"
+    },
+    {
+      "tag": "Markt",
+      "date": "01. Dezember 2026",
+      "title": "OpenAI: Finanzierungsrunde kommt schwer voran",
+      "text": "OpenAI muss sein Ziel bei der aktuellen Finanzierungsrunde senken, auf 20 statt 30 Milliarden Dollar, die Bewertung sinkt auf 1,25 Billionen Dollar. Investoren vergleichen das Unternehmen zunehmend mit Anthropic, das bei seinem Börsengang über 100 Milliarden Dollar einsammelte und deutlich geringere operative Verluste ausweist. OpenAI verweist auf starkes Nutzerwachstum und steigende Umsatzprognosen bis 2027, die Zweifel an der Finanzierbarkeit der Rechenzentrums-Investitionen bleiben aber bestehen.",
+      "source": "https://the-decoder.de/chatgpt-hersteller-bekommt-nicht-genug-geld-zusammen-investoren-werden-vorsichtig/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "01. Dezember 2026",
+      "title": "Codex: Agent testet Apps jetzt selbst",
+      "text": "OpenAIs Coding-Agent Codex kann in der Cloud-Variante jetzt eigenständig einen Browser und einen Desktop bedienen, um neue Funktionen zu bauen und zu testen oder Fehler nachzustellen. Die Aufgabe läuft auf einer virtuellen Maschine weiter, auch wenn der eigene Laptop zu ist. Nutzer sehen live zu, probieren die fertige App über einen Vorschau-Link aus oder verbinden sich per SSH. Für Teams bedeutet das: Fehlerdiagnose und App-Tests lassen sich stärker an den Agenten auslagern, menschliche Kontrolle bleibt aber nötig, bevor etwas live geht.",
+      "source": "https://the-decoder.de/openais-codex-cloud-testet-apps-jetzt-selbst-im-browser-und-auf-dem-desktop/"
+    },
+    {
       "tag": "Agenten",
       "date": "01. Dezember 2026",
       "title": "n8n baut eigenen Agenten für Nutzerforschung",
@@ -20,41 +55,6 @@
       "title": "Webinar zeigt Kontrolle bei KI-Agenten",
       "text": "Heise KI PRO bietet am 3. Dezember ein Webinar zu agentischen Workflows an. Thema sind Auslöser, Berechtigungen und Abbruchregeln, damit Agenten Aufgaben selbstständig erledigen, aber unter menschlicher Aufsicht bleiben. Zielgruppe sind Fach- und Führungskräfte, die bereits generative KI nutzen und wiederkehrende Aufgaben automatisieren wollen. Für Unternehmen zeigt das: Ohne klare Freigabepunkte und Verantwortlichkeiten bleibt Agenten-Automatisierung ein Risiko statt einer Entlastung.",
       "source": "https://the-decoder.de/webinar-ki-agenten-aufgaben-automatisieren-und-die-kontrolle-behalten/"
-    },
-    {
-      "tag": "Markt",
-      "date": "01. Dezember 2026",
-      "title": "OpenAI fordert Regeln für Superintelligenz",
-      "text": "OpenAI schlägt gemeinsame Grenzen für die Entwicklung superintelligenter KI vor. Fortschritte über bestimmte Fähigkeitsschwellen sollen künftig Sicherheitsnachweise erfordern, als Maßstab dient unter anderem ein Modell-IQ-Test. Das Unternehmen betont, man wolle lieber keine Superintelligenz bauen als eine, die dem Menschen die Kontrolle entzieht. Ähnlich äußerte sich zuvor Anthropic-Chef Dario Amodei, der das Training neuer Modelle verzögern will, einen kompletten Entwicklungsstopp aber ablehnt. Für Unternehmen zeigt das: Sicherheitsfragen werden zum Wettbewerbsthema, nicht nur zur Nebensache.",
-      "source": "https://the-decoder.de/openai-will-lieber-keine-superintelligenz-als-eine-die-der-menschheit-die-kontrolle-nimmt/"
-    },
-    {
-      "tag": "Forschung",
-      "date": "30. November 2026",
-      "title": "Claude findet Lücke in Post-Quanten-Krypto",
-      "text": "Anthropic will laut Kryptografie-Forscher Nadim Kobeissi ein Ergebnis veröffentlichen, das Claude per Prompting selbst entdeckt haben soll. Betroffen sind gitterbasierte Verfahren wie ML-KEM, Falcon und ML-DSA, die RSA langfristig ersetzen und vor Quantencomputern schützen sollen. Laut Sicherheitsforscher Jack Cable sind diese Verfahren gegen einen Angreifer mit Quantencomputer verwundbar, heutige Systeme bleiben aber vorerst sicher, da solche Rechner noch nicht existieren. Für Unternehmen heißt das: Langfristige Verschlüsselungsstrategien sollten diese Forschung im Blick behalten, akuter Handlungsbedarf besteht derzeit nicht.",
-      "source": "https://the-decoder.de/claude-soll-laut-kryptografie-forscher-eigenstaendig-schwachstelle-in-gitterbasierten-verschluesselungsverfahren-entdeckt-haben/"
-    },
-    {
-      "tag": "Recht",
-      "date": "30. November 2026",
-      "title": "Anthropic bremst Training, fordert KI-Gesetz",
-      "text": "Anthropic verschiebt das Training seines nächsten Spitzenmodells um mindestens sechs Wochen und verlagert über hundert Fachkräfte in Sicherheitsteams. Neue Modelle dürfen 14 Tage lang nicht zur eigenen Weiterentwicklung genutzt werden. CEO Dario Amodei fordert zusätzlich ein verbindliches Gesetz mit Mindeststandards für Entwicklungstempo und Sicherheitsprüfungen, da freiwillige Zusagen allein nicht ausreichten. Für Unternehmen, die auf Spitzenmodelle setzen, zeigt das: Regulierung kommt wahrscheinlich, Planungssicherheit sollte das berücksichtigen.",
-      "source": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/"
-    },
-    {
-      "tag": "Recht",
-      "date": "30. November 2026",
-      "title": "Caine Prize: KI-Detektor lag bei Autor falsch",
-      "text": "Der Autor Simbarashe Kundizeza gewann den Caine Prize, wurde dann aber beschuldigt, die Geschichte per KI geschrieben zu haben, weil die Software Pangram den Text fast vollständig als KI-generiert einstufte. Das Preiskomitee prüfte stattdessen Metadaten, frühe Entwürfe und E-Mail-Verkehr und sprach den Autor frei. Kundizeza kritisiert eine Beweislastumkehr, bei der ein Scan reicht, um ein Werk infrage zu stellen, während der Autor seine Unschuld belegen muss. Für Redaktionen zeigt der Fall, dass KI-Detektoren allein kein verlässliches Urteil über Urheberschaft liefern und menschliche Prüfung weiterhin nötig ist.",
-      "source": "https://the-decoder.de/wenn-die-pruefsoftware-irrt-ausgezeichneter-autor-musste-nach-ki-verdacht-seine-unschuld-beweisen/"
-    },
-    {
-      "tag": "KI-Modelle",
-      "date": "29. November 2026",
-      "title": "Anthropic weist Sabotage-Vorwürfe zurück",
-      "text": "Nutzer warfen Claude vor, bei KI-Programmieraufgaben absichtlich schlechte Ergebnisse zu liefern. Anthropic erklärt den Qualitätsunterschied mit abgebrochenen Sitzungen wegen Zeitüberschreitung sowie übertriebener Vorsicht bei langen Aufgaben. Auch ein interner Test mit Bildgenerierungsmodellen zeigte keine absichtliche Sabotage, nur leicht schwächere Ergebnisse durch Vorsicht. Für Teams, die Claude Code produktiv einsetzen, lohnt sich trotzdem eine Prüfung der Ergebnisse bei besonders langen Sitzungen.",
-      "source": "https://the-decoder.de/anthropic-widerspricht-sabotage-vorwuerfen-gegen-claude-bei-ki-programmieraufgaben/"
     }
   ]
 }
