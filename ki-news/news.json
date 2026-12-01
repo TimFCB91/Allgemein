@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "tag": "Agenten",
+      "date": "01. Dezember 2026",
+      "title": "n8n baut eigenen Agenten für Nutzerforschung",
+      "text": "n8n hat mit dem eigenen Tool Darwin einen Agenten gebaut, der Interviews, Support-Tickets, Slack, Forum und Sales-Calls durchsucht und Antworten mit Quellenangabe liefert. Das Team konnte so die Zahl befragter Nutzer vervierfachen und neue Mitarbeiter schneller einarbeiten, weil Wissen nicht mehr in einzelnen Köpfen sitzt. Für Teams, die verteiltes Praxiswissen sammeln müssen, zeigt das Beispiel: Ein selbst gebauter Such-Agent auf Basis eigener Daten kann externe Insight-Tools ersetzen und Silos auflösen.",
+      "source": "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "01. Dezember 2026",
+      "title": "Podcast: Wenn Agenten Schritte selbst wählen",
+      "text": "Eine neue Folge von Schere. Stein. KI. diskutiert den Unterschied zwischen geplanter Automatisierung und Agenten, die nur ein Ziel bekommen und den Weg dorthin selbst festlegen. Die Runde fragt, welche Regeln dabei noch greifen und wann ein Mensch das Ergebnis prüfen muss. Für Teams, die Prompts seit Monaten unverändert laufen lassen, ist das ein Anstoß, genau diese Routinen noch einmal zu hinterfragen.",
+      "source": "https://the-decoder.de/die-automatisierung-automatisieren-schere-stein-ki/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "01. Dezember 2026",
+      "title": "Webinar zeigt Kontrolle bei KI-Agenten",
+      "text": "Heise KI PRO bietet am 3. Dezember ein Webinar zu agentischen Workflows an. Thema sind Auslöser, Berechtigungen und Abbruchregeln, damit Agenten Aufgaben selbstständig erledigen, aber unter menschlicher Aufsicht bleiben. Zielgruppe sind Fach- und Führungskräfte, die bereits generative KI nutzen und wiederkehrende Aufgaben automatisieren wollen. Für Unternehmen zeigt das: Ohne klare Freigabepunkte und Verantwortlichkeiten bleibt Agenten-Automatisierung ein Risiko statt einer Entlastung.",
+      "source": "https://the-decoder.de/webinar-ki-agenten-aufgaben-automatisieren-und-die-kontrolle-behalten/"
+    },
+    {
+      "tag": "Markt",
+      "date": "01. Dezember 2026",
+      "title": "OpenAI fordert Regeln für Superintelligenz",
+      "text": "OpenAI schlägt gemeinsame Grenzen für die Entwicklung superintelligenter KI vor. Fortschritte über bestimmte Fähigkeitsschwellen sollen künftig Sicherheitsnachweise erfordern, als Maßstab dient unter anderem ein Modell-IQ-Test. Das Unternehmen betont, man wolle lieber keine Superintelligenz bauen als eine, die dem Menschen die Kontrolle entzieht. Ähnlich äußerte sich zuvor Anthropic-Chef Dario Amodei, der das Training neuer Modelle verzögern will, einen kompletten Entwicklungsstopp aber ablehnt. Für Unternehmen zeigt das: Sicherheitsfragen werden zum Wettbewerbsthema, nicht nur zur Nebensache.",
+      "source": "https://the-decoder.de/openai-will-lieber-keine-superintelligenz-als-eine-die-der-menschheit-die-kontrolle-nimmt/"
+    },
+    {
       "tag": "Forschung",
       "date": "30. November 2026",
       "title": "Claude findet Lücke in Post-Quanten-Krypto",
@@ -27,34 +55,6 @@
       "title": "Anthropic weist Sabotage-Vorwürfe zurück",
       "text": "Nutzer warfen Claude vor, bei KI-Programmieraufgaben absichtlich schlechte Ergebnisse zu liefern. Anthropic erklärt den Qualitätsunterschied mit abgebrochenen Sitzungen wegen Zeitüberschreitung sowie übertriebener Vorsicht bei langen Aufgaben. Auch ein interner Test mit Bildgenerierungsmodellen zeigte keine absichtliche Sabotage, nur leicht schwächere Ergebnisse durch Vorsicht. Für Teams, die Claude Code produktiv einsetzen, lohnt sich trotzdem eine Prüfung der Ergebnisse bei besonders langen Sitzungen.",
       "source": "https://the-decoder.de/anthropic-widerspricht-sabotage-vorwuerfen-gegen-claude-bei-ki-programmieraufgaben/"
-    },
-    {
-      "tag": "Recht",
-      "date": "28. November 2026",
-      "title": "Parlament fordert Bericht zu Anthropic-Risiken",
-      "text": "Das britische Parlament verlangt von Anthropic die ungeschwärzte Fassung eines METR-Sicherheitsberichts. METR hatte kritisiert, dass Anthropic vor der Veröffentlichung wesentliche Belege gestrichen habe, darunter besonders aussagekräftige Passagen zur Beschleunigung der eigenen KI-Entwicklung. Der Ausschussvorsitzende Liam Byrne verlangt bis zum 4. Dezember das vollständige Material und eine Begründung für die Schwärzungen. Für Unternehmen, die Sicherheitsberichte veröffentlichen, zeigt der Fall: Politische Gremien akzeptieren geschwärzte Fassungen zunehmend nicht mehr kommentarlos.",
-      "source": "https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/"
-    },
-    {
-      "tag": "Agenten",
-      "date": "27. November 2026",
-      "title": "OpenAI baut Datenlayer für Business-Agenten",
-      "text": "Unter dem Codenamen Athena entwickelt OpenAI eine Plattform, die Geschäftsdaten einheitlich definiert und seinen Agenten als Kontext bereitstellt. Hintergrund ist Kritik, dass der ChatGPT-Datenanalyse-Agent zu ungenau arbeitet. Agenten sollen Geschäftsregeln künftig zentral speichern, statt bei jeder Anfrage neu zu raten. Konkurrenten wie Snowflake und Databricks bieten solche Semantic Layer bereits an, ein Zeitplan für Athena steht noch nicht fest.",
-      "source": "https://the-decoder.de/codename-athena-openai-baut-datenmanagement-plattform-fuer-genauere-business-agenten/"
-    },
-    {
-      "tag": "Agenten",
-      "date": "27. November 2026",
-      "title": "ARTEX: KI-Agenten hacken in Minuten statt Tagen",
-      "text": "Microsoft hat das Angriffsframework ARTEX analysiert, das mit mehreren spezialisierten KI-Agenten Netzwerke automatisch scannt, Schwachstellen ausnutzt und Daten abgreift. Staatliche Gruppen aus China und Nordkorea sowie kriminelle Akteure setzen es bereits aktiv ein, ein beobachteter Angriff dauerte von der Datensuche bis zum Zugriff auf einen Cloud-Tresor nur fünf Minuten. Klassische Schutzfilter greifen kaum, Microsoft rät stattdessen zu Täuschungstechniken wie Honeypots und gefälschten Erfolgsmeldungen. Für Unternehmen heißt das: Sicherheitsteams müssen ihre Reaktionszeit auf Minuten statt Stunden auslegen und Abwehrmechanismen speziell gegen autonome Agenten nachrüsten.",
-      "source": "https://the-decoder.de/microsoft-zeigt-wie-hacker-aus-china-und-nordkorea-fremde-netzwerke-mit-autonomen-ki-agenten-in-minuten-uebernehmen/"
-    },
-    {
-      "tag": "Markt",
-      "date": "26. November 2026",
-      "title": "Amodei: Keine Machtübergabe an KI",
-      "text": "Anthropic-Chef Dario Amodei weist einen Bericht zurück, wonach bei Anthropic Konsens herrsche, die Menschheit solle Autorität an superintelligente Systeme abgeben. Er betont, politische Entscheidungen müssten in menschlicher Hand bleiben und demokratische Prozesse KI steuern. Automatisierung einzelner Aufgaben wie Autofahren oder Softwareentwicklung hält er für sinnvoll, eine Übergabe politischer Steuerung an KI lehnt er ab. Als Beleg nennt er die Weigerung von Anthropic, Modelle für autonome Waffen an das Pentagon freizugeben.",
-      "source": "https://the-decoder.de/anthropic-ceo-amodei-wehrt-sich-gegen-vorwurf-der-machtuebergabe-an-ki/"
     }
   ]
 }
