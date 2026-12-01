@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "tag": "Agenten",
+      "title": "n8n baut eigenen Agenten für Nutzerforschung"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Podcast: Wenn Agenten Schritte selbst wählen"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Webinar zeigt Kontrolle bei KI-Agenten"
+    },
+    {
+      "tag": "Markt",
+      "title": "OpenAI fordert Regeln für Superintelligenz"
+    },
+    {
       "tag": "Forschung",
       "title": "Claude findet Lücke in Post-Quanten-Krypto"
     },
@@ -15,22 +31,6 @@
     {
       "tag": "KI-Modelle",
       "title": "Anthropic weist Sabotage-Vorwürfe zurück"
-    },
-    {
-      "tag": "Recht",
-      "title": "Parlament fordert Bericht zu Anthropic-Risiken"
-    },
-    {
-      "tag": "Agenten",
-      "title": "OpenAI baut Datenlayer für Business-Agenten"
-    },
-    {
-      "tag": "Agenten",
-      "title": "ARTEX: KI-Agenten hacken in Minuten statt Tagen"
-    },
-    {
-      "tag": "Markt",
-      "title": "Amodei: Keine Machtübergabe an KI"
     }
   ]
 }
