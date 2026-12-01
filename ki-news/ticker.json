@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "tag": "Recht",
+      "title": "AISI warnt vor KI-Kipppunkt"
+    },
+    {
+      "tag": "Suche",
+      "title": "Google plant KI-Agenten statt Suche"
+    },
+    {
+      "tag": "Agenten",
+      "title": "n8n: KI repariert fehlerhafte Workflows selbst"
+    },
+    {
+      "tag": "Markt",
+      "title": "OpenAI: Finanzierungsrunde kommt schwer voran"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Codex: Agent testet Apps jetzt selbst"
+    },
+    {
       "tag": "Agenten",
       "title": "n8n baut eigenen Agenten für Nutzerforschung"
     },
@@ -11,26 +31,6 @@
     {
       "tag": "Agenten",
       "title": "Webinar zeigt Kontrolle bei KI-Agenten"
-    },
-    {
-      "tag": "Markt",
-      "title": "OpenAI fordert Regeln für Superintelligenz"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Claude findet Lücke in Post-Quanten-Krypto"
-    },
-    {
-      "tag": "Recht",
-      "title": "Anthropic bremst Training, fordert KI-Gesetz"
-    },
-    {
-      "tag": "Recht",
-      "title": "Caine Prize: KI-Detektor lag bei Autor falsch"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Anthropic weist Sabotage-Vorwürfe zurück"
     }
   ]
 }
