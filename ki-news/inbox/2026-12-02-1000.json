@@ -1,0 +1,33 @@
+{
+  "lauf": "2026-12-02T09:00:26.115Z",
+  "eintraege": [
+    {
+      "tag": "KI-Modelle",
+      "date": "02. Dezember 2026",
+      "title": "Mistral: offenes Modell für Bild- und Videosuche",
+      "text": "Mistral bringt mit Clipstral ein offenes Embedding-Modell, das Bilder, Videos und Texte in denselben Vektorraum bringt. Eine Suchanfrage kann Text, Foto oder Videoclip sein, Treffer kommen aus allen drei Formaten. Das Modell läuft auf einer einzelnen H100 oder H200 und lässt sich damit auch im eigenen Rechenzentrum betreiben. Für Unternehmen mit großen Bild- oder Videoarchiven bedeutet das: Multimodale Suche wird ohne teure Cloud-API und ohne Lizenzkosten nutzbar.",
+      "source": "https://the-decoder.de/mistral-veroeffentlicht-offenes-embedding-modell-fuer-bild-und-videosuche/"
+    },
+    {
+      "tag": "Suche",
+      "date": "02. Dezember 2026",
+      "title": "Google Search soll \"Wissens-Agent\" werden",
+      "text": "Laut einem internen Roadmap-Dokument will Google Search bis 2027 zu einem persönlichen Wissens-Agenten umbauen. Die Suche soll Nutzer über Lieblingsseiten, Abos, Apps und Interessen genau kennen und Aufgaben eigenständig erledigen, statt nur Antworten zu liefern. Auch der Discover-Feed soll stärker KI-gesteuert werden und Themen zeigen, zu denen noch niemand geschrieben hat. Für Websites und Redaktionen bedeutet das: Klassischer Suchverkehr dürfte weiter schrumpfen, weil Google Antworten und Aktionen direkt übernimmt.",
+      "source": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+    },
+    {
+      "tag": "Suche",
+      "date": "02. Dezember 2026",
+      "title": "Google zeigt mehr Daten zu KI-Suchverkehr",
+      "text": "Google erweitert die Search Console: Seitenbetreiber sehen jetzt zusätzlich zu Impressionen auch Klicks und Klickrate für AI Overviews, AI Mode und Discover. Ähnliche KI-Suchanfragen werden gruppiert, einzelne Anfragen bleiben aus Datenschutzgründen verborgen. Neue Property-Gruppen bündeln Websites und Social-Kanäle einer Marke inklusive KI-Leistungsdaten an einem Ort. Für Content-Teams wird damit erstmals sichtbar, wie viel echten Traffic KI-Suchfunktionen tatsächlich liefern, nicht nur wie oft sie Inhalte zeigen.",
+      "source": "https://the-decoder.de/google-gibt-website-betreibern-detailliertere-einblick-in-ki-generierten-suchverkehr/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "02. Dezember 2026",
+      "title": "Amazon Ergo: offenes Coding-Modell mit Haken",
+      "text": "Amazon bringt mit Ergo ein offenes Modell für Softwareentwicklung und Agenten, das bei Coding-Benchmarks unter US-Open-Weights-Modellen vorn liegt, teils knapp hinter Kimi K3.1 Pro. Es ist schneller und günstiger als die Konkurrenz, gegen aktuelle Spitzenmodelle wie Opus 5.5 oder GPT-6 Astra kommt es aber nicht an. Die Lizenz erlaubt freie kommerzielle Nutzung, wer das Modell aber als Model-as-a-Service mit hohen Einnahmen weiterverkaufen will, braucht einen separaten Vertrag mit Amazon. Für Unternehmen lohnt sich ein genauer Blick in die Lizenzbedingungen, bevor Ergo in eigene Produkte eingebaut wird.",
+      "source": "https://the-decoder.de/amazon-positioniert-neues-ki-modell-ergo-als-us-antwort-auf-chinas-offene-topmodelle/"
+    }
+  ]
+}
