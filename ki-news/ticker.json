@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "tag": "Tools",
+      "title": "n8n: Skills zentral verwalten per MCP"
+    },
+    {
+      "tag": "Recht",
+      "title": "Instagram blockt unmarkierte KI-Fakes"
+    },
+    {
+      "tag": "Tools",
+      "title": "n8n v3: stabile Version ist da"
+    },
+    {
+      "tag": "Agenten",
+      "title": "OpenAI bringt Dots nach Deutschland"
+    },
+    {
+      "tag": "Suche",
+      "title": "Google führt neue Favoriten-Funktion ein"
+    },
+    {
       "tag": "KI-Modelle",
       "title": "Mistral: offenes Modell für Bild- und Videosuche"
     },
@@ -11,26 +31,6 @@
     {
       "tag": "Suche",
       "title": "Google zeigt mehr Daten zu KI-Suchverkehr"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Amazon Ergo: offenes Coding-Modell mit Haken"
-    },
-    {
-      "tag": "Recht",
-      "title": "AISI warnt vor KI-Kipppunkt"
-    },
-    {
-      "tag": "Suche",
-      "title": "Google plant KI-Agenten statt Suche"
-    },
-    {
-      "tag": "Agenten",
-      "title": "n8n: KI repariert fehlerhafte Workflows selbst"
-    },
-    {
-      "tag": "Markt",
-      "title": "OpenAI: Finanzierungsrunde kommt schwer voran"
     }
   ]
 }
