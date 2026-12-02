@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "title": "Mistral: offenes Modell für Bild- und Videosuche"
+    },
+    {
+      "tag": "Suche",
+      "title": "Google Search soll \"Wissens-Agent\" werden"
+    },
+    {
+      "tag": "Suche",
+      "title": "Google zeigt mehr Daten zu KI-Suchverkehr"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Amazon Ergo: offenes Coding-Modell mit Haken"
+    },
+    {
       "tag": "Recht",
       "title": "AISI warnt vor KI-Kipppunkt"
     },
@@ -15,22 +31,6 @@
     {
       "tag": "Markt",
       "title": "OpenAI: Finanzierungsrunde kommt schwer voran"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Codex: Agent testet Apps jetzt selbst"
-    },
-    {
-      "tag": "Agenten",
-      "title": "n8n baut eigenen Agenten für Nutzerforschung"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Podcast: Wenn Agenten Schritte selbst wählen"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Webinar zeigt Kontrolle bei KI-Agenten"
     }
   ]
 }
