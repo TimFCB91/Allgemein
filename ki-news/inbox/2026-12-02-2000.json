@@ -1,0 +1,40 @@
+{
+  "lauf": "2026-12-02T19:00:32.120Z",
+  "eintraege": [
+    {
+      "tag": "Tools",
+      "date": "02. Dezember 2026",
+      "title": "n8n: Skills zentral verwalten per MCP",
+      "text": "n8n unterstützt jetzt in der Vorschau die Erweiterung Skills over MCP. Skills müssen dadurch nur noch einmal in n8n gepflegt werden und stehen allen verbundenen MCP-Clients automatisch zur Verfügung, statt für jedes Tool separat kopiert zu werden. Dazu kommt ein neuer Skills Hub als zentrale Anlaufstelle für Agenten-Skills. Für Teams, die mit mehreren KI-Tools arbeiten, entfällt damit das manuelle Synchronisieren von Skills bei jeder Änderung.",
+      "source": "https://blog.n8n.io/skills-over-mcp-support-in-n8n/"
+    },
+    {
+      "tag": "Recht",
+      "date": "02. Dezember 2026",
+      "title": "Instagram blockt unmarkierte KI-Fakes",
+      "text": "Meta weitet die Kennzeichnungspflicht auf fotorealistische KI-Bilder aus. Unmarkierte realistische KI-Inhalte landen nicht mehr in Empfehlungen, Creator mit wiederholten Verstößen können komplett aus Empfehlungen fliegen. Die Erkennung basiert auf C2PA- und IPTC-Signalen, funktioniert laut Meta selbst aber noch unzuverlässig. Für Creator mit KI-Content heißt das: Labels konsequent setzen, sonst sinkt die Reichweite unabhängig von der Qualität des Inhalts.",
+      "source": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+    },
+    {
+      "tag": "Tools",
+      "date": "02. Dezember 2026",
+      "title": "n8n v3: stabile Version ist da",
+      "text": "n8n hat Version 3.4.1 als ersten stabilen Release von v3 veröffentlicht, seit dem 1. Dezember ist sie Standard auf Cloud, Docker Hub und GitHub. Version 2.x bekommt nur noch Sicherheits- und Bugfixes bis Ende 2027, neue Funktionen gibt es nur noch für v3. Ein Rollback von v3 zu 2.x ist nicht möglich, ein Backup vorher ist also Pflicht. Wer alte AI-Agent-Nodes nutzt, muss die Migration manuell prüfen, da nicht alle Optionen automatisch übernommen werden.",
+      "source": "https://blog.n8n.io/n8n-v3-is-here/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "02. Dezember 2026",
+      "title": "OpenAI bringt Dots nach Deutschland",
+      "text": "OpenAI öffnet seinen proaktiven Assistenten Dots jetzt auch für Plus- und Pro-Kunden in Deutschland und der EU, bisher war das nur Business-Kunden vorbehalten. Dots laufen dauerhaft im Hintergrund, prüfen verknüpfte Konten wie E-Mail oder Kalender und melden sich nur bei relevanten Änderungen. Funktionen wie ChatGPT Wallet bleiben vorerst den USA vorbehalten. Damit zieht OpenAI an Metas Muse und Anthropics Claude Duet vorbei, die in Europa noch nicht oder nur eingeschränkt verfügbar sind.",
+      "source": "https://the-decoder.de/openai-oeffnet-ki-agenten-dots-fuer-chatgpt-plus-und-pro-in-deutschland-und-eu/"
+    },
+    {
+      "tag": "Suche",
+      "date": "02. Dezember 2026",
+      "title": "Google führt neue Favoriten-Funktion ein",
+      "text": "Google vereint Preferred Sources und Follows zu einer Funktion namens Favorites. Nutzer sehen bevorzugte Webseiten jetzt stärker in Top Stories, Discover, AI Mode und AI Overviews, markiert mit blauem Häkchen. Zusätzlich erhalten Publisher in der Search Console mehr Daten zu Klicks aus KI-Funktionen. Für Redaktionen lohnt es sich, aktiv zum Favorisieren aufzurufen, denn das beeinflusst künftig direkt die Sichtbarkeit in KI-generierten Suchergebnissen.",
+      "source": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries"
+    }
+  ]
+}
