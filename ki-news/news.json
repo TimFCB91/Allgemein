@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "date": "03. Dezember 2026",
+      "title": "Google: Gemini 4 Live mit Echtzeit-Audio",
+      "text": "Google bringt Gemini 4 Live und Gemini 4 Live Translate als schnellere Echtzeit-Audiomodelle. Erste Reaktionen kommen laut Google in 0,39 Sekunden, dreimal schneller als beim Vorgänger. Die Übersetzungsvariante startet in über 70 Sprachen in unter zwei Sekunden und soll vor allem bei unterschiedlichem Satzbau genauer sein. Die Preise bleiben gegenüber den Vorgängermodellen unverändert.",
+      "source": "https://the-decoder.de/google-bringt-mit-gemini-4-live-und-gemini-4-live-translate-neue-echtzeit-audio-modelle/"
+    },
+    {
       "tag": "Tools",
       "date": "02. Dezember 2026",
       "title": "n8n: Skills zentral verwalten per MCP",
@@ -48,13 +55,6 @@
       "title": "Google Search soll \"Wissens-Agent\" werden",
       "text": "Laut einem internen Roadmap-Dokument will Google Search bis 2027 zu einem persönlichen Wissens-Agenten umbauen. Die Suche soll Nutzer über Lieblingsseiten, Abos, Apps und Interessen genau kennen und Aufgaben eigenständig erledigen, statt nur Antworten zu liefern. Auch der Discover-Feed soll stärker KI-gesteuert werden und Themen zeigen, zu denen noch niemand geschrieben hat. Für Websites und Redaktionen bedeutet das: Klassischer Suchverkehr dürfte weiter schrumpfen, weil Google Antworten und Aktionen direkt übernimmt.",
       "source": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
-    },
-    {
-      "tag": "Suche",
-      "date": "02. Dezember 2026",
-      "title": "Google zeigt mehr Daten zu KI-Suchverkehr",
-      "text": "Google erweitert die Search Console: Seitenbetreiber sehen jetzt zusätzlich zu Impressionen auch Klicks und Klickrate für AI Overviews, AI Mode und Discover. Ähnliche KI-Suchanfragen werden gruppiert, einzelne Anfragen bleiben aus Datenschutzgründen verborgen. Neue Property-Gruppen bündeln Websites und Social-Kanäle einer Marke inklusive KI-Leistungsdaten an einem Ort. Für Content-Teams wird damit erstmals sichtbar, wie viel echten Traffic KI-Suchfunktionen tatsächlich liefern, nicht nur wie oft sie Inhalte zeigen.",
-      "source": "https://the-decoder.de/google-gibt-website-betreibern-detailliertere-einblick-in-ki-generierten-suchverkehr/"
     }
   ]
 }
