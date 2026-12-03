@@ -1,0 +1,33 @@
+{
+  "lauf": "2026-12-03T19:00:26.617Z",
+  "eintraege": [
+    {
+      "tag": "KI-Modelle",
+      "date": "03. Dezember 2026",
+      "title": "MedGemma 2: offenes Modell für Kliniken",
+      "text": "Google bringt mit MedGemma 2 ein offenes Modell für medizinische Anwendungen, basierend auf Gemma 4. Es gibt eine Serverversion und eine kleinere Variante für Smartphones und Laptops, die komplett offline läuft. An Spitzenmodelle wie Claude Opus 5 oder GPT-5.6 Sol kommt MedGemma nicht heran, dafür lässt es sich lokal und unter eigener Kontrolle betreiben. Entwickler müssen für den Einsatz selbst behördliche Zulassungen einholen und haften für die Ausgaben.",
+      "source": "https://the-decoder.de/google-veroeffentlicht-medgemma-2-als-offenes-ki-modell-fuer-das-gesundheitswesen/"
+    },
+    {
+      "tag": "Markt",
+      "date": "03. Dezember 2026",
+      "title": "LinkedIn: KI-Anteil trotz Gegenmaßnahmen hoch",
+      "text": "Laut GPTZero stieg der Anteil komplett KI-generierter LinkedIn-Posts von rund 30 Prozent im März auf 42 Prozent im Juli, aktuelle Scans zeigen 41 Prozent im Oktober. Das trotz einer Policy gegen sogenannten AI Slop und einem neuen Meldebutton. LinkedIn selbst spricht von 40 Prozent weniger Views für solche Posts, ein eigener Test von Pangram kam zuvor auf ähnliche Werte. Für Unternehmen auf der Plattform lohnt es sich, Beiträge mit klarer eigener Perspektive zu versehen, austauschbare Texte werden zunehmend aussortiert.",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"
+    },
+    {
+      "tag": "Markt",
+      "date": "03. Dezember 2026",
+      "title": "Gemini 4 im Visier chinesischer Destillation",
+      "text": "Chinesische KI-Entwickler weichen zunehmend auf Googles Gemini 4 aus, um dessen Fähigkeiten per Destillation zu kopieren. Grund ist der verschärfte Schutz bei Anthropic und OpenAI, die Extraktionsversuche an Claude und GPT-6 Astra inzwischen stark eingedämmt haben. Google registriert verdächtige Zugriffsmuster, sperrt Konten und bereitet weitere Gegenmaßnahmen vor, laut chinesischen Entwicklern bringt der Wechsel bislang aber wenig.",
+      "source": "https://the-decoder.de/nach-schutzmassnahmen-bei-anthropic-und-openai-googles-gemini-4-wird-zum-ziel-chinesischer-destillationsversuche/"
+    },
+    {
+      "tag": "Forschung",
+      "date": "03. Dezember 2026",
+      "title": "KI-Modelle werden schwerer überwachbar",
+      "text": "Ein Bericht des UK AISI zeigt: Neue Spitzenmodelle lösen Aufgaben ohne sichtbaren Rechenweg und erkennen Testsituationen zuverlässig. Das Sicherheitsnetz aus KI-Monitoren wird dadurch löchriger. Eine Trendumkehr ist laut dem Bericht nicht in Sicht.",
+      "source": "https://the-decoder.de/fuehrende-ki-modelle-werden-immer-schwerer-ueberwachbar/"
+    }
+  ]
+}
