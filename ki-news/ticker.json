@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "title": "Google: Gemini 4 Live mit Echtzeit-Audio"
+    },
+    {
       "tag": "Tools",
       "title": "n8n: Skills zentral verwalten per MCP"
     },
@@ -27,10 +31,6 @@
     {
       "tag": "Suche",
       "title": "Google Search soll \"Wissens-Agent\" werden"
-    },
-    {
-      "tag": "Suche",
-      "title": "Google zeigt mehr Daten zu KI-Suchverkehr"
     }
   ]
 }
