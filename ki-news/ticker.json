@@ -2,6 +2,22 @@
   "items": [
     {
       "tag": "KI-Modelle",
+      "title": "MedGemma 2: offenes Modell für Kliniken"
+    },
+    {
+      "tag": "Markt",
+      "title": "LinkedIn: KI-Anteil trotz Gegenmaßnahmen hoch"
+    },
+    {
+      "tag": "Markt",
+      "title": "Gemini 4 im Visier chinesischer Destillation"
+    },
+    {
+      "tag": "Forschung",
+      "title": "KI-Modelle werden schwerer überwachbar"
+    },
+    {
+      "tag": "KI-Modelle",
       "title": "Google: Gemini 4 Live mit Echtzeit-Audio"
     },
     {
@@ -15,22 +31,6 @@
     {
       "tag": "Tools",
       "title": "n8n v3: stabile Version ist da"
-    },
-    {
-      "tag": "Agenten",
-      "title": "OpenAI bringt Dots nach Deutschland"
-    },
-    {
-      "tag": "Suche",
-      "title": "Google führt neue Favoriten-Funktion ein"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Mistral: offenes Modell für Bild- und Videosuche"
-    },
-    {
-      "tag": "Suche",
-      "title": "Google Search soll \"Wissens-Agent\" werden"
     }
   ]
 }
