@@ -1,36 +1,36 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "title": "FLUX 3.1: schnelle Bildbearbeitung ab 1,5 Cent"
+    },
+    {
+      "tag": "Recht",
+      "title": "Instagram straft unmarkierte KI-Bilder ab"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Qwen4-35B-A3B: offenes Modell für Agenten"
+    },
+    {
+      "tag": "Markt",
+      "title": "Hugging Face: Offene Modelle holen auf"
+    },
+    {
+      "tag": "Recht",
+      "title": "Chrome: Frist für quantensichere Zertifikate"
+    },
+    {
+      "tag": "Markt",
+      "title": "OpenAI verfehlt eigene Umsatzprognose"
+    },
+    {
       "tag": "Forschung",
       "title": "KI-Modelle merken, wenn sie getestet werden"
     },
     {
       "tag": "KI-Modelle",
       "title": "MedGemma 2: offenes Modell für Kliniken"
-    },
-    {
-      "tag": "Markt",
-      "title": "LinkedIn: KI-Anteil trotz Gegenmaßnahmen hoch"
-    },
-    {
-      "tag": "Markt",
-      "title": "Gemini 4 im Visier chinesischer Destillation"
-    },
-    {
-      "tag": "Forschung",
-      "title": "KI-Modelle werden schwerer überwachbar"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Google: Gemini 4 Live mit Echtzeit-Audio"
-    },
-    {
-      "tag": "Tools",
-      "title": "n8n: Skills zentral verwalten per MCP"
-    },
-    {
-      "tag": "Recht",
-      "title": "Instagram blockt unmarkierte KI-Fakes"
     }
   ]
 }
