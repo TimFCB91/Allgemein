@@ -1,0 +1,47 @@
+{
+  "lauf": "2026-12-04T19:00:36.567Z",
+  "eintraege": [
+    {
+      "tag": "KI-Modelle",
+      "date": "04. Dezember 2026",
+      "title": "FLUX 3.1: schnelle Bildbearbeitung ab 1,5 Cent",
+      "text": "Black Forest Labs hat FLUX 3.1 Image veröffentlicht. Ein Megapixel-Bild entsteht in drei Sekunden, 16 Megapixel in unter 15 Sekunden. In Ranglisten liegt das Modell vor Nano Banana 2.1. Nutzer können Bildbereiche per Maske bearbeiten, Farbcodes vorgeben und mehrere Vorlagen kombinieren, dabei bleiben Personen und Produkte konsistent. Für Agenturen, die viele Werbevarianten brauchen, senkt das die Kosten pro Bild deutlich.",
+      "source": "https://the-decoder.de/black-forest-labs-bringt-flux-3-1-image-fuer-schnelle-und-guenstige-ki-bildbearbeitung/"
+    },
+    {
+      "tag": "Recht",
+      "date": "04. Dezember 2026",
+      "title": "Instagram straft unmarkierte KI-Bilder ab",
+      "text": "Meta weitet die Kennzeichnungspflicht für KI-Inhalte auf Instagram auf fotorealistische Bilder aus, bisher galt das nur für Video und Audio. Fehlt das Label, schränkt Instagram die Reichweite ein, bei wiederholten Verstößen fliegt das ganze Profil aus den Empfehlungen. Erkannt wird über Metadaten-Standards wie C2PA, Meta gibt aber zu, dass die Technik fehleranfällig ist. Für Creator und Marken heißt das: Kennzeichnung wird Pflicht, nicht Kür, wer sie ignoriert, verliert Sichtbarkeit.",
+      "source": "https://the-decoder.de/meta-schliesst-nicht-gekennzeichnete-ki-inhalte-auf-instagram-von-empfehlungen-aus/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "04. Dezember 2026",
+      "title": "Qwen4-35B-A3B: offenes Modell für Agenten",
+      "text": "Alibaba veröffentlicht mit Qwen4-35B-A3B ein offenes Modell für längere Agenten-Aufgaben, das nur 3 Milliarden von 35 Milliarden Parametern aktiv nutzt. Es verarbeitet bis zu einer Million Token, braucht weniger Speicher und löst Aufgaben in weniger Zwischenschritten. Laut Artificial Analysis ist es das stärkste Modell unter 150 Milliarden Parametern und rund sechsmal günstiger pro Aufgabe als ein vergleichbares Qwen-Modell. Die Gewichte stehen unter Apache-2.0-Lizenz und laufen lokal oder über die Qwen Cloud. Für Unternehmen mit eigener Infrastruktur lohnt sich ein Blick: Agenten-Workflows werden damit günstiger, ohne dass man auf proprietäre APIs angewiesen ist.",
+      "source": "https://the-decoder.de/alibaba-veroeffentlicht-offenes-modell-qwen4-35b-a3b-fuer-laengere-agenten-aufgaben/"
+    },
+    {
+      "tag": "Markt",
+      "date": "04. Dezember 2026",
+      "title": "Hugging Face: Offene Modelle holen auf",
+      "text": "Der Herbstbericht von Hugging Face zeigt, dass offene Modelle nur noch zwei bis fünf Monate hinter proprietären Systemen liegen, bei deutlich niedrigeren Kosten pro Aufgabe. Qwen3.8-27B wurde so schnell beliebt wie kein Modell zuvor, drei der fünf meistgenutzten Modelle kommen aus China. Agenten erzeugen inzwischen selbst viele neue Inhalte auf der Plattform, und Robotik-Datensätze wachsen rasant. Bei wissenschaftlichen Aufgaben bleiben offene Modelle aber klar zurück. Für Unternehmen lohnt sich ein genauer Blick auf offene Modelle, besonders wenn Kosten pro Anfrage eine Rolle spielen.",
+      "source": "https://the-decoder.de/kleines-qwen-modell-war-auf-hugging-face-so-beliebt-wie-noch-keine-andere-ki/"
+    },
+    {
+      "tag": "Recht",
+      "date": "04. Dezember 2026",
+      "title": "Chrome: Frist für quantensichere Zertifikate",
+      "text": "Ab dem 15. März 2027 entzieht Chrome Zertifikaten mit ECDSA-P-256-Schlüsseln das Vertrauen. Hintergrund ist die Sorge, dass KI-Modelle künftig aktuelle Verschlüsselung knacken könnten. Betreiber sollten ihre Zertifikatskette jetzt prüfen und bei Bedarf auf quantensichere Verfahren umstellen, sonst zeigt Chrome eine Warnseite. Wer eine Website betreibt oder betreut, sollte das Thema frühzeitig auf die To-do-Liste setzen, der Umstieg beim Hoster oder der Zertifizierungsstelle braucht Vorlauf.",
+      "source": "https://the-decoder.de/google-gibt-websites-neue-frist-wer-verschluesselung-nicht-umstellt-wird-im-browser-blockiert/"
+    },
+    {
+      "tag": "Markt",
+      "date": "04. Dezember 2026",
+      "title": "OpenAI verfehlt eigene Umsatzprognose",
+      "text": "OpenAI lag Ende November bei 50 Milliarden Dollar hochgerechnetem Jahresumsatz, fast 20 Prozent unter der internen Quartalsprognose. Als Grund gilt der schwache Start von GPT-6.2, während GPT-6 im September gut ankam. Gleichzeitig zieht Anthropic bei Programmier-Tools vorbei und hat beim eigenen Börsengang 81 Milliarden Dollar eingesammelt. OpenAI will nun Werbung in ChatGPT ausweiten und arbeitet an neuen Modellen für Bereiche wie Cybersicherheit.",
+      "source": "https://the-decoder.de/vor-moeglichem-boersengang-openai-liegt-laut-bericht-fast-20-prozent-unter-der-eigenen-umsatzprognose/"
+    }
+  ]
+}
