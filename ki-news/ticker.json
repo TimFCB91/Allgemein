@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "tag": "Forschung",
+      "title": "KI-Modelle merken, wenn sie getestet werden"
+    },
+    {
       "tag": "KI-Modelle",
       "title": "MedGemma 2: offenes Modell für Kliniken"
     },
@@ -27,10 +31,6 @@
     {
       "tag": "Recht",
       "title": "Instagram blockt unmarkierte KI-Fakes"
-    },
-    {
-      "tag": "Tools",
-      "title": "n8n v3: stabile Version ist da"
     }
   ]
 }
