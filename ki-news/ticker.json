@@ -1,36 +1,36 @@
 {
   "items": [
     {
+      "tag": "Recht",
+      "title": "Doordash: Datenleck durch KI-Hackerangriff"
+    },
+    {
+      "tag": "Markt",
+      "title": "YouTube: Kein Abo-Geld für KI-Songs"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Minimax M4: Offenes Modell läuft auf Huawei-Chip"
+    },
+    {
+      "tag": "Forschung",
+      "title": "Anthropic: Vortrainings-Wert allein reicht nicht"
+    },
+    {
+      "tag": "Recht",
+      "title": "Anthropic blockt Parlament bei Sicherheitsbericht"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "GPT-6 Astra knackt Cyber-Testnetz allein"
+    },
+    {
       "tag": "KI-Modelle",
       "title": "FLUX 3.1: schnelle Bildbearbeitung ab 1,5 Cent"
     },
     {
       "tag": "Recht",
       "title": "Instagram straft unmarkierte KI-Bilder ab"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Qwen4-35B-A3B: offenes Modell für Agenten"
-    },
-    {
-      "tag": "Markt",
-      "title": "Hugging Face: Offene Modelle holen auf"
-    },
-    {
-      "tag": "Recht",
-      "title": "Chrome: Frist für quantensichere Zertifikate"
-    },
-    {
-      "tag": "Markt",
-      "title": "OpenAI verfehlt eigene Umsatzprognose"
-    },
-    {
-      "tag": "Forschung",
-      "title": "KI-Modelle merken, wenn sie getestet werden"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "MedGemma 2: offenes Modell für Kliniken"
     }
   ]
 }
