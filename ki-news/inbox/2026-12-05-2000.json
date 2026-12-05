@@ -1,0 +1,47 @@
+{
+  "lauf": "2026-12-05T19:00:36.639Z",
+  "eintraege": [
+    {
+      "tag": "Recht",
+      "date": "05. Dezember 2026",
+      "title": "Doordash: Datenleck durch KI-Hackerangriff",
+      "text": "Doordash meldet einen Sicherheitsvorfall, bei dem Angreifer mithilfe von KI-Tools auf Nutzerdaten zugriffen. Betroffen sind Kontaktdaten wie Namen, E-Mails, Telefonnummern und Lieferadressen, Zahlungsdaten und Passwörter blieben laut Unternehmen unberührt. Benachrichtigt wurden Nutzer in den USA, Kanada, Australien und Neuseeland. Für Unternehmen zeigt der Fall: KI-gestützte Angriffswerkzeuge erhöhen den Druck, eigene Systeme ebenfalls mit KI-Tools auf Schwachstellen zu prüfen.",
+      "source": "https://the-decoder.de/ki-hackerangriff-auf-doordash-betrifft-nutzer-in-vier-laendern/"
+    },
+    {
+      "tag": "Markt",
+      "date": "05. Dezember 2026",
+      "title": "YouTube: Kein Abo-Geld für KI-Songs",
+      "text": "YouTube schließt vollständig KI-generierte Songs künftig von den Auszahlungen aus Musik-Abos aus, mehr Geld soll so an menschliche Künstler gehen. Die Plattform bekommt zudem eine Erkennung für nachgeahmte Gesangsstimmen, bisher gab es das nur für Gesichter. Minderwertige KI-Tracks werden in Empfehlungen zurückgestuft und markant mit KI erstellte Songs gekennzeichnet. Für Musiklabels ein Erfolg, für Produzenten von KI-Musik eine Umsatzgrenze auf einer der größten Plattformen.",
+      "source": "https://the-decoder.de/mehr-geld-fuer-menschliche-musiker-youtube-schliesst-reine-ki-songs-von-abo-auszahlungen-aus/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "05. Dezember 2026",
+      "title": "Minimax M4: Offenes Modell läuft auf Huawei-Chip",
+      "text": "Minimax bringt mit M4 ein neues Open-Source-Modell, das im Test mit Kimi K3.1 Pro gleichzieht, aber weniger als halb so viel kostet. Besonders bemerkenswert: M4 läuft auf chinesischen Huawei-Chips und erreicht dort laut Minimax den dreifachen Durchsatz gegenüber Kimi K3.1 auf Nvidia-Hardware. Die Modellgewichte sollen in den nächsten Wochen veröffentlicht werden. Für Unternehmen zeigt das: Die Abhängigkeit von Nvidia-Chips bei leistungsfähigen Modellen schwindet, chinesische Anbieter bauen eigene Hardware-Ökosysteme auf.",
+      "source": "https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/"
+    },
+    {
+      "tag": "Forschung",
+      "date": "05. Dezember 2026",
+      "title": "Anthropic: Vortrainings-Wert allein reicht nicht",
+      "text": "Anthropic veröffentlicht wie zuvor OpenAI die eigene Kurve zum Trainingsverlust im Vortraining, warnt aber davor, diese Zahl als alleinige Sicherheitsgrenze für stärkere KI-Modelle zu nutzen. Vergleiche zeigen: Modelle mit schlechterem Vortrainings-Wert schnitten in Gesamttests teils besser ab als Modelle mit besserem Wert. Anthropic schlägt deshalb ein Bündel an Messgrößen vor, darunter Gesamtleistung nach dem Training, Tests auf Überwachungs-Umgehung und eine mögliche Trainingspause für neue Spitzenmodelle. Für die Branche zeigt das: Einzelne Kennzahlen taugen kaum als verlässliches Fortschrittsmaß, wer KI-Entwicklung einschätzen will, braucht mehrere Blickwinkel gleichzeitig.",
+      "source": "https://the-decoder.de/nach-openai-teilt-auch-anthropic-forschungsmetrik-fuer-internen-fortschritt/"
+    },
+    {
+      "tag": "Recht",
+      "date": "05. Dezember 2026",
+      "title": "Anthropic blockt Parlament bei Sicherheitsbericht",
+      "text": "Das britische Parlament wollte die ungeschwärzte Fassung eines METR-Berichts zur Geschwindigkeit der KI-Selbstverbesserung. Anthropic lehnt ab und verweist auf geschäftlich sensible Informationen, die Konkurrenten helfen könnten. Ausschussvorsitzender Liam Byrne kritisiert das und fordert den Bericht erneut vertraulich an, da Dritte die METR-Ergebnisse sonst kaum prüfen können. Er sieht darin ein Argument für neue KI-Sicherheitsgesetze.",
+      "source": "https://the-decoder.de/anthropic-verweigert-britischem-parlament-ungeschwaerzte-fassung-des-metr-sicherheitsberichts/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "05. Dezember 2026",
+      "title": "GPT-6 Astra knackt Cyber-Testnetz allein",
+      "text": "OpenAIs GPT-6 Astra und GPT-6.2 Astra haben ohne menschliche Hilfe das bisher schwerste Testnetz des britischen AI Security Institute überwunden, ohne vorgegebenen Angriffsweg. GPT-6.2 Astra löste alle zwölf Durchläufe, das ältere GPT-5.6 Sol scheiterte komplett. Die Schutzvorkehrungen waren für den Test deaktiviert, echte Verteidiger fehlten, trotzdem wertet das AISI das Ergebnis als Beleg für schnell wachsende Cyber-Fähigkeiten aktueller Modelle. Für Unternehmen heißt das: Sicherheitskonzepte gegen KI-gestützte Angriffe müssen jetzt mitwachsen, nicht erst wenn die Fähigkeiten real genutzt werden.",
+      "source": "https://the-decoder.de/openais-gpt-6-astra-knackt-schwerstes-cyber-testnetz-des-britischen-ai-security-institute-ohne-menschliche-hilfe/"
+    }
+  ]
+}
