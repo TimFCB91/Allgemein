@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "tag": "Markt",
+      "title": "YouTube nimmt KI-Musik von Auszahlung aus"
+    },
+    {
+      "tag": "Tools",
+      "title": "KI-Detektor Pangram: schwach bei Mischtexten"
+    },
+    {
       "tag": "Agenten",
       "title": "Ai2: günstiges Training für Recherche-Agenten"
     },
@@ -23,14 +31,6 @@
     {
       "tag": "Forschung",
       "title": "Anthropic: Vortrainings-Wert allein reicht nicht"
-    },
-    {
-      "tag": "Recht",
-      "title": "Anthropic blockt Parlament bei Sicherheitsbericht"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "GPT-6 Astra knackt Cyber-Testnetz allein"
     }
   ]
 }
