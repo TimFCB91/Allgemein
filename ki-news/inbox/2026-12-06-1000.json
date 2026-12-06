@@ -1,0 +1,19 @@
+{
+  "lauf": "2026-12-06T09:00:14.314Z",
+  "eintraege": [
+    {
+      "tag": "Agenten",
+      "date": "06. Dezember 2026",
+      "title": "Ai2: günstiges Training für Recherche-Agenten",
+      "text": "Ai2 trainiert seinen Recherche-Agenten DR Tulu 2 in einer selbstgebauten Suchumgebung statt im echten Web. Der Aufbau kostete rund 17 Dollar, das Training sparte im Vergleich zu bezahlten Such-APIs mehrere tausend Dollar. Trotz nur vier Milliarden Parametern schlägt das Modell in den meisten Recherche-Tests deutlich größere offene Konkurrenten. Für Unternehmen zeigt das: Spezialisierte Agenten lassen sich mit eigenen Dokumenten und wenig Budget trainieren, ohne auf riesige Modelle angewiesen zu sein.",
+      "source": "https://the-decoder.de/ai2-baut-mini-internet-fuer-17-dollar-und-trainiert-darin-einen-recherche-agenten-der-im-echten-web-besteht/"
+    },
+    {
+      "tag": "Forschung",
+      "date": "06. Dezember 2026",
+      "title": "KI findet Lücken in Verschlüsselung",
+      "text": "OpenAI und Anthropic bestätigen, dass ihre unveröffentlichten Modelle unabhängig voneinander mathematische Schwachstellen in Teilen der Internet-Verschlüsselung entdeckt haben. Welche Algorithmen betroffen sind, sagen beide Unternehmen nicht. Neu ist nur das Datum: Sie ziehen die Umstellung auf Post-Quanten-Standards auf die erste Hälfte 2027 vor und sichern ihre stärksten Modelle zusätzlich ab, damit diese nicht für neue Angriffe missbraucht werden können.",
+      "source": "https://the-decoder.de/openai-und-anthropic-bestaetigen-offiziell-ihre-rolle-bei-ki-kryptografie-funden/"
+    }
+  ]
+}
