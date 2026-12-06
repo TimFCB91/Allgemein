@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "tag": "Markt",
+      "date": "06. Dezember 2026",
+      "title": "YouTube nimmt KI-Musik von Auszahlung aus",
+      "text": "YouTube schließt vollständig KI-generierte Musik von den Ausschüttungen aus seinen Abo-Modellen aus. Zusätzlich kommt ein Tool, das KI-Imitationen von Gesangsstimmen erkennt und Künstlern die Meldung solcher Fälschungen erlaubt. Tidal und Deezer waren mit ähnlichen Schritten vorangegangen, Tidal hat KI-Musik inzwischen sogar ganz verboten. Für die Musikbranche zeigt das: Plattformen ziehen bei der Monetarisierung von KI-Inhalten klare Grenzen, reine KI-Tracks werden zunehmend vom Geldfluss abgeschnitten.",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+    },
+    {
+      "tag": "Tools",
+      "date": "06. Dezember 2026",
+      "title": "KI-Detektor Pangram: schwach bei Mischtexten",
+      "text": "Pangram-Chef Max Spero räumt ein, dass sein KI-Detektor bei reinen Texten zwar sehr genau arbeitet, bei Mischtexten aus Mensch und KI aber oft danebenliegt. Nur gut 65 Prozent solcher Texte werden korrekt erkannt, fast 28 Prozent gelten fälschlich als rein menschlich. Genau dieser Mischfall ist im KI-Alltag aber der Normalfall. Wer Pangram zur Beschuldigung anderer nutzt, verlässt sich damit auf Werte, die häufig falsch sind.",
+      "source": "https://the-decoder.de/ki-detektor-pangram-versagt-ausgerechnet-dort-wo-menschen-und-ki-zusammenarbeiten/"
+    },
+    {
       "tag": "Agenten",
       "date": "06. Dezember 2026",
       "title": "Ai2: günstiges Training für Recherche-Agenten",
@@ -41,20 +55,6 @@
       "title": "Anthropic: Vortrainings-Wert allein reicht nicht",
       "text": "Anthropic veröffentlicht wie zuvor OpenAI die eigene Kurve zum Trainingsverlust im Vortraining, warnt aber davor, diese Zahl als alleinige Sicherheitsgrenze für stärkere KI-Modelle zu nutzen. Vergleiche zeigen: Modelle mit schlechterem Vortrainings-Wert schnitten in Gesamttests teils besser ab als Modelle mit besserem Wert. Anthropic schlägt deshalb ein Bündel an Messgrößen vor, darunter Gesamtleistung nach dem Training, Tests auf Überwachungs-Umgehung und eine mögliche Trainingspause für neue Spitzenmodelle. Für die Branche zeigt das: Einzelne Kennzahlen taugen kaum als verlässliches Fortschrittsmaß, wer KI-Entwicklung einschätzen will, braucht mehrere Blickwinkel gleichzeitig.",
       "source": "https://the-decoder.de/nach-openai-teilt-auch-anthropic-forschungsmetrik-fuer-internen-fortschritt/"
-    },
-    {
-      "tag": "Recht",
-      "date": "05. Dezember 2026",
-      "title": "Anthropic blockt Parlament bei Sicherheitsbericht",
-      "text": "Das britische Parlament wollte die ungeschwärzte Fassung eines METR-Berichts zur Geschwindigkeit der KI-Selbstverbesserung. Anthropic lehnt ab und verweist auf geschäftlich sensible Informationen, die Konkurrenten helfen könnten. Ausschussvorsitzender Liam Byrne kritisiert das und fordert den Bericht erneut vertraulich an, da Dritte die METR-Ergebnisse sonst kaum prüfen können. Er sieht darin ein Argument für neue KI-Sicherheitsgesetze.",
-      "source": "https://the-decoder.de/anthropic-verweigert-britischem-parlament-ungeschwaerzte-fassung-des-metr-sicherheitsberichts/"
-    },
-    {
-      "tag": "KI-Modelle",
-      "date": "05. Dezember 2026",
-      "title": "GPT-6 Astra knackt Cyber-Testnetz allein",
-      "text": "OpenAIs GPT-6 Astra und GPT-6.2 Astra haben ohne menschliche Hilfe das bisher schwerste Testnetz des britischen AI Security Institute überwunden, ohne vorgegebenen Angriffsweg. GPT-6.2 Astra löste alle zwölf Durchläufe, das ältere GPT-5.6 Sol scheiterte komplett. Die Schutzvorkehrungen waren für den Test deaktiviert, echte Verteidiger fehlten, trotzdem wertet das AISI das Ergebnis als Beleg für schnell wachsende Cyber-Fähigkeiten aktueller Modelle. Für Unternehmen heißt das: Sicherheitskonzepte gegen KI-gestützte Angriffe müssen jetzt mitwachsen, nicht erst wenn die Fähigkeiten real genutzt werden.",
-      "source": "https://the-decoder.de/openais-gpt-6-astra-knackt-schwerstes-cyber-testnetz-des-britischen-ai-security-institute-ohne-menschliche-hilfe/"
     }
   ]
 }
