@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "title": "Cohere Transcribe 2 führt ASR-Rangliste an"
+    },
+    {
+      "tag": "Recht",
+      "title": "Amodei: Drohung von Investor wegen KI-Gesetz"
+    },
+    {
+      "tag": "Recht",
+      "title": "NSA erwägt Kontrolle über KI-Krypto-Forschung"
+    },
+    {
       "tag": "Markt",
       "title": "YouTube nimmt KI-Musik von Auszahlung aus"
     },
@@ -19,18 +31,6 @@
     {
       "tag": "Recht",
       "title": "Doordash: Datenleck durch KI-Hackerangriff"
-    },
-    {
-      "tag": "Markt",
-      "title": "YouTube: Kein Abo-Geld für KI-Songs"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Minimax M4: Offenes Modell läuft auf Huawei-Chip"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Anthropic: Vortrainings-Wert allein reicht nicht"
     }
   ]
 }
