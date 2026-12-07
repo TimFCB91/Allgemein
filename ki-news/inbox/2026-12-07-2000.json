@@ -1,0 +1,26 @@
+{
+  "lauf": "2026-12-07T19:00:19.153Z",
+  "eintraege": [
+    {
+      "tag": "KI-Modelle",
+      "date": "07. Dezember 2026",
+      "title": "Cohere Transcribe 2 führt ASR-Rangliste an",
+      "text": "Cohere hat mit Transcribe 2 und Transcribe 2 Nano zwei offene Modelle zur Spracherkennung veröffentlicht. Transcribe 2 erreicht laut Cohere die beste Platzierung unter offenen Modellen im Open ASR Leaderboard, die kleine Nano-Variante schlägt dabei sogar kommerzielle Dienste. Beide liefern Zeitstempel pro Wort, erkennen die Sprache automatisch und unterstützen 14 Sprachen, darunter Deutsch, unter Apache 2.0. Für Teams, die Transkription in Workflows einbauen wollen, lohnt sich ein Blick auf die kleinere Nano-Variante, da sie bei geringem Ressourcenbedarf kaum Qualität kostet.",
+      "source": "https://the-decoder.de/cohere-transcribe-2-fuehrt-das-open-asr-leaderboard-bei-offenen-modellen-an/"
+    },
+    {
+      "tag": "Recht",
+      "date": "07. Dezember 2026",
+      "title": "Amodei: Drohung von Investor wegen KI-Gesetz",
+      "text": "Anthropic-Chef Dario Amodei berichtet von massivem Druck eines Investors, der das Unternehmen 2024 zur vollständigen Ablehnung des kalifornischen Gesetzentwurfs SB 1047 drängen wollte. Anthropic hatte damals einen Kompromiss gesucht, statt den Entwurf komplett abzulehnen. Amodei kündigt nun an, künftig fünf konkrete Regulierungsmaßnahmen zu unterstützen, darunter Pflichttests, externe Prüfer und eine Wartefrist zur Verlangsamung der KI-Entwicklung. Für Unternehmen zeigt der Fall, wie stark Investoreninteressen und Sicherheitsdebatten bei KI-Regulierung aufeinanderprallen.",
+      "source": "https://the-decoder.de/anthropic-ceo-amodei-berichtet-von-mafia-aehnlicher-drohung-eines-investors-wegen-moeglicher-anti-ki-regulierungen/"
+    },
+    {
+      "tag": "Recht",
+      "date": "07. Dezember 2026",
+      "title": "NSA erwägt Kontrolle über KI-Krypto-Forschung",
+      "text": "Laut Reuters denkt die NSA über Sicherheitsüberprüfungen für KI-Mitarbeiter und Vorabprüfungen von Forschungsergebnissen nach. Grund sind Hinweise von Anthropic, OpenAI und Google auf schnelle Fortschritte bei mathematischen Verfahren, die Verschlüsselung angreifbar machen könnten. Verschlüsselung wurde nicht gebrochen, die Labore hielten es aber mit genug Rechenleistung für möglich. Die NSA reagierte bereits mit einer Warnung und empfiehlt den Umstieg auf quantensichere Verschlüsselung.",
+      "source": "https://the-decoder.de/us-geheimdienst-will-ki-forschung-an-verschluesselungstechnik-einschraenken/"
+    }
+  ]
+}
