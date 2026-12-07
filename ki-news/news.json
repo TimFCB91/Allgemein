@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "date": "07. Dezember 2026",
+      "title": "Cohere Transcribe 2 führt ASR-Rangliste an",
+      "text": "Cohere hat mit Transcribe 2 und Transcribe 2 Nano zwei offene Modelle zur Spracherkennung veröffentlicht. Transcribe 2 erreicht laut Cohere die beste Platzierung unter offenen Modellen im Open ASR Leaderboard, die kleine Nano-Variante schlägt dabei sogar kommerzielle Dienste. Beide liefern Zeitstempel pro Wort, erkennen die Sprache automatisch und unterstützen 14 Sprachen, darunter Deutsch, unter Apache 2.0. Für Teams, die Transkription in Workflows einbauen wollen, lohnt sich ein Blick auf die kleinere Nano-Variante, da sie bei geringem Ressourcenbedarf kaum Qualität kostet.",
+      "source": "https://the-decoder.de/cohere-transcribe-2-fuehrt-das-open-asr-leaderboard-bei-offenen-modellen-an/"
+    },
+    {
+      "tag": "Recht",
+      "date": "07. Dezember 2026",
+      "title": "Amodei: Drohung von Investor wegen KI-Gesetz",
+      "text": "Anthropic-Chef Dario Amodei berichtet von massivem Druck eines Investors, der das Unternehmen 2024 zur vollständigen Ablehnung des kalifornischen Gesetzentwurfs SB 1047 drängen wollte. Anthropic hatte damals einen Kompromiss gesucht, statt den Entwurf komplett abzulehnen. Amodei kündigt nun an, künftig fünf konkrete Regulierungsmaßnahmen zu unterstützen, darunter Pflichttests, externe Prüfer und eine Wartefrist zur Verlangsamung der KI-Entwicklung. Für Unternehmen zeigt der Fall, wie stark Investoreninteressen und Sicherheitsdebatten bei KI-Regulierung aufeinanderprallen.",
+      "source": "https://the-decoder.de/anthropic-ceo-amodei-berichtet-von-mafia-aehnlicher-drohung-eines-investors-wegen-moeglicher-anti-ki-regulierungen/"
+    },
+    {
+      "tag": "Recht",
+      "date": "07. Dezember 2026",
+      "title": "NSA erwägt Kontrolle über KI-Krypto-Forschung",
+      "text": "Laut Reuters denkt die NSA über Sicherheitsüberprüfungen für KI-Mitarbeiter und Vorabprüfungen von Forschungsergebnissen nach. Grund sind Hinweise von Anthropic, OpenAI und Google auf schnelle Fortschritte bei mathematischen Verfahren, die Verschlüsselung angreifbar machen könnten. Verschlüsselung wurde nicht gebrochen, die Labore hielten es aber mit genug Rechenleistung für möglich. Die NSA reagierte bereits mit einer Warnung und empfiehlt den Umstieg auf quantensichere Verschlüsselung.",
+      "source": "https://the-decoder.de/us-geheimdienst-will-ki-forschung-an-verschluesselungstechnik-einschraenken/"
+    },
+    {
       "tag": "Markt",
       "date": "06. Dezember 2026",
       "title": "YouTube nimmt KI-Musik von Auszahlung aus",
@@ -34,27 +55,6 @@
       "title": "Doordash: Datenleck durch KI-Hackerangriff",
       "text": "Doordash meldet einen Sicherheitsvorfall, bei dem Angreifer mithilfe von KI-Tools auf Nutzerdaten zugriffen. Betroffen sind Kontaktdaten wie Namen, E-Mails, Telefonnummern und Lieferadressen, Zahlungsdaten und Passwörter blieben laut Unternehmen unberührt. Benachrichtigt wurden Nutzer in den USA, Kanada, Australien und Neuseeland. Für Unternehmen zeigt der Fall: KI-gestützte Angriffswerkzeuge erhöhen den Druck, eigene Systeme ebenfalls mit KI-Tools auf Schwachstellen zu prüfen.",
       "source": "https://the-decoder.de/ki-hackerangriff-auf-doordash-betrifft-nutzer-in-vier-laendern/"
-    },
-    {
-      "tag": "Markt",
-      "date": "05. Dezember 2026",
-      "title": "YouTube: Kein Abo-Geld für KI-Songs",
-      "text": "YouTube schließt vollständig KI-generierte Songs künftig von den Auszahlungen aus Musik-Abos aus, mehr Geld soll so an menschliche Künstler gehen. Die Plattform bekommt zudem eine Erkennung für nachgeahmte Gesangsstimmen, bisher gab es das nur für Gesichter. Minderwertige KI-Tracks werden in Empfehlungen zurückgestuft und markant mit KI erstellte Songs gekennzeichnet. Für Musiklabels ein Erfolg, für Produzenten von KI-Musik eine Umsatzgrenze auf einer der größten Plattformen.",
-      "source": "https://the-decoder.de/mehr-geld-fuer-menschliche-musiker-youtube-schliesst-reine-ki-songs-von-abo-auszahlungen-aus/"
-    },
-    {
-      "tag": "KI-Modelle",
-      "date": "05. Dezember 2026",
-      "title": "Minimax M4: Offenes Modell läuft auf Huawei-Chip",
-      "text": "Minimax bringt mit M4 ein neues Open-Source-Modell, das im Test mit Kimi K3.1 Pro gleichzieht, aber weniger als halb so viel kostet. Besonders bemerkenswert: M4 läuft auf chinesischen Huawei-Chips und erreicht dort laut Minimax den dreifachen Durchsatz gegenüber Kimi K3.1 auf Nvidia-Hardware. Die Modellgewichte sollen in den nächsten Wochen veröffentlicht werden. Für Unternehmen zeigt das: Die Abhängigkeit von Nvidia-Chips bei leistungsfähigen Modellen schwindet, chinesische Anbieter bauen eigene Hardware-Ökosysteme auf.",
-      "source": "https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/"
-    },
-    {
-      "tag": "Forschung",
-      "date": "05. Dezember 2026",
-      "title": "Anthropic: Vortrainings-Wert allein reicht nicht",
-      "text": "Anthropic veröffentlicht wie zuvor OpenAI die eigene Kurve zum Trainingsverlust im Vortraining, warnt aber davor, diese Zahl als alleinige Sicherheitsgrenze für stärkere KI-Modelle zu nutzen. Vergleiche zeigen: Modelle mit schlechterem Vortrainings-Wert schnitten in Gesamttests teils besser ab als Modelle mit besserem Wert. Anthropic schlägt deshalb ein Bündel an Messgrößen vor, darunter Gesamtleistung nach dem Training, Tests auf Überwachungs-Umgehung und eine mögliche Trainingspause für neue Spitzenmodelle. Für die Branche zeigt das: Einzelne Kennzahlen taugen kaum als verlässliches Fortschrittsmaß, wer KI-Entwicklung einschätzen will, braucht mehrere Blickwinkel gleichzeitig.",
-      "source": "https://the-decoder.de/nach-openai-teilt-auch-anthropic-forschungsmetrik-fuer-internen-fortschritt/"
     }
   ]
 }
