@@ -1,0 +1,47 @@
+{
+  "lauf": "2026-12-08T19:01:13.324Z",
+  "eintraege": [
+    {
+      "tag": "KI-Modelle",
+      "date": "08. Dezember 2026",
+      "title": "Nano Banana 3: Google baut Bild-Editor",
+      "text": "Google veröffentlicht Nano Banana 3 mit Rollout in Gemini-App, Suche, Docs und über API. Das Modell erkennt einzelne Objekte, Hintergründe und Texte getrennt und macht sie bearbeitbar, zerlegt Bilder in Ebenen und gibt auch SVG-Dateien mit nachträglich änderbaren Elementen aus. Laut Google-Benchmarks liegt es bei Ebenenzerlegung und agentischen Aufgaben vor GPT-Image-2.5, bei Farbkontrolle und Stilisierung aber hinter Konkurrenzmodellen. Für Teams, die Grafiken und Werbematerial produzieren, ersetzt das Modell damit Teile klassischer Bildbearbeitung direkt im Prompt.",
+      "source": "https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "08. Dezember 2026",
+      "title": "Canva: neuer KI-Agent Cora startet",
+      "text": "Canva ersetzt seinen bisherigen KI-Assistenten durch den Agenten Cora. Er arbeitet über die gesamte Plattform hinweg und erstellt Präsentationen, Docs, Websites oder Videos aus einem Prompt, inklusive mehrstufiger Anweisungen. Laut Canva ist Cora im Betrieb über 90 Prozent günstiger als der Vorgänger und startet zunächst in den USA, Kanada, UK, Australien und Neuseeland. Für Content-Teams lohnt sich ein Blick, wenn mehrere Formate aus einer Quelle konsistent entstehen sollen.",
+      "source": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+    },
+    {
+      "tag": "Tools",
+      "date": "08. Dezember 2026",
+      "title": "Google Analytics: KI-Jahresrückblick per Chat",
+      "text": "Google führt mit Ask Advisor eine Chat-Funktion in Analytics ein, die auf Gemini basiert. Nutzer können Fragen zu Umsatzentwicklung, Conversion-Raten oder Zielgruppen stellen und mit Nachfragen tiefer in die Ursachenanalyse einsteigen, etwa warum die Conversion während Cyber Week eingebrochen ist. Die Funktion läuft aktuell als Beta für englischsprachige Properties. Für Teams, die Reportings auswerten, kann das den Aufwand für die Jahresplanung senken, weil Muster schneller sichtbar werden als bei manueller Dashboard-Analyse.",
+      "source": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "08. Dezember 2026",
+      "title": "Anthropic: Nicht jeder Fall braucht einen Agenten",
+      "text": "Anthropic hat einen Leitfaden für den produktiven Einsatz von KI-Agenten veröffentlicht. Ein Prototyp entsteht schnell, der Live-Betrieb dauert aber wegen Systemzugriffen, Sicherheitsprüfungen und Freigaben deutlich länger, besonders in regulierten Branchen. Vorgeschlagen wird ein Prozess in fünf Phasen, beginnend mit der Prüfung, ob einfacher Code statt eines Agenten reicht. Getestet werden soll mit echten Produktivdaten und einem festen Verantwortlichen für den Betrieb. Für Unternehmen bedeutet das: Vor dem Agenten-Hype lohnt sich die Frage, ob das Problem nicht schon mit bestehender Software lösbar ist.",
+      "source": "https://the-decoder.de/anthropic-raet-unternehmen-erst-pruefen-ob-einfacher-code-statt-eines-ki-agenten-reicht/"
+    },
+    {
+      "tag": "Recht",
+      "date": "08. Dezember 2026",
+      "title": "NYT verklagt SpaceX wegen Grok-Chatbot",
+      "text": "Die New York Times wirft Musks Firma vor, Grok mit ihren Artikeln trainiert zu haben und den Chatbot Inhalte nahezu wortgleich wiedergeben zu lassen. Das senke den Traffic auf der eigenen Seite und schade dem Abo-Geschäft. Zuvor hatte die Zeitung bereits OpenAI, Microsoft, Perplexity und Brave verklagt. Für Verlage zeigt der Fall: Lizenzfragen bei KI-Training werden systematisch vor Gericht geklärt, Redaktionen sollten eigene Nutzungsbedingungen und Monitoring im Blick behalten.",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+    },
+    {
+      "tag": "Forschung",
+      "date": "08. Dezember 2026",
+      "title": "Studie: KI überzeugt besser als Profis",
+      "text": "Das britische AI Security Institute hat über zwei Jahre mit mehr als 80.000 Teilnehmenden zur Überzeugungskraft von KI geforscht. Sprachmodelle schlagen demnach Debattier-Weltmeister und erfahrene Spendensammler. Ein zehnminütiges Gespräch mit einer KI verdoppelt sogar die Zahl der Unterschriften unter Petitionen, als Vorteil gilt vor allem das Tempo der Modelle.",
+      "source": "https://the-decoder.de/ki-systeme-sammeln-mehr-spenden-und-unterschriften-als-erfahrene-profis/"
+    }
+  ]
+}
