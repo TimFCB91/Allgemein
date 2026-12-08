@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "tag": "Tools",
+      "date": "08. Dezember 2026",
+      "title": "Suno zeigt künftig Mensch-Anteil an Songs",
+      "text": "Suno führt Liner Notes ein, private Links, die den menschlichen Aufwand an einem Song dokumentieren. Künstler entscheiden selbst, ob sie diese teilen, Songs mit nachweisbarem menschlichem Anteil können ein Human-authored-Badge erhalten. Hintergrund ist YouTubes Entscheidung, rein KI-generierte Tracks von Ausschüttungen auszuschließen. Wie Suno den Anteil genau misst, bleibt offen. Für Musikplattformen und Verwertungsgesellschaften wird die Frage, was als menschliche Urheberschaft zählt, damit zum zentralen Streitpunkt.",
+      "source": "https://the-decoder.de/sunos-ki-songs-sollen-kuenftig-zeigen-wie-viel-mensch-in-ihnen-steckt/"
+    },
+    {
+      "tag": "Tools",
+      "date": "08. Dezember 2026",
+      "title": "n8n zieht Jahresbilanz 2026",
+      "text": "n8n zählt jetzt 1,7 Millionen aktive Nutzer monatlich und über 14.000 geteilte Workflow-Vorlagen. Neu sind ein überarbeiteter KI-Assistent, der Workflows baut und selbst Fehler behebt, sowie n8n Agents, die in Slack, Teams oder Discord laufen und sich Genehmigungen vor kritischen Aktionen einholen. Dazu kamen mehr Governance-Funktionen für Unternehmen und eine strategische Investition von SAP, die n8n in deren Agenten-Umgebung Joule Studio einbindet. Für Unternehmen zeigt das: Automatisierung wird zum Teamsport, bei dem klare Rollen und Nachvollziehbarkeit genauso wichtig werden wie die Geschwindigkeit beim Bauen.",
+      "source": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/"
+    },
+    {
+      "tag": "Tools",
+      "date": "08. Dezember 2026",
+      "title": "Schriftart Sans AI blockiert Scraper-Bots",
+      "text": "RMIT Australia hat die Schriftart Sans AI entwickelt. Sie ersetzt jedes Zeichen durch einen versteckten Code, den nur die passende Schriftdatei korrekt darstellt. Kopiert oder scraped ein Bot den Text, kommt nur unleserlicher Zeichensalat heraus. Eine Chrome-Erweiterung und ein PDF-Konverter arbeiten lokal und sollen Webtexte sowie Dokumente vor automatisiertem Auslesen schützen, gegen Screenshots mit Texterkennung hilft das Verfahren aber nicht. Für Redaktionen ist das ein Hinweis darauf, wie viel Energie inzwischen in die Abwehr von Bot-Traffic fließt, bevor an echten Schutz vor KI-Training überhaupt zu denken ist.",
+      "source": "https://the-decoder.de/sans-ai-gegen-scraping-neue-schriftart-macht-online-texte-fuer-ki-unlesbar/"
+    },
+    {
       "tag": "KI-Modelle",
       "date": "07. Dezember 2026",
       "title": "Cohere Transcribe 2 führt ASR-Rangliste an",
@@ -34,27 +55,6 @@
       "title": "KI-Detektor Pangram: schwach bei Mischtexten",
       "text": "Pangram-Chef Max Spero räumt ein, dass sein KI-Detektor bei reinen Texten zwar sehr genau arbeitet, bei Mischtexten aus Mensch und KI aber oft danebenliegt. Nur gut 65 Prozent solcher Texte werden korrekt erkannt, fast 28 Prozent gelten fälschlich als rein menschlich. Genau dieser Mischfall ist im KI-Alltag aber der Normalfall. Wer Pangram zur Beschuldigung anderer nutzt, verlässt sich damit auf Werte, die häufig falsch sind.",
       "source": "https://the-decoder.de/ki-detektor-pangram-versagt-ausgerechnet-dort-wo-menschen-und-ki-zusammenarbeiten/"
-    },
-    {
-      "tag": "Agenten",
-      "date": "06. Dezember 2026",
-      "title": "Ai2: günstiges Training für Recherche-Agenten",
-      "text": "Ai2 trainiert seinen Recherche-Agenten DR Tulu 2 in einer selbstgebauten Suchumgebung statt im echten Web. Der Aufbau kostete rund 17 Dollar, das Training sparte im Vergleich zu bezahlten Such-APIs mehrere tausend Dollar. Trotz nur vier Milliarden Parametern schlägt das Modell in den meisten Recherche-Tests deutlich größere offene Konkurrenten. Für Unternehmen zeigt das: Spezialisierte Agenten lassen sich mit eigenen Dokumenten und wenig Budget trainieren, ohne auf riesige Modelle angewiesen zu sein.",
-      "source": "https://the-decoder.de/ai2-baut-mini-internet-fuer-17-dollar-und-trainiert-darin-einen-recherche-agenten-der-im-echten-web-besteht/"
-    },
-    {
-      "tag": "Forschung",
-      "date": "06. Dezember 2026",
-      "title": "KI findet Lücken in Verschlüsselung",
-      "text": "OpenAI und Anthropic bestätigen, dass ihre unveröffentlichten Modelle unabhängig voneinander mathematische Schwachstellen in Teilen der Internet-Verschlüsselung entdeckt haben. Welche Algorithmen betroffen sind, sagen beide Unternehmen nicht. Neu ist nur das Datum: Sie ziehen die Umstellung auf Post-Quanten-Standards auf die erste Hälfte 2027 vor und sichern ihre stärksten Modelle zusätzlich ab, damit diese nicht für neue Angriffe missbraucht werden können.",
-      "source": "https://the-decoder.de/openai-und-anthropic-bestaetigen-offiziell-ihre-rolle-bei-ki-kryptografie-funden/"
-    },
-    {
-      "tag": "Recht",
-      "date": "05. Dezember 2026",
-      "title": "Doordash: Datenleck durch KI-Hackerangriff",
-      "text": "Doordash meldet einen Sicherheitsvorfall, bei dem Angreifer mithilfe von KI-Tools auf Nutzerdaten zugriffen. Betroffen sind Kontaktdaten wie Namen, E-Mails, Telefonnummern und Lieferadressen, Zahlungsdaten und Passwörter blieben laut Unternehmen unberührt. Benachrichtigt wurden Nutzer in den USA, Kanada, Australien und Neuseeland. Für Unternehmen zeigt der Fall: KI-gestützte Angriffswerkzeuge erhöhen den Druck, eigene Systeme ebenfalls mit KI-Tools auf Schwachstellen zu prüfen.",
-      "source": "https://the-decoder.de/ki-hackerangriff-auf-doordash-betrifft-nutzer-in-vier-laendern/"
     }
   ]
 }
