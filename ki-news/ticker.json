@@ -1,36 +1,36 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "title": "Nano Banana 3: Google baut Bild-Editor"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Canva: neuer KI-Agent Cora startet"
+    },
+    {
+      "tag": "Tools",
+      "title": "Google Analytics: KI-Jahresrückblick per Chat"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Anthropic: Nicht jeder Fall braucht einen Agenten"
+    },
+    {
+      "tag": "Recht",
+      "title": "NYT verklagt SpaceX wegen Grok-Chatbot"
+    },
+    {
+      "tag": "Forschung",
+      "title": "Studie: KI überzeugt besser als Profis"
+    },
+    {
       "tag": "Tools",
       "title": "Suno zeigt künftig Mensch-Anteil an Songs"
     },
     {
       "tag": "Tools",
       "title": "n8n zieht Jahresbilanz 2026"
-    },
-    {
-      "tag": "Tools",
-      "title": "Schriftart Sans AI blockiert Scraper-Bots"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Cohere Transcribe 2 führt ASR-Rangliste an"
-    },
-    {
-      "tag": "Recht",
-      "title": "Amodei: Drohung von Investor wegen KI-Gesetz"
-    },
-    {
-      "tag": "Recht",
-      "title": "NSA erwägt Kontrolle über KI-Krypto-Forschung"
-    },
-    {
-      "tag": "Markt",
-      "title": "YouTube nimmt KI-Musik von Auszahlung aus"
-    },
-    {
-      "tag": "Tools",
-      "title": "KI-Detektor Pangram: schwach bei Mischtexten"
     }
   ]
 }
