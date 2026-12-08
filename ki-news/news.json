@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "date": "08. Dezember 2026",
+      "title": "Nano Banana 3: Google baut Bild-Editor",
+      "text": "Google veröffentlicht Nano Banana 3 mit Rollout in Gemini-App, Suche, Docs und über API. Das Modell erkennt einzelne Objekte, Hintergründe und Texte getrennt und macht sie bearbeitbar, zerlegt Bilder in Ebenen und gibt auch SVG-Dateien mit nachträglich änderbaren Elementen aus. Laut Google-Benchmarks liegt es bei Ebenenzerlegung und agentischen Aufgaben vor GPT-Image-2.5, bei Farbkontrolle und Stilisierung aber hinter Konkurrenzmodellen. Für Teams, die Grafiken und Werbematerial produzieren, ersetzt das Modell damit Teile klassischer Bildbearbeitung direkt im Prompt.",
+      "source": "https://the-decoder.de/google-bringt-nano-banana-3-vom-bildmodell-zum-ki-photoshop-ersatz/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "08. Dezember 2026",
+      "title": "Canva: neuer KI-Agent Cora startet",
+      "text": "Canva ersetzt seinen bisherigen KI-Assistenten durch den Agenten Cora. Er arbeitet über die gesamte Plattform hinweg und erstellt Präsentationen, Docs, Websites oder Videos aus einem Prompt, inklusive mehrstufiger Anweisungen. Laut Canva ist Cora im Betrieb über 90 Prozent günstiger als der Vorgänger und startet zunächst in den USA, Kanada, UK, Australien und Neuseeland. Für Content-Teams lohnt sich ein Blick, wenn mehrere Formate aus einer Quelle konsistent entstehen sollen.",
+      "source": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+    },
+    {
+      "tag": "Tools",
+      "date": "08. Dezember 2026",
+      "title": "Google Analytics: KI-Jahresrückblick per Chat",
+      "text": "Google führt mit Ask Advisor eine Chat-Funktion in Analytics ein, die auf Gemini basiert. Nutzer können Fragen zu Umsatzentwicklung, Conversion-Raten oder Zielgruppen stellen und mit Nachfragen tiefer in die Ursachenanalyse einsteigen, etwa warum die Conversion während Cyber Week eingebrochen ist. Die Funktion läuft aktuell als Beta für englischsprachige Properties. Für Teams, die Reportings auswerten, kann das den Aufwand für die Jahresplanung senken, weil Muster schneller sichtbar werden als bei manueller Dashboard-Analyse.",
+      "source": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "08. Dezember 2026",
+      "title": "Anthropic: Nicht jeder Fall braucht einen Agenten",
+      "text": "Anthropic hat einen Leitfaden für den produktiven Einsatz von KI-Agenten veröffentlicht. Ein Prototyp entsteht schnell, der Live-Betrieb dauert aber wegen Systemzugriffen, Sicherheitsprüfungen und Freigaben deutlich länger, besonders in regulierten Branchen. Vorgeschlagen wird ein Prozess in fünf Phasen, beginnend mit der Prüfung, ob einfacher Code statt eines Agenten reicht. Getestet werden soll mit echten Produktivdaten und einem festen Verantwortlichen für den Betrieb. Für Unternehmen bedeutet das: Vor dem Agenten-Hype lohnt sich die Frage, ob das Problem nicht schon mit bestehender Software lösbar ist.",
+      "source": "https://the-decoder.de/anthropic-raet-unternehmen-erst-pruefen-ob-einfacher-code-statt-eines-ki-agenten-reicht/"
+    },
+    {
+      "tag": "Recht",
+      "date": "08. Dezember 2026",
+      "title": "NYT verklagt SpaceX wegen Grok-Chatbot",
+      "text": "Die New York Times wirft Musks Firma vor, Grok mit ihren Artikeln trainiert zu haben und den Chatbot Inhalte nahezu wortgleich wiedergeben zu lassen. Das senke den Traffic auf der eigenen Seite und schade dem Abo-Geschäft. Zuvor hatte die Zeitung bereits OpenAI, Microsoft, Perplexity und Brave verklagt. Für Verlage zeigt der Fall: Lizenzfragen bei KI-Training werden systematisch vor Gericht geklärt, Redaktionen sollten eigene Nutzungsbedingungen und Monitoring im Blick behalten.",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+    },
+    {
+      "tag": "Forschung",
+      "date": "08. Dezember 2026",
+      "title": "Studie: KI überzeugt besser als Profis",
+      "text": "Das britische AI Security Institute hat über zwei Jahre mit mehr als 80.000 Teilnehmenden zur Überzeugungskraft von KI geforscht. Sprachmodelle schlagen demnach Debattier-Weltmeister und erfahrene Spendensammler. Ein zehnminütiges Gespräch mit einer KI verdoppelt sogar die Zahl der Unterschriften unter Petitionen, als Vorteil gilt vor allem das Tempo der Modelle.",
+      "source": "https://the-decoder.de/ki-systeme-sammeln-mehr-spenden-und-unterschriften-als-erfahrene-profis/"
+    },
+    {
       "tag": "Tools",
       "date": "08. Dezember 2026",
       "title": "Suno zeigt künftig Mensch-Anteil an Songs",
@@ -13,48 +55,6 @@
       "title": "n8n zieht Jahresbilanz 2026",
       "text": "n8n zählt jetzt 1,7 Millionen aktive Nutzer monatlich und über 14.000 geteilte Workflow-Vorlagen. Neu sind ein überarbeiteter KI-Assistent, der Workflows baut und selbst Fehler behebt, sowie n8n Agents, die in Slack, Teams oder Discord laufen und sich Genehmigungen vor kritischen Aktionen einholen. Dazu kamen mehr Governance-Funktionen für Unternehmen und eine strategische Investition von SAP, die n8n in deren Agenten-Umgebung Joule Studio einbindet. Für Unternehmen zeigt das: Automatisierung wird zum Teamsport, bei dem klare Rollen und Nachvollziehbarkeit genauso wichtig werden wie die Geschwindigkeit beim Bauen.",
       "source": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/"
-    },
-    {
-      "tag": "Tools",
-      "date": "08. Dezember 2026",
-      "title": "Schriftart Sans AI blockiert Scraper-Bots",
-      "text": "RMIT Australia hat die Schriftart Sans AI entwickelt. Sie ersetzt jedes Zeichen durch einen versteckten Code, den nur die passende Schriftdatei korrekt darstellt. Kopiert oder scraped ein Bot den Text, kommt nur unleserlicher Zeichensalat heraus. Eine Chrome-Erweiterung und ein PDF-Konverter arbeiten lokal und sollen Webtexte sowie Dokumente vor automatisiertem Auslesen schützen, gegen Screenshots mit Texterkennung hilft das Verfahren aber nicht. Für Redaktionen ist das ein Hinweis darauf, wie viel Energie inzwischen in die Abwehr von Bot-Traffic fließt, bevor an echten Schutz vor KI-Training überhaupt zu denken ist.",
-      "source": "https://the-decoder.de/sans-ai-gegen-scraping-neue-schriftart-macht-online-texte-fuer-ki-unlesbar/"
-    },
-    {
-      "tag": "KI-Modelle",
-      "date": "07. Dezember 2026",
-      "title": "Cohere Transcribe 2 führt ASR-Rangliste an",
-      "text": "Cohere hat mit Transcribe 2 und Transcribe 2 Nano zwei offene Modelle zur Spracherkennung veröffentlicht. Transcribe 2 erreicht laut Cohere die beste Platzierung unter offenen Modellen im Open ASR Leaderboard, die kleine Nano-Variante schlägt dabei sogar kommerzielle Dienste. Beide liefern Zeitstempel pro Wort, erkennen die Sprache automatisch und unterstützen 14 Sprachen, darunter Deutsch, unter Apache 2.0. Für Teams, die Transkription in Workflows einbauen wollen, lohnt sich ein Blick auf die kleinere Nano-Variante, da sie bei geringem Ressourcenbedarf kaum Qualität kostet.",
-      "source": "https://the-decoder.de/cohere-transcribe-2-fuehrt-das-open-asr-leaderboard-bei-offenen-modellen-an/"
-    },
-    {
-      "tag": "Recht",
-      "date": "07. Dezember 2026",
-      "title": "Amodei: Drohung von Investor wegen KI-Gesetz",
-      "text": "Anthropic-Chef Dario Amodei berichtet von massivem Druck eines Investors, der das Unternehmen 2024 zur vollständigen Ablehnung des kalifornischen Gesetzentwurfs SB 1047 drängen wollte. Anthropic hatte damals einen Kompromiss gesucht, statt den Entwurf komplett abzulehnen. Amodei kündigt nun an, künftig fünf konkrete Regulierungsmaßnahmen zu unterstützen, darunter Pflichttests, externe Prüfer und eine Wartefrist zur Verlangsamung der KI-Entwicklung. Für Unternehmen zeigt der Fall, wie stark Investoreninteressen und Sicherheitsdebatten bei KI-Regulierung aufeinanderprallen.",
-      "source": "https://the-decoder.de/anthropic-ceo-amodei-berichtet-von-mafia-aehnlicher-drohung-eines-investors-wegen-moeglicher-anti-ki-regulierungen/"
-    },
-    {
-      "tag": "Recht",
-      "date": "07. Dezember 2026",
-      "title": "NSA erwägt Kontrolle über KI-Krypto-Forschung",
-      "text": "Laut Reuters denkt die NSA über Sicherheitsüberprüfungen für KI-Mitarbeiter und Vorabprüfungen von Forschungsergebnissen nach. Grund sind Hinweise von Anthropic, OpenAI und Google auf schnelle Fortschritte bei mathematischen Verfahren, die Verschlüsselung angreifbar machen könnten. Verschlüsselung wurde nicht gebrochen, die Labore hielten es aber mit genug Rechenleistung für möglich. Die NSA reagierte bereits mit einer Warnung und empfiehlt den Umstieg auf quantensichere Verschlüsselung.",
-      "source": "https://the-decoder.de/us-geheimdienst-will-ki-forschung-an-verschluesselungstechnik-einschraenken/"
-    },
-    {
-      "tag": "Markt",
-      "date": "06. Dezember 2026",
-      "title": "YouTube nimmt KI-Musik von Auszahlung aus",
-      "text": "YouTube schließt vollständig KI-generierte Musik von den Ausschüttungen aus seinen Abo-Modellen aus. Zusätzlich kommt ein Tool, das KI-Imitationen von Gesangsstimmen erkennt und Künstlern die Meldung solcher Fälschungen erlaubt. Tidal und Deezer waren mit ähnlichen Schritten vorangegangen, Tidal hat KI-Musik inzwischen sogar ganz verboten. Für die Musikbranche zeigt das: Plattformen ziehen bei der Monetarisierung von KI-Inhalten klare Grenzen, reine KI-Tracks werden zunehmend vom Geldfluss abgeschnitten.",
-      "source": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
-    },
-    {
-      "tag": "Tools",
-      "date": "06. Dezember 2026",
-      "title": "KI-Detektor Pangram: schwach bei Mischtexten",
-      "text": "Pangram-Chef Max Spero räumt ein, dass sein KI-Detektor bei reinen Texten zwar sehr genau arbeitet, bei Mischtexten aus Mensch und KI aber oft danebenliegt. Nur gut 65 Prozent solcher Texte werden korrekt erkannt, fast 28 Prozent gelten fälschlich als rein menschlich. Genau dieser Mischfall ist im KI-Alltag aber der Normalfall. Wer Pangram zur Beschuldigung anderer nutzt, verlässt sich damit auf Werte, die häufig falsch sind.",
-      "source": "https://the-decoder.de/ki-detektor-pangram-versagt-ausgerechnet-dort-wo-menschen-und-ki-zusammenarbeiten/"
     }
   ]
 }
