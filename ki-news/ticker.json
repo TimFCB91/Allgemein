@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "tag": "Tools",
+      "title": "Suno zeigt künftig Mensch-Anteil an Songs"
+    },
+    {
+      "tag": "Tools",
+      "title": "n8n zieht Jahresbilanz 2026"
+    },
+    {
+      "tag": "Tools",
+      "title": "Schriftart Sans AI blockiert Scraper-Bots"
+    },
+    {
       "tag": "KI-Modelle",
       "title": "Cohere Transcribe 2 führt ASR-Rangliste an"
     },
@@ -19,18 +31,6 @@
     {
       "tag": "Tools",
       "title": "KI-Detektor Pangram: schwach bei Mischtexten"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Ai2: günstiges Training für Recherche-Agenten"
-    },
-    {
-      "tag": "Forschung",
-      "title": "KI findet Lücken in Verschlüsselung"
-    },
-    {
-      "tag": "Recht",
-      "title": "Doordash: Datenleck durch KI-Hackerangriff"
     }
   ]
 }
