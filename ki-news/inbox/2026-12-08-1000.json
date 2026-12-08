@@ -1,0 +1,26 @@
+{
+  "lauf": "2026-12-08T09:00:20.007Z",
+  "eintraege": [
+    {
+      "tag": "Tools",
+      "date": "08. Dezember 2026",
+      "title": "Suno zeigt künftig Mensch-Anteil an Songs",
+      "text": "Suno führt Liner Notes ein, private Links, die den menschlichen Aufwand an einem Song dokumentieren. Künstler entscheiden selbst, ob sie diese teilen, Songs mit nachweisbarem menschlichem Anteil können ein Human-authored-Badge erhalten. Hintergrund ist YouTubes Entscheidung, rein KI-generierte Tracks von Ausschüttungen auszuschließen. Wie Suno den Anteil genau misst, bleibt offen. Für Musikplattformen und Verwertungsgesellschaften wird die Frage, was als menschliche Urheberschaft zählt, damit zum zentralen Streitpunkt.",
+      "source": "https://the-decoder.de/sunos-ki-songs-sollen-kuenftig-zeigen-wie-viel-mensch-in-ihnen-steckt/"
+    },
+    {
+      "tag": "Tools",
+      "date": "08. Dezember 2026",
+      "title": "n8n zieht Jahresbilanz 2026",
+      "text": "n8n zählt jetzt 1,7 Millionen aktive Nutzer monatlich und über 14.000 geteilte Workflow-Vorlagen. Neu sind ein überarbeiteter KI-Assistent, der Workflows baut und selbst Fehler behebt, sowie n8n Agents, die in Slack, Teams oder Discord laufen und sich Genehmigungen vor kritischen Aktionen einholen. Dazu kamen mehr Governance-Funktionen für Unternehmen und eine strategische Investition von SAP, die n8n in deren Agenten-Umgebung Joule Studio einbindet. Für Unternehmen zeigt das: Automatisierung wird zum Teamsport, bei dem klare Rollen und Nachvollziehbarkeit genauso wichtig werden wie die Geschwindigkeit beim Bauen.",
+      "source": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/"
+    },
+    {
+      "tag": "Tools",
+      "date": "08. Dezember 2026",
+      "title": "Schriftart Sans AI blockiert Scraper-Bots",
+      "text": "RMIT Australia hat die Schriftart Sans AI entwickelt. Sie ersetzt jedes Zeichen durch einen versteckten Code, den nur die passende Schriftdatei korrekt darstellt. Kopiert oder scraped ein Bot den Text, kommt nur unleserlicher Zeichensalat heraus. Eine Chrome-Erweiterung und ein PDF-Konverter arbeiten lokal und sollen Webtexte sowie Dokumente vor automatisiertem Auslesen schützen, gegen Screenshots mit Texterkennung hilft das Verfahren aber nicht. Für Redaktionen ist das ein Hinweis darauf, wie viel Energie inzwischen in die Abwehr von Bot-Traffic fließt, bevor an echten Schutz vor KI-Training überhaupt zu denken ist.",
+      "source": "https://the-decoder.de/sans-ai-gegen-scraping-neue-schriftart-macht-online-texte-fuer-ki-unlesbar/"
+    }
+  ]
+}
