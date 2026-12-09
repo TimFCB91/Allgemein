@@ -1,6 +1,41 @@
 {
   "items": [
     {
+      "tag": "Agenten",
+      "date": "09. Dezember 2026",
+      "title": "Gemini-Agent nutzt künftig auch GPT und Claude",
+      "text": "Google rollt seinen Gemini-Agenten für Workspace-Kunden weltweit aus. Administratoren können schon jetzt Anthropics Claude dazuschalten, OpenAI-Modelle folgen ab Mitte Dezember testweise. Der Agent wählt automatisch das passende Modell und lässt sich mit Microsoft 365, Salesforce und Slack verbinden. Zusätzlich führt Google spezialisierte Helfer namens Minis ein, die als Team-Mitglieder mit eigener Firmen-Mailadresse Aufgaben wie Briefings oder Ausgabenerfassung übernehmen. Für Unternehmen bedeutet das: Die Wahl des KI-Modells wird zur Konfigurationsfrage statt zur Systementscheidung.",
+      "source": "https://the-decoder.de/google-startet-gemini-agenten-mit-openai-und-anthropic-modellen-und-fuehrt-ki-teamkollegen-namens-minis-ein/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "09. Dezember 2026",
+      "title": "Google startet Gemini-Agent für Workspace",
+      "text": "Google rollt den Gemini-Agenten global aus. Er läuft in der Cloud, greift auf Mails, Dokumente und Kalender zu und ist auch mit Slack verbunden. Zusätzlich lassen sich spezialisierte Minis-Agenten für Teams oder Einzelpersonen bauen, etwa für Checklisten in Chat oder Textvorschläge in Docs. Neben Googles eigenem Gemini-4-Neon-Modell unterstützt der Agent auch Claude Opus 5.5 und Sonnet 5.5, OpenAI-Modelle folgen in Kürze. Für Unternehmen bedeutet das: Workflows lassen sich direkt in bestehende Google-Tools einbetten, ohne auf ein einzelnes Modell festgelegt zu sein.",
+      "source": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+    },
+    {
+      "tag": "Forschung",
+      "date": "09. Dezember 2026",
+      "title": "KI lernt erstmals durch eigenes Üben dazu",
+      "text": "Epoch AI hat getestet, ob Modelle durch Wiederholung besser werden, mit dem Brettspiel Earthborne Rangers. Gemini 4 Carbon erreicht nach acht Übungsrunden 80 Prozent des menschlichen Lernzuwachses. Der Grund: Die Modelle führen gezielter Notizen und lesen sie nach Speicher-Kürzungen zuverlässiger wieder. Der Test zeigt aber auch Grenzen, da Modelle ohne Übung schon viele Ziele lösen und eher Faktenwissen als echtes Lernen gemessen wird.",
+      "source": "https://the-decoder.de/ki-modelle-lernen-erstmals-substanziell-durch-eigenes-ueben-und-kommen-fast-an-menschliche-lernkurve-heran/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "09. Dezember 2026",
+      "title": "Claude: Verbot für Kryptoanalyse-Anfragen",
+      "text": "Anthropic verbietet Claude ab sofort, Methoden zum Knacken gängiger Verschlüsselung zu entwickeln. Grund ist ein Bericht, wonach Claude und OpenAI-Modelle eine Schwachstelle in der Elliptische-Kurven-Kryptografie gefunden haben, die Bitcoin und Banktransaktionen absichert. Betroffen sind laut Anthropic nur wenige Sitzungen, Fehlalarme bei legitimer Forschung sind aber möglich. Parallel behauptet ein Anthropic-Mathematiker, mit Claude weitere zahlentheoretische Durchbrüche erzielt zu haben, Belege fehlen bisher. Für Unternehmen zeigt der Fall, wie schnell KI-Fähigkeiten in sicherheitsrelevante Bereiche vordringen und Anbieter reagieren müssen.",
+      "source": "https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "09. Dezember 2026",
+      "title": "Sicherheitslücken: Finden ja, Fixen nein",
+      "text": "KI-Agenten finden Sicherheitslücken mittlerweile automatisiert und in großer Zahl. Laut einer Analyse von SACR scheitert die Behebung aber an unklaren Zuständigkeiten, Scheinkontrollen und einem zersplitterten Sicherheitsmarkt. Unternehmen brauchen also nicht mehr Warnungen, sondern klare Prozesse, wer die gefundenen Lücken schließt.",
+      "source": "https://the-decoder.de/ki-macht-die-fehlersuche-zur-massenware-doch-die-abwehr-steckt-im-flickenteppich-fest/"
+    },
+    {
       "tag": "KI-Modelle",
       "date": "08. Dezember 2026",
       "title": "Nano Banana 3: Google baut Bild-Editor",
@@ -20,41 +55,6 @@
       "title": "Google Analytics: KI-Jahresrückblick per Chat",
       "text": "Google führt mit Ask Advisor eine Chat-Funktion in Analytics ein, die auf Gemini basiert. Nutzer können Fragen zu Umsatzentwicklung, Conversion-Raten oder Zielgruppen stellen und mit Nachfragen tiefer in die Ursachenanalyse einsteigen, etwa warum die Conversion während Cyber Week eingebrochen ist. Die Funktion läuft aktuell als Beta für englischsprachige Properties. Für Teams, die Reportings auswerten, kann das den Aufwand für die Jahresplanung senken, weil Muster schneller sichtbar werden als bei manueller Dashboard-Analyse.",
       "source": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
-    },
-    {
-      "tag": "Agenten",
-      "date": "08. Dezember 2026",
-      "title": "Anthropic: Nicht jeder Fall braucht einen Agenten",
-      "text": "Anthropic hat einen Leitfaden für den produktiven Einsatz von KI-Agenten veröffentlicht. Ein Prototyp entsteht schnell, der Live-Betrieb dauert aber wegen Systemzugriffen, Sicherheitsprüfungen und Freigaben deutlich länger, besonders in regulierten Branchen. Vorgeschlagen wird ein Prozess in fünf Phasen, beginnend mit der Prüfung, ob einfacher Code statt eines Agenten reicht. Getestet werden soll mit echten Produktivdaten und einem festen Verantwortlichen für den Betrieb. Für Unternehmen bedeutet das: Vor dem Agenten-Hype lohnt sich die Frage, ob das Problem nicht schon mit bestehender Software lösbar ist.",
-      "source": "https://the-decoder.de/anthropic-raet-unternehmen-erst-pruefen-ob-einfacher-code-statt-eines-ki-agenten-reicht/"
-    },
-    {
-      "tag": "Recht",
-      "date": "08. Dezember 2026",
-      "title": "NYT verklagt SpaceX wegen Grok-Chatbot",
-      "text": "Die New York Times wirft Musks Firma vor, Grok mit ihren Artikeln trainiert zu haben und den Chatbot Inhalte nahezu wortgleich wiedergeben zu lassen. Das senke den Traffic auf der eigenen Seite und schade dem Abo-Geschäft. Zuvor hatte die Zeitung bereits OpenAI, Microsoft, Perplexity und Brave verklagt. Für Verlage zeigt der Fall: Lizenzfragen bei KI-Training werden systematisch vor Gericht geklärt, Redaktionen sollten eigene Nutzungsbedingungen und Monitoring im Blick behalten.",
-      "source": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
-    },
-    {
-      "tag": "Forschung",
-      "date": "08. Dezember 2026",
-      "title": "Studie: KI überzeugt besser als Profis",
-      "text": "Das britische AI Security Institute hat über zwei Jahre mit mehr als 80.000 Teilnehmenden zur Überzeugungskraft von KI geforscht. Sprachmodelle schlagen demnach Debattier-Weltmeister und erfahrene Spendensammler. Ein zehnminütiges Gespräch mit einer KI verdoppelt sogar die Zahl der Unterschriften unter Petitionen, als Vorteil gilt vor allem das Tempo der Modelle.",
-      "source": "https://the-decoder.de/ki-systeme-sammeln-mehr-spenden-und-unterschriften-als-erfahrene-profis/"
-    },
-    {
-      "tag": "Tools",
-      "date": "08. Dezember 2026",
-      "title": "Suno zeigt künftig Mensch-Anteil an Songs",
-      "text": "Suno führt Liner Notes ein, private Links, die den menschlichen Aufwand an einem Song dokumentieren. Künstler entscheiden selbst, ob sie diese teilen, Songs mit nachweisbarem menschlichem Anteil können ein Human-authored-Badge erhalten. Hintergrund ist YouTubes Entscheidung, rein KI-generierte Tracks von Ausschüttungen auszuschließen. Wie Suno den Anteil genau misst, bleibt offen. Für Musikplattformen und Verwertungsgesellschaften wird die Frage, was als menschliche Urheberschaft zählt, damit zum zentralen Streitpunkt.",
-      "source": "https://the-decoder.de/sunos-ki-songs-sollen-kuenftig-zeigen-wie-viel-mensch-in-ihnen-steckt/"
-    },
-    {
-      "tag": "Tools",
-      "date": "08. Dezember 2026",
-      "title": "n8n zieht Jahresbilanz 2026",
-      "text": "n8n zählt jetzt 1,7 Millionen aktive Nutzer monatlich und über 14.000 geteilte Workflow-Vorlagen. Neu sind ein überarbeiteter KI-Assistent, der Workflows baut und selbst Fehler behebt, sowie n8n Agents, die in Slack, Teams oder Discord laufen und sich Genehmigungen vor kritischen Aktionen einholen. Dazu kamen mehr Governance-Funktionen für Unternehmen und eine strategische Investition von SAP, die n8n in deren Agenten-Umgebung Joule Studio einbindet. Für Unternehmen zeigt das: Automatisierung wird zum Teamsport, bei dem klare Rollen und Nachvollziehbarkeit genauso wichtig werden wie die Geschwindigkeit beim Bauen.",
-      "source": "https://blog.n8n.io/what-1-7million-builders-taught-us-about-automation-at-work-in-2026/"
     }
   ]
 }
