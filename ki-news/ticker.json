@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "tag": "Recht",
+      "title": "UK: Getty verliert gegen Stability AI"
+    },
+    {
       "tag": "Tools",
       "title": "n8n: Secrets-Management gegen geleakte Keys"
     },
@@ -27,10 +31,6 @@
     {
       "tag": "Forschung",
       "title": "KI lernt erstmals durch eigenes Üben dazu"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Claude: Verbot für Kryptoanalyse-Anfragen"
     }
   ]
 }
