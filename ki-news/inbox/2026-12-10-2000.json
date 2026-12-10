@@ -1,0 +1,12 @@
+{
+  "lauf": "2026-12-10T19:00:10.240Z",
+  "eintraege": [
+    {
+      "tag": "Recht",
+      "date": "10. Dezember 2026",
+      "title": "UK: Getty verliert gegen Stability AI",
+      "text": "Getty wollte Stability AI stoppen, weil importierte Modellgewichte von Stable Diffusion angeblich eine rechtswidrige Kopie darstellen. Das britische Berufungsgericht lehnte ab: Importregeln gelten nur für physische Gegenstände, und ohne gespeicherte Kopie der Fotos gibt es keine rechtswidrige Kopie. Eine einheitliche Linie zu KI-Training gibt es damit weiterhin nicht, in Deutschland bewertet die GEMA-Klage gegen OpenAI ähnliche Fragen bereits anders. Unternehmen müssen sich also weiter auf Einzelfallentscheidungen je Land einstellen.",
+      "source": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/"
+    }
+  ]
+}
