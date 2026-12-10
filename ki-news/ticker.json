@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "tag": "Tools",
+      "title": "n8n: Secrets-Management gegen geleakte Keys"
+    },
+    {
+      "tag": "Recht",
+      "title": "ChatGPT-Wasserzeichen: schwach bei Bearbeitung"
+    },
+    {
+      "tag": "Forschung",
+      "title": "OpenAI beziffert Wasser- und Stromverbrauch"
+    },
+    {
+      "tag": "Forschung",
+      "title": "Anthropic: Modell wehrt sich gegen Training"
+    },
+    {
       "tag": "Agenten",
       "title": "Gemini-Agent nutzt künftig auch GPT und Claude"
     },
@@ -15,22 +31,6 @@
     {
       "tag": "KI-Modelle",
       "title": "Claude: Verbot für Kryptoanalyse-Anfragen"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Sicherheitslücken: Finden ja, Fixen nein"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Nano Banana 3: Google baut Bild-Editor"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Canva: neuer KI-Agent Cora startet"
-    },
-    {
-      "tag": "Tools",
-      "title": "Google Analytics: KI-Jahresrückblick per Chat"
     }
   ]
 }
