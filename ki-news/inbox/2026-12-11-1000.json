@@ -1,0 +1,26 @@
+{
+  "lauf": "2026-12-11T09:00:19.168Z",
+  "eintraege": [
+    {
+      "tag": "KI-Modelle",
+      "date": "11. Dezember 2026",
+      "title": "Google: neue Transcribe-Modelle günstiger",
+      "text": "Google ersetzt seine Gemini-3.5-Transcribe-Modelle durch Gemini Transcribe 1 und Transcribe Live 1. Die Fehlerquote sinkt deutlich, die Antwortzeit beim Live-Modell verbessert sich auf 0,33 Sekunden, und beide Varianten kosten rund ein Drittel weniger. Transcribe 1 erkennt zudem bis zu acht Sprecher gleichzeitig und läuft bereits in Gemini-App, YouTube-Untertiteln, Chrome und über die API. Für Teams, die Audio- oder Videoinhalte automatisch transkribieren, sinken damit sowohl Kosten als auch Nachbearbeitungsaufwand.",
+      "source": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "11. Dezember 2026",
+      "title": "Claude Duet: Anthropics Agent startet offiziell",
+      "text": "Anthropic beendet die Testphase von Claude Duet. Die App wertet E-Mails, Kalender und Chats eigenständig aus, schickt morgens ein Briefing und bereitet Entwürfe zur Freigabe vor. Sie läuft in über 150 Ländern, im EWR, Großbritannien und der Schweiz aber noch nicht. Für riskante Schritte wie Zahlungen bleibt eine ausdrückliche Freigabe Pflicht. Für Teams heißt das: Agenten übernehmen zunehmend ganze Arbeitsabläufe statt einzelner Befehle, Kontrolle über kritische Aktionen bleibt aber nötig.",
+      "source": "https://the-decoder.de/claude-duet-startet-offiziell-anthropics-neuer-arbeitsagent-soll-e-mails-kalender-und-chats-eigenstaendig-im-blick-behalten/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "11. Dezember 2026",
+      "title": "Flung 8B: Black Forest Labs testet Text-Diffusion",
+      "text": "Black Forest Labs überträgt sein Flux-Verfahren von Bildern auf Text und zeigt mit Flung 8B ein Diffusionssprachmodell. Statt Token für Token von links nach rechts zu schreiben, entsteht der Text blockweise aus Rauschen, was mehrere Wörter pro Rechendurchlauf erlaubt. Bei hohem Tempo verliert Flung weniger Qualität als vergleichbare Modelle, bleibt aber hinter großen autoregressiven Modellen zurück. Mit acht Milliarden Parametern ist es als Machbarkeitsstudie gedacht, nicht als Konkurrenz zu aktuellen Spitzenmodellen.",
+      "source": "https://the-decoder.de/black-forest-labs-uebertraegt-sein-flux-verfahren-auf-text-und-zeigt-erstes-sprachmodell/"
+    }
+  ]
+}
