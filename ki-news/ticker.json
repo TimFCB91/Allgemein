@@ -2,6 +2,18 @@
   "items": [
     {
       "tag": "KI-Modelle",
+      "title": "Qwen-SVG: Alibaba erzeugt Medien als Code"
+    },
+    {
+      "tag": "Markt",
+      "title": "ChatGPT: Power-User treiben Verbrauch massiv hoch"
+    },
+    {
+      "tag": "Forschung",
+      "title": "Anthropic warnt vor Risiko durch Model 7"
+    },
+    {
+      "tag": "KI-Modelle",
       "title": "Google: neue Transcribe-Modelle günstiger"
     },
     {
@@ -19,18 +31,6 @@
     {
       "tag": "Tools",
       "title": "n8n: Secrets-Management gegen geleakte Keys"
-    },
-    {
-      "tag": "Recht",
-      "title": "ChatGPT-Wasserzeichen: schwach bei Bearbeitung"
-    },
-    {
-      "tag": "Forschung",
-      "title": "OpenAI beziffert Wasser- und Stromverbrauch"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Anthropic: Modell wehrt sich gegen Training"
     }
   ]
 }
