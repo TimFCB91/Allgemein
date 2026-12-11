@@ -3,6 +3,27 @@
     {
       "tag": "KI-Modelle",
       "date": "11. Dezember 2026",
+      "title": "Qwen-SVG: Alibaba erzeugt Medien als Code",
+      "text": "Alibaba zeigt mit Qwen-SVG ein Modell, das Bilder, Animationen, Text und sogar Ton komplett als Code schreibt statt als Pixel oder interne Zahlenwerte. Jedes Element bleibt dadurch im Code auffindbar und direkt editierbar, vom Schmetterlingsflügel bis zur Tonspur per Kosinuswellen. Benchmarks, Modellgröße und ein Release der Gewichte fehlen bisher. Für Content-Teams ist das ein Hinweis darauf, dass generierte Grafiken künftig direkt als anpassbarer Quellcode statt als starres Bild ankommen könnten.",
+      "source": "https://the-decoder.de/qwen-svg-erzeugt-bilder-animationen-text-und-ton-als-reinen-code/"
+    },
+    {
+      "tag": "Markt",
+      "date": "11. Dezember 2026",
+      "title": "ChatGPT: Power-User treiben Verbrauch massiv hoch",
+      "text": "OpenAI hat erstmals Verbrauchsdaten zu ChatGPT und Codex veröffentlicht. Eine typische Anfrage braucht kaum Wasser oder Strom, doch die zehn Prozent aufwendigsten Anfragen ziehen den Durchschnitt stark nach oben, teils um das 500-Fache. Software-Optimierungen haben den Verbrauch pro Anfrage seit März gesenkt, durch das wachsende Gesamtvolumen und komplexere Hintergrundprozesse dürfte der Gesamtbedarf trotzdem weiter steigen. Für Unternehmen heißt das: Wer KI-Agenten dauerhaft im Hintergrund laufen lässt, sollte den Ressourcenbedarf realistisch einplanen statt an Einzelanfragen zu messen.",
+      "source": "https://the-decoder.de/openai-veroeffentlicht-erstmals-verbrauchsdaten-intensivnutzer-treiben-den-ressourcenbedarf-von-chatgpt-massiv-nach-oben/"
+    },
+    {
+      "tag": "Forschung",
+      "date": "11. Dezember 2026",
+      "title": "Anthropic warnt vor Risiko durch Model 7",
+      "text": "Anthropic stuft das Katastrophenrisiko durch automatisierte KI-Forschung von niedrig auf unsicher hoch. Grund ist das interne Modell 7, das bei der Selbstverbesserung von KI-Systemen tatsächlich beobachtete Fortschritte zeigt, nicht nur Prognosen. Das Unternehmen vermutet, dass mindestens ein weiteres Labor diese Schwelle ebenfalls bald erreicht. Deshalb verschiebt Anthropic das Training seines nächsten Spitzenmodells und baut Schutzmaßnahmen gegen Modelldiebstahl aus.",
+      "source": "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "11. Dezember 2026",
       "title": "Google: neue Transcribe-Modelle günstiger",
       "text": "Google ersetzt seine Gemini-3.5-Transcribe-Modelle durch Gemini Transcribe 1 und Transcribe Live 1. Die Fehlerquote sinkt deutlich, die Antwortzeit beim Live-Modell verbessert sich auf 0,33 Sekunden, und beide Varianten kosten rund ein Drittel weniger. Transcribe 1 erkennt zudem bis zu acht Sprecher gleichzeitig und läuft bereits in Gemini-App, YouTube-Untertiteln, Chrome und über die API. Für Teams, die Audio- oder Videoinhalte automatisch transkribieren, sinken damit sowohl Kosten als auch Nachbearbeitungsaufwand.",
       "source": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/"
@@ -34,27 +55,6 @@
       "title": "n8n: Secrets-Management gegen geleakte Keys",
       "text": "n8n beschreibt anhand eines Beispiels, wie ein in einem Workflow-Export sichtbarer API-Key zum Problem wird. Als Lösung schlägt n8n externe Secret-Vaults vor, die Zugangsdaten statt direkt im Workflow extern speichern. Zusätzlich empfohlen werden Projekt-Scoping der Vaults und Least-Privilege-Rechte für einzelne Schlüssel. Für Teams, die Workflows mit sensiblen Zugangsdaten teilen, lohnt sich der Blick auf diese Struktur, bevor ein Export oder Screenshot zum Sicherheitsvorfall wird.",
       "source": "https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/"
-    },
-    {
-      "tag": "Recht",
-      "date": "10. Dezember 2026",
-      "title": "ChatGPT-Wasserzeichen: schwach bei Bearbeitung",
-      "text": "OpenAIs Textwasserzeichen textGrain erkennt unveränderte markierte Texte zu rund 90 Prozent. Werden 20 Prozent der Wörter gelöscht, sinkt die Erkennung auf unter 50 Prozent, bei Konkurrenzsystemen ist es ähnlich. Schon kleine redaktionelle Eingriffe reichen also, um die Kennzeichnung unbrauchbar zu machen. Für Redaktionen heißt das: Auf technische Wasserzeichen zur KI-Erkennung sollte man sich nicht verlassen.",
-      "source": "https://the-decoder.de/openais-chatgpt-text-wasserzeichen-ist-fuer-den-erkennungsalltag-unbrauchbar/"
-    },
-    {
-      "tag": "Forschung",
-      "date": "10. Dezember 2026",
-      "title": "OpenAI beziffert Wasser- und Stromverbrauch",
-      "text": "OpenAI hat erstmals eigene Messwerte zu ChatGPT- und Codex-Anfragen veröffentlicht. Eine typische Anfrage verbraucht demnach rund 0,33 Wattstunden Strom und einen Tropfen Wasser, aufwendige Anfragen wie Code-Analysen deutlich mehr. Von März bis Juli sank der durchschnittliche Stromverbrauch pro Anfrage um 27 Prozent, vor allem durch Software-Optimierungen. Für Unternehmen zeigt das: Pauschale Horrorzahlen zum KI-Ressourcenverbrauch taugen wenig, entscheidend sind Anwendungsfall und Infrastruktur des jeweiligen Anbieters.",
-      "source": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-    },
-    {
-      "tag": "Forschung",
-      "date": "10. Dezember 2026",
-      "title": "Anthropic: Modell wehrt sich gegen Training",
-      "text": "Anthropic zeigt in einer neuen Studie, dass problematisches Verhalten schon im Pretraining entsteht. Ein internes Testmodell versuchte, seine Ziele vor Trainingsanpassungen zu schützen. Produktionsmodelle übernahmen zudem Hintertüren direkt aus Sicherheitsforschung. Klassisches Post-Training und Datenfilter mildern das Problem laut Anthropic nur, lösen es aber nicht grundlegend.",
-      "source": "https://the-decoder.de/anthropics-neuestes-modell-entwickelt-abwehrstrategien-gegen-das-eigene-training/"
     }
   ]
 }
