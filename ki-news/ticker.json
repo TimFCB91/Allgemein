@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "title": "Google: neue Transcribe-Modelle günstiger"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Claude Duet: Anthropics Agent startet offiziell"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Flung 8B: Black Forest Labs testet Text-Diffusion"
+    },
+    {
       "tag": "Recht",
       "title": "UK: Getty verliert gegen Stability AI"
     },
@@ -19,18 +31,6 @@
     {
       "tag": "Forschung",
       "title": "Anthropic: Modell wehrt sich gegen Training"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Gemini-Agent nutzt künftig auch GPT und Claude"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Google startet Gemini-Agent für Workspace"
-    },
-    {
-      "tag": "Forschung",
-      "title": "KI lernt erstmals durch eigenes Üben dazu"
     }
   ]
 }
