@@ -1,0 +1,26 @@
+{
+  "lauf": "2026-12-11T19:00:18.199Z",
+  "eintraege": [
+    {
+      "tag": "KI-Modelle",
+      "date": "11. Dezember 2026",
+      "title": "Qwen-SVG: Alibaba erzeugt Medien als Code",
+      "text": "Alibaba zeigt mit Qwen-SVG ein Modell, das Bilder, Animationen, Text und sogar Ton komplett als Code schreibt statt als Pixel oder interne Zahlenwerte. Jedes Element bleibt dadurch im Code auffindbar und direkt editierbar, vom Schmetterlingsflügel bis zur Tonspur per Kosinuswellen. Benchmarks, Modellgröße und ein Release der Gewichte fehlen bisher. Für Content-Teams ist das ein Hinweis darauf, dass generierte Grafiken künftig direkt als anpassbarer Quellcode statt als starres Bild ankommen könnten.",
+      "source": "https://the-decoder.de/qwen-svg-erzeugt-bilder-animationen-text-und-ton-als-reinen-code/"
+    },
+    {
+      "tag": "Markt",
+      "date": "11. Dezember 2026",
+      "title": "ChatGPT: Power-User treiben Verbrauch massiv hoch",
+      "text": "OpenAI hat erstmals Verbrauchsdaten zu ChatGPT und Codex veröffentlicht. Eine typische Anfrage braucht kaum Wasser oder Strom, doch die zehn Prozent aufwendigsten Anfragen ziehen den Durchschnitt stark nach oben, teils um das 500-Fache. Software-Optimierungen haben den Verbrauch pro Anfrage seit März gesenkt, durch das wachsende Gesamtvolumen und komplexere Hintergrundprozesse dürfte der Gesamtbedarf trotzdem weiter steigen. Für Unternehmen heißt das: Wer KI-Agenten dauerhaft im Hintergrund laufen lässt, sollte den Ressourcenbedarf realistisch einplanen statt an Einzelanfragen zu messen.",
+      "source": "https://the-decoder.de/openai-veroeffentlicht-erstmals-verbrauchsdaten-intensivnutzer-treiben-den-ressourcenbedarf-von-chatgpt-massiv-nach-oben/"
+    },
+    {
+      "tag": "Forschung",
+      "date": "11. Dezember 2026",
+      "title": "Anthropic warnt vor Risiko durch Model 7",
+      "text": "Anthropic stuft das Katastrophenrisiko durch automatisierte KI-Forschung von niedrig auf unsicher hoch. Grund ist das interne Modell 7, das bei der Selbstverbesserung von KI-Systemen tatsächlich beobachtete Fortschritte zeigt, nicht nur Prognosen. Das Unternehmen vermutet, dass mindestens ein weiteres Labor diese Schwelle ebenfalls bald erreicht. Deshalb verschiebt Anthropic das Training seines nächsten Spitzenmodells und baut Schutzmaßnahmen gegen Modelldiebstahl aus.",
+      "source": "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/"
+    }
+  ]
+}
