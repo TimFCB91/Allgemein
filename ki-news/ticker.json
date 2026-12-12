@@ -2,6 +2,22 @@
   "items": [
     {
       "tag": "Tools",
+      "title": "Codex: Persistenter Modus arbeitet ohne Prompts"
+    },
+    {
+      "tag": "Recht",
+      "title": "UK: Leitlinien für sichere KI-Entwicklung"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Molmo 3: offenes Modell mit Raumgefühl"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Test: KI-Agenten gründen echte Firmen"
+    },
+    {
+      "tag": "Tools",
       "title": "SynthID Detector erkennt jetzt C2PA-Daten"
     },
     {
@@ -15,22 +31,6 @@
     {
       "tag": "Forschung",
       "title": "Anthropic warnt vor KI-Takeoff bis 2029"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Qwen-SVG: Alibaba erzeugt Medien als Code"
-    },
-    {
-      "tag": "Markt",
-      "title": "ChatGPT: Power-User treiben Verbrauch massiv hoch"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Anthropic warnt vor Risiko durch Model 7"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Google: neue Transcribe-Modelle günstiger"
     }
   ]
 }
