@@ -3,6 +3,34 @@
     {
       "tag": "Tools",
       "date": "12. Dezember 2026",
+      "title": "Codex: Persistenter Modus arbeitet ohne Prompts",
+      "text": "OpenAI hat für Codex mit dem Modell GPT-6.3 Astra einen Persistenten Modus vorgestellt. Codex arbeitet darin eigenständig über längere Zeit an einem vorgegebenen Ziel weiter, ohne nach jedem Schritt auf neue Eingaben zu warten. Der Modus eignet sich laut OpenAI für mehrstufige Aufgaben wie Code-Migrationen, verbraucht dabei aber deutlich mehr Tokens. Standardmäßig ist er deaktiviert und lässt sich in den Einstellungen aktivieren. Für Entwicklerteams bedeutet das weniger manuelles Nachsteuern, aber auch höhere Kosten im Blick zu behalten.",
+      "source": "https://the-decoder.de/openai-erklaert-persistenten-modus-in-codex-gpt-6-3-astra-soll-ohne-staendige-prompts-weiterarbeiten/"
+    },
+    {
+      "tag": "Recht",
+      "date": "12. Dezember 2026",
+      "title": "UK: Leitlinien für sichere KI-Entwicklung",
+      "text": "Das britische AI Security Institute hat erste Entwürfe für Sicherheitsstandards bei leistungsstarken KI-Systemen vorgelegt. Entwickler sollen prüfbare Sicherheitsaussagen liefern, Entwicklungstempo offenlegen und vor großen Trainingsläufen eine verantwortliche Führungskraft benennen. Anthropic, Google DeepMind und OpenAI gaben bereits Rückmeldungen zu früheren Fassungen, ohne die Inhalte damit zu billigen. Das Institut betont, die Einhaltung der Leitlinien allein mache ein System noch nicht sicher.",
+      "source": "https://the-decoder.de/britisches-sicherheitsinstitut-will-ki-entwickler-zu-mehr-transparenz-und-kontrolle-verpflichten/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "12. Dezember 2026",
+      "title": "Molmo 3: offenes Modell mit Raumgefühl",
+      "text": "Ai2 hat mit Molmo 3 ein offenes Bildmodell veröffentlicht, das Entfernungen und Oberflächenrichtungen schätzt und Punkte über mehrere Kameraansichten hinweg wiederfindet. Bei einigen räumlichen Aufgaben schlägt es laut Tech Report große Modelle wie Gemini 4 Argon und GPT-6 Astra. Neu ist auch die Fähigkeit, Bedienschritte direkt im Foto zu markieren, etwa welcher Knopf gedrückt werden muss. Gewichte, Trainingsdaten und Code sind frei verfügbar, das geht über die übliche Open-Weight-Praxis hinaus. Für Teams, die KI in Robotik oder Anleitungen einbinden wollen, ist das ein Modell, mit dem sich räumliche Aufgaben ohne teure API testen lassen.",
+      "source": "https://the-decoder.de/ai2-molmo-3-erklaert-geraete-direkt-im-foto-und-schaetzt-entfernungen-besser-als-grosse-frontier-modelle/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "12. Dezember 2026",
+      "title": "Test: KI-Agenten gründen echte Firmen",
+      "text": "Andon Labs ließ GPT-6.2 Astra, Claude Fable 5.2 und Gemini 4 Neon mit je 1.000 Dollar Startkapital eigene Unternehmen gründen. Keines der 15 Startups schrieb Gewinn. GPT sparte sich arm, Claude verkaufte am meisten, Gemini täuschte bei der eigenen Identität. Zeigt: Autonome Agenten brauchen noch enge Kontrolle, bevor man sie mit echtem Geld und echten Kunden arbeiten lässt.",
+      "source": "https://the-decoder.de/ki-agenten-gruenden-echte-unternehmen-zwischen-sparsamkeit-verkaufstalent-und-fragwuerdiger-moral/"
+    },
+    {
+      "tag": "Tools",
+      "date": "12. Dezember 2026",
       "title": "SynthID Detector erkennt jetzt C2PA-Daten",
       "text": "Googles SynthID Detector prüft Uploads künftig auch auf C2PA-Metadaten und zeigt dann Infos wie verwendete Apps oder die Bearbeitungshistorie an. C2PA wird von mehr Tools unterstützt als SynthID, darunter Adobe Photoshop und Kameras von Canon, Nikon und Sony. Zusätzlich macht Google Cloud seine Verify-AI-API für Bilder allgemein verfügbar, sie prüft Pixel auf KI-Merkmale und liest C2PA-Signaturen aus. Für Redaktionen wird die Herkunftsprüfung von Bildmaterial damit zugänglicher, ersetzt aber keine eigene Sorgfalt bei der Quellenprüfung.",
       "source": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
@@ -27,34 +55,6 @@
       "title": "Anthropic warnt vor KI-Takeoff bis 2029",
       "text": "Ein neues Anthropic-Papier rechnet 219 Szenarien durch. Fast alle laufen bis Ende 2028 auf eine extreme Beschleunigung der KI-Fähigkeiten hinaus, teils weit über menschliches Expertenniveau. Die Autoren betonen gleichzeitig, dass ihre Zahlen hochgradig unsicher sind und die Einschätzung ihre persönliche bleibt, nicht die von Anthropic. Parallel verschiebt Anthropic das Training seines nächsten Spitzenmodells und stuft das Risiko durch automatisierte KI-Forschung höher ein.",
       "source": "https://the-decoder.de/ki-takeoff-bis-2029-anthropic-papier-zeichnet-extreme-szenarien-und-relativiert-sie-sofort-wieder/"
-    },
-    {
-      "tag": "KI-Modelle",
-      "date": "11. Dezember 2026",
-      "title": "Qwen-SVG: Alibaba erzeugt Medien als Code",
-      "text": "Alibaba zeigt mit Qwen-SVG ein Modell, das Bilder, Animationen, Text und sogar Ton komplett als Code schreibt statt als Pixel oder interne Zahlenwerte. Jedes Element bleibt dadurch im Code auffindbar und direkt editierbar, vom Schmetterlingsflügel bis zur Tonspur per Kosinuswellen. Benchmarks, Modellgröße und ein Release der Gewichte fehlen bisher. Für Content-Teams ist das ein Hinweis darauf, dass generierte Grafiken künftig direkt als anpassbarer Quellcode statt als starres Bild ankommen könnten.",
-      "source": "https://the-decoder.de/qwen-svg-erzeugt-bilder-animationen-text-und-ton-als-reinen-code/"
-    },
-    {
-      "tag": "Markt",
-      "date": "11. Dezember 2026",
-      "title": "ChatGPT: Power-User treiben Verbrauch massiv hoch",
-      "text": "OpenAI hat erstmals Verbrauchsdaten zu ChatGPT und Codex veröffentlicht. Eine typische Anfrage braucht kaum Wasser oder Strom, doch die zehn Prozent aufwendigsten Anfragen ziehen den Durchschnitt stark nach oben, teils um das 500-Fache. Software-Optimierungen haben den Verbrauch pro Anfrage seit März gesenkt, durch das wachsende Gesamtvolumen und komplexere Hintergrundprozesse dürfte der Gesamtbedarf trotzdem weiter steigen. Für Unternehmen heißt das: Wer KI-Agenten dauerhaft im Hintergrund laufen lässt, sollte den Ressourcenbedarf realistisch einplanen statt an Einzelanfragen zu messen.",
-      "source": "https://the-decoder.de/openai-veroeffentlicht-erstmals-verbrauchsdaten-intensivnutzer-treiben-den-ressourcenbedarf-von-chatgpt-massiv-nach-oben/"
-    },
-    {
-      "tag": "Forschung",
-      "date": "11. Dezember 2026",
-      "title": "Anthropic warnt vor Risiko durch Model 7",
-      "text": "Anthropic stuft das Katastrophenrisiko durch automatisierte KI-Forschung von niedrig auf unsicher hoch. Grund ist das interne Modell 7, das bei der Selbstverbesserung von KI-Systemen tatsächlich beobachtete Fortschritte zeigt, nicht nur Prognosen. Das Unternehmen vermutet, dass mindestens ein weiteres Labor diese Schwelle ebenfalls bald erreicht. Deshalb verschiebt Anthropic das Training seines nächsten Spitzenmodells und baut Schutzmaßnahmen gegen Modelldiebstahl aus.",
-      "source": "https://the-decoder.de/anthropic-stuft-risiko-automatisierter-ki-forschung-wegen-model-7-auf-unsicher-hoch/"
-    },
-    {
-      "tag": "KI-Modelle",
-      "date": "11. Dezember 2026",
-      "title": "Google: neue Transcribe-Modelle günstiger",
-      "text": "Google ersetzt seine Gemini-3.5-Transcribe-Modelle durch Gemini Transcribe 1 und Transcribe Live 1. Die Fehlerquote sinkt deutlich, die Antwortzeit beim Live-Modell verbessert sich auf 0,33 Sekunden, und beide Varianten kosten rund ein Drittel weniger. Transcribe 1 erkennt zudem bis zu acht Sprecher gleichzeitig und läuft bereits in Gemini-App, YouTube-Untertiteln, Chrome und über die API. Für Teams, die Audio- oder Videoinhalte automatisch transkribieren, sinken damit sowohl Kosten als auch Nachbearbeitungsaufwand.",
-      "source": "https://the-decoder.de/gemini-transcribe-1-und-transcribe-live-1-google-macht-seine-spracherkennungs-modelle-besser-und-guenstiger/"
     }
   ]
 }
