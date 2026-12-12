@@ -1,0 +1,33 @@
+{
+  "lauf": "2026-12-12T09:00:24.673Z",
+  "eintraege": [
+    {
+      "tag": "Tools",
+      "date": "12. Dezember 2026",
+      "title": "SynthID Detector erkennt jetzt C2PA-Daten",
+      "text": "Googles SynthID Detector prüft Uploads künftig auch auf C2PA-Metadaten und zeigt dann Infos wie verwendete Apps oder die Bearbeitungshistorie an. C2PA wird von mehr Tools unterstützt als SynthID, darunter Adobe Photoshop und Kameras von Canon, Nikon und Sony. Zusätzlich macht Google Cloud seine Verify-AI-API für Bilder allgemein verfügbar, sie prüft Pixel auf KI-Merkmale und liest C2PA-Signaturen aus. Für Redaktionen wird die Herkunftsprüfung von Bildmaterial damit zugänglicher, ersetzt aber keine eigene Sorgfalt bei der Quellenprüfung.",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "12. Dezember 2026",
+      "title": "GPT-6.3 Astra: Audio und Video als Token",
+      "text": "OpenAI hat mit GPT-6.3 Astra den Nachfolger von GPT-6.2 Astra veröffentlicht, keinen Monat nach dessen Start. Neu ist die direkte Verarbeitung von Ton und Video, ohne Umweg über Texttranskripte oder Einzelbilder. Ein persistenter Modus lässt das Modell bis zu einen Tag selbstständig an einer Aufgabe arbeiten und verbessert laut internen Tests Ergebnisse bei komplexen Problemen deutlich. Gleichzeitig steigt die Halluzinationsrate gegenüber dem Vorgänger, Teams sollten Ausgaben bei Fachaufgaben also weiter gegenprüfen.",
+      "source": "https://the-decoder.de/openai-startet-gpt-6-3-astra-mit-staerkeren-multimedia-faehigkeiten/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "12. Dezember 2026",
+      "title": "Midjourney V9: mehr Details, stabile Figuren",
+      "text": "Midjourney stellt alle Nutzer auf das neue Bildmodell V9 um. Es verarbeitet längere Prompts, liefert feinere Details und kann nun auch Typografie, Textabsätze und einfache Diagramme erstellen. Ein Bearbeitungsmodell hält Gesichter über mehrere Szenen stabil, ein neuer 4K-Upscaler ersetzt die bisherige 2K-Version. Parallel kommt eine überarbeitete Weboberfläche mit Live-Vorschau und teilbaren Ordnern.",
+      "source": "https://the-decoder.de/ki-bildgenerator-midjourney-meldet-sich-mit-grossem-v9-update-zurueck/"
+    },
+    {
+      "tag": "Forschung",
+      "date": "12. Dezember 2026",
+      "title": "Anthropic warnt vor KI-Takeoff bis 2029",
+      "text": "Ein neues Anthropic-Papier rechnet 219 Szenarien durch. Fast alle laufen bis Ende 2028 auf eine extreme Beschleunigung der KI-Fähigkeiten hinaus, teils weit über menschliches Expertenniveau. Die Autoren betonen gleichzeitig, dass ihre Zahlen hochgradig unsicher sind und die Einschätzung ihre persönliche bleibt, nicht die von Anthropic. Parallel verschiebt Anthropic das Training seines nächsten Spitzenmodells und stuft das Risiko durch automatisierte KI-Forschung höher ein.",
+      "source": "https://the-decoder.de/ki-takeoff-bis-2029-anthropic-papier-zeichnet-extreme-szenarien-und-relativiert-sie-sofort-wieder/"
+    }
+  ]
+}
