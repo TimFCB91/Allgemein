@@ -1,0 +1,26 @@
+{
+  "lauf": "2026-12-13T19:00:19.659Z",
+  "eintraege": [
+    {
+      "tag": "Forschung",
+      "date": "13. Dezember 2026",
+      "title": "Analyse: KI holt auch bei Kreativität auf",
+      "text": "Der Autor Benjamin Todd widerspricht der These, KI stoße bei Kreativität und Urteilsvermögen an eine feste Grenze. Seine Auswertung von Benchmarks zeigt: Auch bei schwer prüfbaren Aufgaben verbessern sich Modelle ähnlich schnell wie bei Mathematik oder Code, sobald aufwendigere Bewertungsmethoden und mehr Rechenleistung zur Verfügung stehen. Größter Engpass bleibt laut Todd nicht fehlende Kreativität, sondern das kontinuierliche Lernen aus Erfahrung. Für Unternehmen bedeutet das: Planungen sollten nicht auf eine dauerhafte Schutzzone für kreative oder strategische Aufgaben setzen.",
+      "source": "https://the-decoder.de/neue-analyse-widerspricht-ki-kritikern-kreativitaet-und-urteilsvermoegen-sind-kein-dauerhaftes-hindernis/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "13. Dezember 2026",
+      "title": "Nvidia Nanolize: KI kürzt Code um die Hälfte",
+      "text": "Nvidia Research zeigt mit Nanolize ein Verfahren, bei dem KI-Agenten Open-Source-Projekte kompakter neu schreiben. Im Schnitt entstehen dabei 45 bis 59 Prozent weniger Code, die Funktion bleibt erhalten. Eine Firewall trennt den schreibenden Agenten vom Testdesign, damit die KI keine Prüfungen umgehen kann. Der Code steht auf GitHub bereit.",
+      "source": "https://the-decoder.de/nvidias-nanolize-laesst-ki-agenten-aufgeblaehten-code-neu-schreiben-und-spart-so-token/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "13. Dezember 2026",
+      "title": "Management-Prinzipien für KI-Agenten-Teams",
+      "text": "Stanford-Forscher übertragen Erkenntnisse der Organisationsforschung auf Multi-Agenten-Systeme. Ein nach solchen Prinzipien strukturiertes System löste 78 Prozent schwieriger Matheaufgaben, unabhängig arbeitende Agenten nur 35 Prozent. Der Haken: Die Koordination kostete fast dreimal so viel. Für Teams, die Agentensysteme aufbauen, zeigt das: Struktur und Rollenverteilung bringen mehr als pure Rechenleistung, aber nicht umsonst.",
+      "source": "https://the-decoder.de/ki-agenten-wuerden-besser-arbeiten-wenn-sie-sich-wie-menschen-organisieren/"
+    }
+  ]
+}
