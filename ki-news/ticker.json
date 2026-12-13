@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "tag": "Forschung",
+      "title": "Analyse: KI holt auch bei Kreativität auf"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Nvidia Nanolize: KI kürzt Code um die Hälfte"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Management-Prinzipien für KI-Agenten-Teams"
+    },
+    {
       "tag": "Tools",
       "title": "Codex: Persistenter Modus arbeitet ohne Prompts"
     },
@@ -19,18 +31,6 @@
     {
       "tag": "Tools",
       "title": "SynthID Detector erkennt jetzt C2PA-Daten"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "GPT-6.3 Astra: Audio und Video als Token"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Midjourney V9: mehr Details, stabile Figuren"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Anthropic warnt vor KI-Takeoff bis 2029"
     }
   ]
 }
