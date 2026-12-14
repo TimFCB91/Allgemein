@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "tag": "Markt",
+      "title": "Anthropic-Umfrage: Angst vor KI-Abhängigkeit"
+    },
+    {
       "tag": "Forschung",
       "title": "Analyse: KI holt auch bei Kreativität auf"
     },
@@ -27,10 +31,6 @@
     {
       "tag": "Agenten",
       "title": "Test: KI-Agenten gründen echte Firmen"
-    },
-    {
-      "tag": "Tools",
-      "title": "SynthID Detector erkennt jetzt C2PA-Daten"
     }
   ]
 }
