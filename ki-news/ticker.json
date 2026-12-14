@@ -1,36 +1,36 @@
 {
   "items": [
     {
+      "tag": "Tools",
+      "title": "ChatGPT: Work-Modus verschwindet als Reiter"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Google macht Gemini zum eigenen Agenten"
+    },
+    {
+      "tag": "Tools",
+      "title": "n8n: Nutzerverwaltung per SCIM"
+    },
+    {
+      "tag": "Agenten",
+      "title": "n8n zeigt Muster für sichere KI-Agenten"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Deepseek V4.1-Flash-1214: mehr Tempo"
+    },
+    {
+      "tag": "Markt",
+      "title": "Südkorea startet eigenen KI-Dienst"
+    },
+    {
       "tag": "Markt",
       "title": "Anthropic-Umfrage: Angst vor KI-Abhängigkeit"
     },
     {
       "tag": "Forschung",
       "title": "Analyse: KI holt auch bei Kreativität auf"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Nvidia Nanolize: KI kürzt Code um die Hälfte"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Management-Prinzipien für KI-Agenten-Teams"
-    },
-    {
-      "tag": "Tools",
-      "title": "Codex: Persistenter Modus arbeitet ohne Prompts"
-    },
-    {
-      "tag": "Recht",
-      "title": "UK: Leitlinien für sichere KI-Entwicklung"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Molmo 3: offenes Modell mit Raumgefühl"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Test: KI-Agenten gründen echte Firmen"
     }
   ]
 }
