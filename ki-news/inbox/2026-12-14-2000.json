@@ -1,0 +1,47 @@
+{
+  "lauf": "2026-12-14T19:00:36.679Z",
+  "eintraege": [
+    {
+      "tag": "Tools",
+      "date": "14. Dezember 2026",
+      "title": "ChatGPT: Work-Modus verschwindet als Reiter",
+      "text": "OpenAI löst die getrennten Reiter für Chat und Work auf. ChatGPT erkennt künftig selbst, ob eine Anfrage nur eine Antwort braucht oder einen Agenten mit Browser-Zugriff erfordert, und schaltet die Denkstufe automatisch hoch. Abschalten lässt sich das über die Einstellungen, dann schlägt ChatGPT Aktionen nur noch vor. Plus-, Pro- und Business-Tarife teilen sich dabei ein gemeinsames Token-Kontingent mit Codex, reine Textchats im Instant-Modus bleiben unbegrenzt. Für Teams heißt das: Automatisierte Abläufe in ChatGPT sollten auf Kontingent-Verbrauch geprüft werden, bevor sie fest eingeplant werden.",
+      "source": "https://the-decoder.de/openai-schafft-work-ab-chatgpt-wird-standardmaessig-zum-voll-agenten-system/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "14. Dezember 2026",
+      "title": "Google macht Gemini zum eigenen Agenten",
+      "text": "Google startet einen neuen Agent-Tab in der Gemini-App, zunächst in den USA, Kanada, Australien und Südkorea. Der Assistent merkt sich Konversationen, erstellt morgens eine Übersicht mit Terminen und Prioritäten und erledigt Aufgaben wie Ticketkäufe im Hintergrund über isolierte virtuelle Maschinen. Weltweit kommt zudem Gemini 4 Live, das Sprach- und Kameraeingaben mit eigenständigen Hintergrundaufgaben verbindet. Für Unternehmen zeigt sich hier ein Trend weg vom reinen Chat hin zu Assistenten, die Aufgaben selbstständig weiterführen, was Prozesse und Freigaben in Redaktionen künftig betrifft.",
+      "source": "https://the-decoder.de/google-startet-neuen-gemini-agenten-und-ruestet-gemini-live-weltweit-mit-gemini-4-live-auf/"
+    },
+    {
+      "tag": "Tools",
+      "date": "14. Dezember 2026",
+      "title": "n8n: Nutzerverwaltung per SCIM",
+      "text": "n8n unterstützt jetzt SCIM 2.0 für die Verwaltung von Konten über Identity-Provider wie Okta oder Microsoft Entra ID. Neue Mitarbeiter, Änderungen und Austritte werden automatisch mit n8n synchronisiert, manuelles Nachpflegen entfällt. Die Funktion steht für n8n Enterprise in der Cloud und selbst gehosteten Instanzen ab Version 2.50.0 zur Verfügung, vorausgesetzt SSO ist bereits eingerichtet. Für Unternehmen mit mehreren Teams auf n8n reduziert das den administrativen Aufwand bei Onboarding und Offboarding spürbar.",
+      "source": "https://blog.n8n.io/introducing-scim-provisioning-n8n-access-that-follows-your-identity-provider/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "14. Dezember 2026",
+      "title": "n8n zeigt Muster für sichere KI-Agenten",
+      "text": "n8n beschreibt in einem Playbook, wie Agenten in Workflows zusätzliche Werkzeuge bekommen, etwa über fertige Nodes, HTTP-Requests oder das Model Context Protocol. Kern ist die Trennung zwischen direktem Werkzeugzugriff und einer deterministischen Prüfschicht, die riskante Aktionen wie Rückerstattungen erst nach festen Regeln freigibt. Zusätzlich zeigt der Artikel, wie Fallback-Modelle Ausfälle einzelner Anbieter abfedern. Für Teams, die Agenten produktiv einsetzen, liefert das einen konkreten Bauplan, um Reichweite und Kontrolle gleichzeitig zu erhöhen.",
+      "source": "https://blog.n8n.io/production-ai-playbook-extending-ai-agent-capabilities-in-workflows/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "14. Dezember 2026",
+      "title": "Deepseek V4.1-Flash-1214: mehr Tempo",
+      "text": "Deepseek hat sein offenes Modell V4.1-Flash aktualisiert. Durch parallele statt sequenzielle Werkzeugaufrufe sollen Agenten-Aufgaben deutlich schneller abgeschlossen werden, Preise und API bleiben unverändert. Zudem verbessert sich laut Deepseek die längerfristige Steuerung von Computern per Bildschirmauslese. Zu proprietären Mittelklasse-Modellen bleibt aber eine spürbare Lücke, Deepseek zieht diesmal später nach als sonst.",
+      "source": "https://the-decoder.de/neues-deepseek-modell-v4-1-flash-1214-kommt-mit-schnelleren-agenten-und-ausgebauter-computersteuerung/"
+    },
+    {
+      "tag": "Markt",
+      "date": "14. Dezember 2026",
+      "title": "Südkorea startet eigenen KI-Dienst",
+      "text": "Südkorea hat mit SK Telecom, KT und Kakao den kostenlosen Dienst AI for All gestartet, eine staatlich unterstützte Alternative zu ChatGPT auf Basis heimischer Modelle. Er soll bei Alltagsaufgaben wie Reservierungen oder Anträgen helfen und ist über Apps, Websites, SMS und teils Fernseher nutzbar. Unabhängige Tests sehen die genutzten Modelle aber deutlich hinter führenden Anthropic-Systemen zurück. Für Unternehmen zeigt der Schritt, dass Staaten zunehmend auf technologische Unabhängigkeit bei KI setzen, auch wenn die Qualität vorerst hinterherhinkt.",
+      "source": "https://the-decoder.de/suedkorea-startet-kostenlosen-ki-dienst-ai-for-all-als-alternative-zu-chatgpt/"
+    }
+  ]
+}
