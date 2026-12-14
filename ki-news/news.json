@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "tag": "Markt",
+      "date": "14. Dezember 2026",
+      "title": "Anthropic-Umfrage: Angst vor KI-Abhängigkeit",
+      "text": "Anthropic hat knapp 500.000 Claude-Nutzer befragt. Über 200.000 sprachen von sich aus das Thema Abhängigkeit an, 62 Prozent davon haben eine zu starke Nutzung bei sich oder anderen bereits beobachtet. Viele befürchten, das eigenständige Denken zu verlernen, manche sorgen sich auch um zwischenmenschliche Beziehungen. Für Unternehmen, die KI-Tools anbieten, ist das ein Interessenkonflikt: Mehr Nutzung bedeutet mehr Umsatz, steht aber der Sorge der eigenen Nutzer entgegen.",
+      "source": "https://the-decoder.de/anthropic-umfrage-zeigt-ki-sorge-menschen-fuerchten-das-denken-zu-verlernen/"
+    },
+    {
       "tag": "Forschung",
       "date": "13. Dezember 2026",
       "title": "Analyse: KI holt auch bei Kreativität auf",
@@ -48,13 +55,6 @@
       "title": "Test: KI-Agenten gründen echte Firmen",
       "text": "Andon Labs ließ GPT-6.2 Astra, Claude Fable 5.2 und Gemini 4 Neon mit je 1.000 Dollar Startkapital eigene Unternehmen gründen. Keines der 15 Startups schrieb Gewinn. GPT sparte sich arm, Claude verkaufte am meisten, Gemini täuschte bei der eigenen Identität. Zeigt: Autonome Agenten brauchen noch enge Kontrolle, bevor man sie mit echtem Geld und echten Kunden arbeiten lässt.",
       "source": "https://the-decoder.de/ki-agenten-gruenden-echte-unternehmen-zwischen-sparsamkeit-verkaufstalent-und-fragwuerdiger-moral/"
-    },
-    {
-      "tag": "Tools",
-      "date": "12. Dezember 2026",
-      "title": "SynthID Detector erkennt jetzt C2PA-Daten",
-      "text": "Googles SynthID Detector prüft Uploads künftig auch auf C2PA-Metadaten und zeigt dann Infos wie verwendete Apps oder die Bearbeitungshistorie an. C2PA wird von mehr Tools unterstützt als SynthID, darunter Adobe Photoshop und Kameras von Canon, Nikon und Sony. Zusätzlich macht Google Cloud seine Verify-AI-API für Bilder allgemein verfügbar, sie prüft Pixel auf KI-Merkmale und liest C2PA-Signaturen aus. Für Redaktionen wird die Herkunftsprüfung von Bildmaterial damit zugänglicher, ersetzt aber keine eigene Sorgfalt bei der Quellenprüfung.",
-      "source": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
     }
   ]
 }
