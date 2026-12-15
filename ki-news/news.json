@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "tag": "Agenten",
+      "date": "15. Dezember 2026",
+      "title": "OpenAI: ChatGPT steuert PC per Videostream",
+      "text": "OpenAI hat mit Skydive eine neue Computersteuerung für ChatGPT vorgestellt. Statt per Screenshot-Schleife sieht das Modell den Bildschirm jetzt als durchgehenden Videostream und reagiert laut OpenAI deutlich schneller als die bisherige Lösung. Verfügbar ist Skydive zunächst für Pro- und Business-Nutzer auf macOS außerhalb Europas, für EU, Schweiz, UK und Windows soll es folgen. Für Teams, die Automatisierung am Desktop planen, lohnt sich ein Blick auf die genannten Sicherheitsmechanismen, bevor produktive Workflows daran hängen.",
+      "source": "https://the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream/"
+    },
+    {
+      "tag": "Recht",
+      "date": "15. Dezember 2026",
+      "title": "Governance: Versicherungen statt KI-Behörde?",
+      "text": "Ein OpenAI-Gastbeitrag schlägt vor, Kontrollverlust bei internen KI-Deployments über Versicherungen abzusichern statt über eine FDA-ähnliche Zulassungsbehörde. Versicherer würden unabhängige Prüfstellen beauftragen und Risiken über Prämien bepreisen, statt dass der Staat Modelle freigeben muss. Kann kein Versicherer das Risiko wirtschaftlich tragen, wäre das ein Marktsignal für staatliches Eingreifen. Für Unternehmen, die mit KI-Agenten arbeiten, zeigt das: Haftungsfragen und Risikobewertung werden zum festen Bestandteil der Modellauswahl, nicht nur Leistung und Preis.",
+      "source": "https://openai.com/index/is-insurance-the-answer"
+    },
+    {
+      "tag": "Forschung",
+      "date": "15. Dezember 2026",
+      "title": "OpenAI: Menschen sollen KI weiter verstehen",
+      "text": "OpenAI warnt davor, Entscheidungen zunehmend an KI-Systeme abzugeben, ohne die Ergebnisse noch nachvollziehen zu können. Das Unternehmen will Modelle so trainieren, dass sie ihre Arbeit erklären und für Menschen prüfbar bleiben. Volle rekursive Selbstverbesserung ohne menschliche Kontrolle lehnt OpenAI explizit ab, auch wenn das Fortschritt verlangsamt. Für Unternehmen, die KI-Workflows aufbauen, ist das ein Hinweis: Nachvollziehbarkeit sollte von Anfang an mitgeplant werden, nicht erst, wenn Entscheidungen nicht mehr überprüfbar sind.",
+      "source": "https://openai.com/index/preserving-human-understanding"
+    },
+    {
       "tag": "Tools",
       "date": "14. Dezember 2026",
       "title": "ChatGPT: Work-Modus verschwindet als Reiter",
@@ -34,27 +55,6 @@
       "title": "Deepseek V4.1-Flash-1214: mehr Tempo",
       "text": "Deepseek hat sein offenes Modell V4.1-Flash aktualisiert. Durch parallele statt sequenzielle Werkzeugaufrufe sollen Agenten-Aufgaben deutlich schneller abgeschlossen werden, Preise und API bleiben unverändert. Zudem verbessert sich laut Deepseek die längerfristige Steuerung von Computern per Bildschirmauslese. Zu proprietären Mittelklasse-Modellen bleibt aber eine spürbare Lücke, Deepseek zieht diesmal später nach als sonst.",
       "source": "https://the-decoder.de/neues-deepseek-modell-v4-1-flash-1214-kommt-mit-schnelleren-agenten-und-ausgebauter-computersteuerung/"
-    },
-    {
-      "tag": "Markt",
-      "date": "14. Dezember 2026",
-      "title": "Südkorea startet eigenen KI-Dienst",
-      "text": "Südkorea hat mit SK Telecom, KT und Kakao den kostenlosen Dienst AI for All gestartet, eine staatlich unterstützte Alternative zu ChatGPT auf Basis heimischer Modelle. Er soll bei Alltagsaufgaben wie Reservierungen oder Anträgen helfen und ist über Apps, Websites, SMS und teils Fernseher nutzbar. Unabhängige Tests sehen die genutzten Modelle aber deutlich hinter führenden Anthropic-Systemen zurück. Für Unternehmen zeigt der Schritt, dass Staaten zunehmend auf technologische Unabhängigkeit bei KI setzen, auch wenn die Qualität vorerst hinterherhinkt.",
-      "source": "https://the-decoder.de/suedkorea-startet-kostenlosen-ki-dienst-ai-for-all-als-alternative-zu-chatgpt/"
-    },
-    {
-      "tag": "Markt",
-      "date": "14. Dezember 2026",
-      "title": "Anthropic-Umfrage: Angst vor KI-Abhängigkeit",
-      "text": "Anthropic hat knapp 500.000 Claude-Nutzer befragt. Über 200.000 sprachen von sich aus das Thema Abhängigkeit an, 62 Prozent davon haben eine zu starke Nutzung bei sich oder anderen bereits beobachtet. Viele befürchten, das eigenständige Denken zu verlernen, manche sorgen sich auch um zwischenmenschliche Beziehungen. Für Unternehmen, die KI-Tools anbieten, ist das ein Interessenkonflikt: Mehr Nutzung bedeutet mehr Umsatz, steht aber der Sorge der eigenen Nutzer entgegen.",
-      "source": "https://the-decoder.de/anthropic-umfrage-zeigt-ki-sorge-menschen-fuerchten-das-denken-zu-verlernen/"
-    },
-    {
-      "tag": "Forschung",
-      "date": "13. Dezember 2026",
-      "title": "Analyse: KI holt auch bei Kreativität auf",
-      "text": "Der Autor Benjamin Todd widerspricht der These, KI stoße bei Kreativität und Urteilsvermögen an eine feste Grenze. Seine Auswertung von Benchmarks zeigt: Auch bei schwer prüfbaren Aufgaben verbessern sich Modelle ähnlich schnell wie bei Mathematik oder Code, sobald aufwendigere Bewertungsmethoden und mehr Rechenleistung zur Verfügung stehen. Größter Engpass bleibt laut Todd nicht fehlende Kreativität, sondern das kontinuierliche Lernen aus Erfahrung. Für Unternehmen bedeutet das: Planungen sollten nicht auf eine dauerhafte Schutzzone für kreative oder strategische Aufgaben setzen.",
-      "source": "https://the-decoder.de/neue-analyse-widerspricht-ki-kritikern-kreativitaet-und-urteilsvermoegen-sind-kein-dauerhaftes-hindernis/"
     }
   ]
 }
