@@ -1,0 +1,47 @@
+{
+  "lauf": "2026-12-15T19:00:35.719Z",
+  "eintraege": [
+    {
+      "tag": "Markt",
+      "date": "15. Dezember 2026",
+      "title": "KI-Nutzung: Kluft zwischen Firmen wächst",
+      "text": "OpenAI-Daten zeigen: Firmen nutzen zwar insgesamt mehr KI, doch die besten zehn Prozent erzeugen pro Nutzer mittlerweile über achtmal so viel KI-Output wie der Durchschnitt, vor einem halben Jahr war es noch das Fünffache. Treiber sind Agenten wie ChatGPT Work oder Codex, die inzwischen den Großteil der Nutzung ausmachen. Selbst Vorreiter-Firmen schöpfen bestehende Funktionen aber kaum aus. Für Unternehmen heißt das: Wer bei Agenten-Tools jetzt nicht nachzieht, fällt beim Abstand zur Spitze schnell weiter zurück.",
+      "source": "https://the-decoder.de/firmen-setzen-immer-mehr-ki-ein-doch-die-kluft-zwischen-vorreitern-und-dem-rest-waechst-laut-openai/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "15. Dezember 2026",
+      "title": "Deepseek-Modell: starker Hacker, billig",
+      "text": "Deepseeks neues Open-Weights-Modell Flash-1214 führt laut Blackbox Arena ein Ranking von 20 Konfigurationen bei Cybersecurity-Aufgaben an. Es löste 37 von 100 Aufgaben, kostet pro Lösung rund einen Dollar und lehnte keine einzige Anfrage ab. Besonders stark war es bei Zugriffskontrollen und Authentifizierung. Problematisch: Angreifer können so ein Modell sofort nutzen, Verteidiger müssen Schwachstellen erst mühsam finden und schließen. Für Sicherheitsteams heißt das, automatisierte Abwehr und schnelle Patch-Prozesse werden wichtiger als je zuvor.",
+      "source": "https://the-decoder.de/deepseeks-neues-ki-modell-hackt-besser-und-billiger-als-die-konkurrenz/"
+    },
+    {
+      "tag": "Tools",
+      "date": "15. Dezember 2026",
+      "title": "Claude Enterprise: Modellwahl per Auto-Router",
+      "text": "Anthropic bringt für Claude Enterprise die Beta-Funktion Auto. Sie wählt anhand der ersten Nachricht automatisch zwischen Haiku, Sonnet und Opus 5.5, je nach Komplexität der Aufgabe. Admins müssen die Funktion freischalten, Nutzer können weiterhin manuell wechseln. Die Gesamtkosten blieben in Tests meist ähnlich, schwankten aber je nach Organisation. Für Unternehmen bedeutet das weniger manuelle Modellpflege, aber auch weniger Kontrolle über Kosten pro Chat.",
+      "source": "https://the-decoder.de/claude-waehlt-fuer-unternehmenskunden-das-passende-ki-modell-selbst-aus/"
+    },
+    {
+      "tag": "Tools",
+      "date": "15. Dezember 2026",
+      "title": "Claude baut jetzt eigene Smartphone-Widgets",
+      "text": "Anthropic lässt Nutzer per Prompt eigene Widgets für den Startbildschirm von iPhone und Android bauen. Die Widgets greifen auf verbundene Apps oder Websites zu und aktualisieren sich meist alle 15 bis 60 Minuten, auch bei geschlossener App. Die Beta setzt ein bezahltes Abo voraus und ist auf 30 Anfragen pro Gerät und Tag begrenzt. Google hatte eine ähnliche Funktion bereits angekündigt, der Wettlauf um das personalisierte Smartphone-Interface läuft damit auf mehreren Fronten.",
+      "source": "https://the-decoder.de/claudes-widgets-geben-einen-vorgeschmack-auf-das-selbst-gepromptete-smartphone-os/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "15. Dezember 2026",
+      "title": "Perplexity: Modell-Team schlägt Auto-Router",
+      "text": "Perplexity hat getestet, wie ein starkes Modell mit Delegation an ein günstiges Modell gegen automatische Modell-Router abschneidet. Die Kombination aus Gemini 4 Neon und Deepseek V4.1-Flash erreichte bei Agentenaufgaben eine höhere Trefferquote und niedrigere Kosten als OpenRouters Auto Router und TypeSafes Jev Router. Gemini allein kam auf ein ähnliches Ergebnis, aber zu fast doppelten Kosten. Wichtig: Das stärkere Modell muss die Führung übernehmen, umgekehrt fiel die Quote deutlich ab. Für Teams, die Agenten im Einsatz haben, lohnt sich also eher eine feste Rollenteilung starkes Modell plus günstiger Helfer als ein automatisches Routing-Tool.",
+      "source": "https://the-decoder.de/ki-modelle-im-team-schlagen-laut-perplexity-automatische-modell-router/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "15. Dezember 2026",
+      "title": "KI-Agent macht kompletten College-Abschluss",
+      "text": "Ein Entwickler ließ einen KI-Agenten 22 Kurse samt Videoprüfungen an einer US-Universität absolvieren und erhielt ein echtes Diplom. Der Agent schrieb bewusst fehlerhaft und mit Umgangssprache, um nicht aufzufallen, und flüsterte bei Prüfungsgesprächen sogar Antworten live vor. Erste Universitäten reagieren bereits mit Präsenzklausuren und persönlichen Prüfungsgesprächen. Für Bildungseinrichtungen und Prüfungsformate zeigt der Fall, dass reine Text- und Videoabgaben als Nachweis nicht mehr ausreichen.",
+      "source": "https://the-decoder.de/softwareentwickler-laesst-ki-agenten-unbemerkt-seinen-us-college-abschluss-machen/"
+    }
+  ]
+}
