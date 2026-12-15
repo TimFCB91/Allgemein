@@ -1,0 +1,26 @@
+{
+  "lauf": "2026-12-15T09:00:19.808Z",
+  "eintraege": [
+    {
+      "tag": "Agenten",
+      "date": "15. Dezember 2026",
+      "title": "OpenAI: ChatGPT steuert PC per Videostream",
+      "text": "OpenAI hat mit Skydive eine neue Computersteuerung für ChatGPT vorgestellt. Statt per Screenshot-Schleife sieht das Modell den Bildschirm jetzt als durchgehenden Videostream und reagiert laut OpenAI deutlich schneller als die bisherige Lösung. Verfügbar ist Skydive zunächst für Pro- und Business-Nutzer auf macOS außerhalb Europas, für EU, Schweiz, UK und Windows soll es folgen. Für Teams, die Automatisierung am Desktop planen, lohnt sich ein Blick auf die genannten Sicherheitsmechanismen, bevor produktive Workflows daran hängen.",
+      "source": "https://the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream/"
+    },
+    {
+      "tag": "Recht",
+      "date": "15. Dezember 2026",
+      "title": "Governance: Versicherungen statt KI-Behörde?",
+      "text": "Ein OpenAI-Gastbeitrag schlägt vor, Kontrollverlust bei internen KI-Deployments über Versicherungen abzusichern statt über eine FDA-ähnliche Zulassungsbehörde. Versicherer würden unabhängige Prüfstellen beauftragen und Risiken über Prämien bepreisen, statt dass der Staat Modelle freigeben muss. Kann kein Versicherer das Risiko wirtschaftlich tragen, wäre das ein Marktsignal für staatliches Eingreifen. Für Unternehmen, die mit KI-Agenten arbeiten, zeigt das: Haftungsfragen und Risikobewertung werden zum festen Bestandteil der Modellauswahl, nicht nur Leistung und Preis.",
+      "source": "https://openai.com/index/is-insurance-the-answer"
+    },
+    {
+      "tag": "Forschung",
+      "date": "15. Dezember 2026",
+      "title": "OpenAI: Menschen sollen KI weiter verstehen",
+      "text": "OpenAI warnt davor, Entscheidungen zunehmend an KI-Systeme abzugeben, ohne die Ergebnisse noch nachvollziehen zu können. Das Unternehmen will Modelle so trainieren, dass sie ihre Arbeit erklären und für Menschen prüfbar bleiben. Volle rekursive Selbstverbesserung ohne menschliche Kontrolle lehnt OpenAI explizit ab, auch wenn das Fortschritt verlangsamt. Für Unternehmen, die KI-Workflows aufbauen, ist das ein Hinweis: Nachvollziehbarkeit sollte von Anfang an mitgeplant werden, nicht erst, wenn Entscheidungen nicht mehr überprüfbar sind.",
+      "source": "https://openai.com/index/preserving-human-understanding"
+    }
+  ]
+}
