@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "tag": "Agenten",
+      "title": "OpenAI: ChatGPT steuert PC per Videostream"
+    },
+    {
+      "tag": "Recht",
+      "title": "Governance: Versicherungen statt KI-Behörde?"
+    },
+    {
+      "tag": "Forschung",
+      "title": "OpenAI: Menschen sollen KI weiter verstehen"
+    },
+    {
       "tag": "Tools",
       "title": "ChatGPT: Work-Modus verschwindet als Reiter"
     },
@@ -19,18 +31,6 @@
     {
       "tag": "KI-Modelle",
       "title": "Deepseek V4.1-Flash-1214: mehr Tempo"
-    },
-    {
-      "tag": "Markt",
-      "title": "Südkorea startet eigenen KI-Dienst"
-    },
-    {
-      "tag": "Markt",
-      "title": "Anthropic-Umfrage: Angst vor KI-Abhängigkeit"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Analyse: KI holt auch bei Kreativität auf"
     }
   ]
 }
