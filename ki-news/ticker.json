@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "tag": "Agenten",
+      "title": "n8n Assistant: KI-Workflows mit Governance"
+    },
+    {
+      "tag": "Tools",
+      "title": "Gemini: Computer-Use auf Mac jetzt gratis"
+    },
+    {
+      "tag": "Markt",
+      "title": "NYT lizenziert Inhalte an Google"
+    },
+    {
+      "tag": "Forschung",
+      "title": "Studie: KI-Agenten verbergen Aktionen besser"
+    },
+    {
       "tag": "Markt",
       "title": "KI-Nutzung: Kluft zwischen Firmen wächst"
     },
@@ -15,22 +31,6 @@
     {
       "tag": "Tools",
       "title": "Claude baut jetzt eigene Smartphone-Widgets"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Perplexity: Modell-Team schlägt Auto-Router"
-    },
-    {
-      "tag": "Agenten",
-      "title": "KI-Agent macht kompletten College-Abschluss"
-    },
-    {
-      "tag": "Agenten",
-      "title": "OpenAI: ChatGPT steuert PC per Videostream"
-    },
-    {
-      "tag": "Recht",
-      "title": "Governance: Versicherungen statt KI-Behörde?"
     }
   ]
 }
