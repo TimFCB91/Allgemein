@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "title": "Gemini Titanium: KI findet über 100 Zero-Days"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "OpenAI warnt vor Kontrollverlust an KI"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Skydive: Schummel-Vorwurf bei Minecraft-Test"
+    },
+    {
+      "tag": "Recht",
+      "title": "Vier US-Staaten verklagen KI-Konzerne"
+    },
+    {
+      "tag": "Recht",
+      "title": "Chatbots vergessen gelöschte Daten nicht"
+    },
+    {
       "tag": "Agenten",
       "title": "n8n Assistant: KI-Workflows mit Governance"
     },
@@ -11,26 +31,6 @@
     {
       "tag": "Markt",
       "title": "NYT lizenziert Inhalte an Google"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Studie: KI-Agenten verbergen Aktionen besser"
-    },
-    {
-      "tag": "Markt",
-      "title": "KI-Nutzung: Kluft zwischen Firmen wächst"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Deepseek-Modell: starker Hacker, billig"
-    },
-    {
-      "tag": "Tools",
-      "title": "Claude Enterprise: Modellwahl per Auto-Router"
-    },
-    {
-      "tag": "Tools",
-      "title": "Claude baut jetzt eigene Smartphone-Widgets"
     }
   ]
 }
