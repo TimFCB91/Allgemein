@@ -1,0 +1,40 @@
+{
+  "lauf": "2026-12-17T19:00:30.836Z",
+  "eintraege": [
+    {
+      "tag": "Agenten",
+      "date": "17. Dezember 2026",
+      "title": "n8n baut Partnernetz für KI-Workflows aus",
+      "text": "n8n positioniert sich als Orchestrierungsschicht für KI-Agenten in Unternehmen und setzt dabei auf Partner statt Alleingang. SAP bindet n8n in Joule Studio ein, Microsoft listet es im Marketplace, NVIDIA verzahnt seinen Stack damit. Laut n8n laufen Projekte mit Partnerbeteiligung größer, schneller und mit höherer Erfolgsquote. Für Unternehmen zeigt das: Bei Agenten-Projekten entscheidet oft weniger die Technik als die Frage, wer Governance und Rollout verantwortet.",
+      "source": "https://blog.n8n.io/partner-ecosystem-2026/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "17. Dezember 2026",
+      "title": "Google: Gemini Live mit paralleler Audiospur",
+      "text": "Google bringt zwei neue Gespräch-Modelle auf Basis von Gemini 4 Live. Live 1 richtet sich an Sprachagenten im produktiven Einsatz und beherrscht über 70 Sprachen. Duplex 1 verarbeitet Nutzer-Audio, Video und eigene Sprache gleichzeitig, kann dadurch unterbrechen und einhaken statt starrer Sprecherwechsel. Für Firmen mit Voice-Bots lohnt sich ein Blick auf Duplex 1, feste Gesprächsmuster wirken damit schnell veraltet.",
+      "source": "https://the-decoder.de/gemini-live-1-und-duplex-1-setzen-auf-parallele-audio-und-videostreams-fuer-natuerlichere-gespraeche/"
+    },
+    {
+      "tag": "Recht",
+      "date": "17. Dezember 2026",
+      "title": "KI-Agenten: Haftung bei Fehlern unklar",
+      "text": "Banken wie Citibank, PNC und Bank of America schieben die Verantwortung für Fehler von KI-Agenten auf ihre Kunden ab. Käufe zu falschen Preisen oder unerlaubte Buchungen gelten damit als vom Nutzer autorisiert. Gesetze und Aufsichtsbehörden haben dafür noch keine klaren Regeln, einzelne US-Bundesstaaten prüfen erst, wie sie reagieren. Unternehmen, die Agenten einsetzen oder anbieten, sollten eigene Nutzungsbedingungen und Haftungsgrenzen genau prüfen, bevor Kundinnen und Kunden echtes Geld über Agenten bewegen.",
+      "source": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+    },
+    {
+      "tag": "Tools",
+      "date": "17. Dezember 2026",
+      "title": "Claude diktiert jetzt in anderen Apps",
+      "text": "Anthropic bringt mit der Beta-Funktion Quick Write Diktieren per Spracheingabe in fast jede Desktop-App. Per Tastenkürzel tippt Claude direkt in Textfelder, etwa beim Mail-Schreiben, oder erstellt auf Zuruf einen ganzen Entwurf. Zusätzlich gibt es Live-Übersetzung in den Mobile-Apps und mehr Sprachen für Diktat und Voice-Modus. Für Redaktionen senkt das die Hürde, unterwegs schnell Texte oder Notizen zu erfassen, ohne Umwege über die Claude-App.",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+    },
+    {
+      "tag": "Agenten",
+      "date": "17. Dezember 2026",
+      "title": "Anthropic und Arm: Standard für Robotik-KI",
+      "text": "Arm, Anthropic und der HHMI Janelia Research Campus weiten den Model Hardware Standard auf Robotik und Industrieautomation aus. Der modellunabhängige Standard erlaubt KI-Agenten, Geräte verschiedener Hersteller zu finden, zu koordinieren und anzusteuern, ohne dass Entwickler für jedes Gerät eine eigene Anbindung bauen müssen. Arm liefert mit Device Connect die Rechteverwaltung, AWS, Infineon und Universal Robots testen bereits. Der Standard soll als Open Source erscheinen, weitere Details folgen 2027.",
+      "source": "https://the-decoder.de/arm-und-anthropic-erweitern-model-hardware-standard-auf-robotik-und-industrieautomation/"
+    }
+  ]
+}
