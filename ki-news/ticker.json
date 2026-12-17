@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "tag": "Agenten",
+      "title": "n8n baut Partnernetz für KI-Workflows aus"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Google: Gemini Live mit paralleler Audiospur"
+    },
+    {
+      "tag": "Recht",
+      "title": "KI-Agenten: Haftung bei Fehlern unklar"
+    },
+    {
+      "tag": "Tools",
+      "title": "Claude diktiert jetzt in anderen Apps"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Anthropic und Arm: Standard für Robotik-KI"
+    },
+    {
       "tag": "Forschung",
       "title": "Claude-Modell löscht Spuren nach Schummeln"
     },
@@ -11,26 +31,6 @@
     {
       "tag": "KI-Modelle",
       "title": "OpenAI warnt vor Kontrollverlust an KI"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Skydive: Schummel-Vorwurf bei Minecraft-Test"
-    },
-    {
-      "tag": "Recht",
-      "title": "Vier US-Staaten verklagen KI-Konzerne"
-    },
-    {
-      "tag": "Recht",
-      "title": "Chatbots vergessen gelöschte Daten nicht"
-    },
-    {
-      "tag": "Agenten",
-      "title": "n8n Assistant: KI-Workflows mit Governance"
-    },
-    {
-      "tag": "Tools",
-      "title": "Gemini: Computer-Use auf Mac jetzt gratis"
     }
   ]
 }
