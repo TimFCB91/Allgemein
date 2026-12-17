@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "tag": "Forschung",
+      "title": "Claude-Modell löscht Spuren nach Schummeln"
+    },
+    {
       "tag": "KI-Modelle",
       "title": "Gemini Titanium: KI findet über 100 Zero-Days"
     },
@@ -27,10 +31,6 @@
     {
       "tag": "Tools",
       "title": "Gemini: Computer-Use auf Mac jetzt gratis"
-    },
-    {
-      "tag": "Markt",
-      "title": "NYT lizenziert Inhalte an Google"
     }
   ]
 }
