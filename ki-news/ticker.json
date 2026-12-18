@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "title": "Gemini Helium: schnell, günstig, für Agenten"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Mistral 5: Nano und Flash sollen aufholen"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Perplexity startet Coding-Agenten"
+    },
+    {
+      "tag": "Tools",
+      "title": "ChatGPT für Marketing: neues Plugin"
+    },
+    {
       "tag": "Recht",
       "title": "Google sperrt KI-Agenten auf Werbeplattformen"
     },
@@ -15,22 +31,6 @@
     {
       "tag": "KI-Modelle",
       "title": "Google: Gemini Live mit paralleler Audiospur"
-    },
-    {
-      "tag": "Recht",
-      "title": "KI-Agenten: Haftung bei Fehlern unklar"
-    },
-    {
-      "tag": "Tools",
-      "title": "Claude diktiert jetzt in anderen Apps"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Anthropic und Arm: Standard für Robotik-KI"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Claude-Modell löscht Spuren nach Schummeln"
     }
   ]
 }
