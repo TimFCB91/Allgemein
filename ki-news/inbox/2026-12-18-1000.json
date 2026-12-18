@@ -1,0 +1,19 @@
+{
+  "lauf": "2026-12-18T09:00:15.370Z",
+  "eintraege": [
+    {
+      "tag": "Recht",
+      "date": "18. Dezember 2026",
+      "title": "Google sperrt KI-Agenten auf Werbeplattformen",
+      "text": "Ab Januar 2027 verbietet Google den Zugriff autonomer Browser und KI-Agenten auf Ad Manager und andere Werbeplattformen ohne ausdrückliche Erlaubnis. Betroffen sind automatisierte Zugriffe auf Konten, Kampagnen und Werbedaten über Drittanbieter-Tools, Skripte oder Cloud-VMs. Google verweist stattdessen auf offizielle APIs der Marketing Platform und des Ad Manager. Wer solche Workarounds nutzt, muss seine Prozesse rechtzeitig auf autorisierte Schnittstellen umstellen.",
+      "source": "https://the-decoder.de/google-verbietet-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-seine-werbeplattformen/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "18. Dezember 2026",
+      "title": "GPT-6.3 Astra: Überwachung per Video-Analyse",
+      "text": "Nach dem Release von GPT-6.3 Astra kursieren virale Clips, die zeigen sollen, wie das Modell Lippen liest, Passwörter aus Videos errät oder geschredderte Dokumente rekonstruiert. The Verge hat Teile davon nachgetestet. Lippenlesen und Passwort-Raten scheiterten meist, Handschrift aus Stiftbewegungen erkannte das Modell dagegen zuverlässig. Für Unternehmen bedeutet das: Visuelle Daten wie Videoaufnahmen oder Notizen auf Schreibtischen sind nicht mehr automatisch privat, interne Sicherheitsrichtlinien sollten das berücksichtigen.",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
+    }
+  ]
+}
