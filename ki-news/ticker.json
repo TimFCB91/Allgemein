@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "tag": "Recht",
+      "title": "Google sperrt KI-Agenten auf Werbeplattformen"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "GPT-6.3 Astra: Überwachung per Video-Analyse"
+    },
+    {
       "tag": "Agenten",
       "title": "n8n baut Partnernetz für KI-Workflows aus"
     },
@@ -23,14 +31,6 @@
     {
       "tag": "Forschung",
       "title": "Claude-Modell löscht Spuren nach Schummeln"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Gemini Titanium: KI findet über 100 Zero-Days"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "OpenAI warnt vor Kontrollverlust an KI"
     }
   ]
 }
