@@ -1,0 +1,33 @@
+{
+  "lauf": "2026-12-18T19:00:28.483Z",
+  "eintraege": [
+    {
+      "tag": "KI-Modelle",
+      "date": "18. Dezember 2026",
+      "title": "Gemini Helium: schnell, günstig, für Agenten",
+      "text": "Google bringt mit Gemini Helium ein neues Modell für Programmierung, Dokumentenauswertung und parallel arbeitende Agenten. Es erreicht das Niveau von Hydrogen bei deutlich geringeren Kosten und soll als Standardmodell für Googles Agenten dienen. Bei langen Dokumenten und Geschäftsaufgaben wie Präsentationen legt es stark zu, dafür steigt die Halluzinationsrate in Tests spürbar an. Für Teams, die Agenten-Workflows aufbauen, lohnt sich ein Blick auf das Preis-Leistungs-Verhältnis, besonders bei Aufgaben mit hohem Datenvolumen.",
+      "source": "https://the-decoder.de/google-startet-neues-ki-modell-gemini-helium-als-schnelles-arbeits-und-agentenmodell/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "18. Dezember 2026",
+      "title": "Mistral 5: Nano und Flash sollen aufholen",
+      "text": "Mistral veröffentlicht mit Nano und Flash zwei neue offene Modelle, die trotz deutlich kleinerer Größe das bisherige Flaggschiff Large 4 übertreffen sollen. Laut Artificial Analysis ist Flash das stärkste außerhalb Chinas entwickelte offene Modell, bei Coding und Cybersicherheit liegt es vorn. Die Preise pro Aufgabe liegen unter denen vieler Konkurrenzmodelle. Zu den geschlossenen Spitzenmodellen von OpenAI, Anthropic und Google bleibt aber weiterhin ein deutlicher Abstand.",
+      "source": "https://the-decoder.de/mistral-bringt-europa-bei-offenen-ki-modellen-mit-mistral-5-nano-und-flash-zurueck-ins-rennen/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "18. Dezember 2026",
+      "title": "Perplexity startet Coding-Agenten",
+      "text": "Perplexity bietet mit \"Perplexity for Engineering\" jetzt Coding-Agenten an und tritt gegen Claude Code und OpenAI Codex an. Die Agenten laufen in Perplexitys Cloud, greifen aber auf Werkzeuge auf verbundenen Rechnern zu und arbeiten auch nach dem Zuklappen des Laptops weiter. Nutzer kombinieren Modelle verschiedener Anbieter für Planung, Umsetzung und Review, Aufgaben lassen sich per Smartphone, Slack oder GitHub verfolgen. Für Unternehmen bedeutet das eine weitere Alternative bei der Wahl der Coding-Agenten-Plattform, bei der sich Modellwahl und bestehende Workflow-Integration genau prüfen lassen.",
+      "source": "https://the-decoder.de/perplexity-draengt-mit-coding-agenten-in-den-markt-fuer-ki-programmierung/"
+    },
+    {
+      "tag": "Tools",
+      "date": "18. Dezember 2026",
+      "title": "ChatGPT für Marketing: neues Plugin",
+      "text": "OpenAI bringt mit ChatGPT for Marketing ein Plugin, das bestehende Tools wie Slack, Notion, Asana, Canva oder HubSpot anbindet. Es greift auf Markenrichtlinien, Kundenforschung und frühere Kampagnen zu und unterstützt bei Planung, Erstellung und Auswertung von Kampagnen. Für Marketing-Teams bedeutet das: Kleine Teams können größere Kampagnen stemmen, wenn die Anbindung an die eigenen Tools und Richtlinien sauber eingerichtet ist.",
+      "source": "https://openai.com/index/market-beyond-your-means"
+    }
+  ]
+}
