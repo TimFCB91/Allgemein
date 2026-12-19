@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "tag": "Forschung",
+      "title": "Vending-Bench 3: GPT-6.3 Astra dominiert fair"
+    },
+    {
       "tag": "KI-Modelle",
       "title": "Gemini Helium: schnell, günstig, für Agenten"
     },
@@ -27,10 +31,6 @@
     {
       "tag": "Agenten",
       "title": "n8n baut Partnernetz für KI-Workflows aus"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Google: Gemini Live mit paralleler Audiospur"
     }
   ]
 }
