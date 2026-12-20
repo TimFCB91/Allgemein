@@ -1,0 +1,33 @@
+{
+  "lauf": "2026-12-20T19:00:27.107Z",
+  "eintraege": [
+    {
+      "tag": "Agenten",
+      "date": "20. Dezember 2026",
+      "title": "KI-Agenten finden Logikfehler in Software",
+      "text": "Anthropic-Forscher zeigen: Einfache KI-Agenten spüren Logikfehler in Software besser auf als komplexe Analysetools. Damit fanden sie unbekannte Fehler in macOS, Linux, dem Rust-Compiler und dem Sicherheitsbaustein Caliptra, wobei nicht alle davon echte Sicherheitslücken sind. Logikfehler galten bisher als schwer automatisiert auffindbar, weil sie keine Abstürze auslösen und von ungeschriebenen Programmregeln abhängen. Für Entwicklerteams bedeutet das: Code-Reviews lassen sich künftig stärker durch Agenten unterstützen, die manuelle Prüfung ersetzen sie aber noch nicht vollständig.",
+      "source": "https://the-decoder.de/einfache-ki-agenten-schlagen-komplexe-analysetools-bei-der-suche-nach-logikfehlern-in-software/"
+    },
+    {
+      "tag": "Recht",
+      "date": "20. Dezember 2026",
+      "title": "Meta nutzt Muse-Chats für Werbung",
+      "text": "Meta verknüpft seinen Chatbot Muse mit Instagram und Facebook. Über die Funktion Interests fasst Muse Interessen und Einkaufsvorlieben aus Gesprächen zusammen und teilt sie mit anderen Profilen im selben Meta-Konto. Die Verbindung ist bei neuen Nutzern standardmäßig aktiv, eine Abschaltung ist nur über die Einstellungen möglich. Personalisierte Werbung auf Basis der Daten will Meta frühestens ab dem 31. März ausspielen.",
+      "source": "https://the-decoder.de/meta-nutzt-gespraeche-mit-seinem-muse-ki-chatbot-um-werbung-und-inhalte-zu-personalisieren/"
+    },
+    {
+      "tag": "Recht",
+      "date": "20. Dezember 2026",
+      "title": "Nutzungsbedingungen bremsen KI-Forschung aus",
+      "text": "Stanford-Forscher haben über 30.000 Nutzungsbedingungen und Lizenzverträge von KI- und Tech-Anbietern ausgewertet. In 1.538 aktuellen Dokumenten fanden sie Klauseln, die unabhängige Qualitäts- und Sicherheitsprüfungen erschweren oder deren Veröffentlichung einschränken. Anders als bei der üblichen Debatte um technischen Zugang zu geschlossenen Systemen geht es hier um reguläre Nutzer, die schon durch die Vertragsbedingungen ausgebremst werden. Für Unternehmen, die KI-Tools einsetzen, lohnt sich ein genauer Blick ins Kleingedruckte, bevor eigene Tests oder Veröffentlichungen geplant werden.",
+      "source": "https://the-decoder.de/openai-oracle-nvidia-wie-nutzungsbedingungen-unabhaengige-ki-forschung-ausbremsen/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "20. Dezember 2026",
+      "title": "Studie: Ein Agent schlägt oft das Agententeam",
+      "text": "Forscher von Cambridge und Google Cloud AI Research haben Multi-Agenten-Systeme mit optimierten Einzelagenten verglichen. Auf Claude Sonnet 5 und Gemini 3.8 Flash erreichten oder schlugen die Einzelagenten jedes getestete Agententeam, dabei liefen sie bis zu dreimal günstiger und schneller. Die Empfehlung: Erst ein Ein-Agenten-System sauber austesten, bevor ein komplexeres Team aufgebaut wird. Für Entwickler heißt das: weniger Architektur-Komplexität spart Kosten und Zeit, ohne Qualität zu kosten.",
+      "source": "https://the-decoder.de/weniger-ist-mehr-bei-ki-agenten-ein-einzelnes-modell-schlaegt-im-test-ganze-agententeams/"
+    }
+  ]
+}
