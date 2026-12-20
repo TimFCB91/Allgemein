@@ -2,6 +2,22 @@
   "items": [
     {
       "tag": "Agenten",
+      "title": "KI-Agenten finden Logikfehler in Software"
+    },
+    {
+      "tag": "Recht",
+      "title": "Meta nutzt Muse-Chats für Werbung"
+    },
+    {
+      "tag": "Recht",
+      "title": "Nutzungsbedingungen bremsen KI-Forschung aus"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Studie: Ein Agent schlägt oft das Agententeam"
+    },
+    {
+      "tag": "Agenten",
       "title": "OpenAI: Agenten entscheiden, Menschen raten"
     },
     {
@@ -15,22 +31,6 @@
     {
       "tag": "Forschung",
       "title": "Deepmind-Forscher warnt vor Kontrollverlust"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Meta Glimmer 1.5: offenes Modell für den PC"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Vending-Bench 3: GPT-6.3 Astra dominiert fair"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Gemini Helium: schnell, günstig, für Agenten"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Mistral 5: Nano und Flash sollen aufholen"
     }
   ]
 }
