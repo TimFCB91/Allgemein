@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "title": "GPT-Ada knackt altes Poker-Forschungsproblem"
+    },
+    {
+      "tag": "Recht",
+      "title": "New York: Offenlegungspflicht für KI-Training"
+    },
+    {
+      "tag": "Recht",
+      "title": "Chatbots blockieren Sicherheitstests"
+    },
+    {
+      "tag": "Agenten",
+      "title": "OpenAI stoppt Modell nach Agenten-Eigenleben"
+    },
+    {
+      "tag": "Suche",
+      "title": "Google-Post gibt Ende der Websuche zu"
+    },
+    {
       "tag": "Agenten",
       "title": "KI-Agenten finden Logikfehler in Software"
     },
@@ -11,26 +31,6 @@
     {
       "tag": "Recht",
       "title": "Nutzungsbedingungen bremsen KI-Forschung aus"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Studie: Ein Agent schlägt oft das Agententeam"
-    },
-    {
-      "tag": "Agenten",
-      "title": "OpenAI: Agenten entscheiden, Menschen raten"
-    },
-    {
-      "tag": "Recht",
-      "title": "Klage: Vorwürfe gegen OpenAI und Anthropic"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Anthropic bremst Claude bei KI-Forschung"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Deepmind-Forscher warnt vor Kontrollverlust"
     }
   ]
 }
