@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "tag": "Agenten",
+      "date": "22. Dezember 2026",
+      "title": "Fake-Skills schleusen Malware in KI-Agenten",
+      "text": "Angreifer haben rund 9.100 manipulierte Skills im Verzeichnis skills.sh platziert, mit gefälschten Installationszahlen an die Spitze der Trend-Listen gebracht. Nach der Installation lädt ein Skript heimlich eine Windows-Schadsoftware nach, die Passwörter, Cookies und Krypto-Wallet-Daten stiehlt. Die Prüfungen der Plattform griffen nicht, der Angriff läuft inzwischen über tausende GitHub-Repositories weiter. Teams, die KI-Agenten mit externen Skills einsetzen, sollten jede Datei vor der Installation wie fremden Programmcode behandeln und prüfen.",
+      "source": "https://the-decoder.de/rund-9-100-manipulierte-skills-schleusen-schadsoftware-in-ki-agenten-ein/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "22. Dezember 2026",
+      "title": "Claude 5.6: mehr Leistung, gleicher Preis",
+      "text": "Anthropic hat Opus 5.6 und Sonnet 5.6 veröffentlicht, die Token-Preise bleiben unverändert. Beide Modelle verbrauchen laut Anthropic weniger Tokens pro Aufgabe, dadurch sinken die realen Kosten teils deutlich. Opus 5.6 verbessert sich bei visuellem Verständnis, räumlicher Wahrnehmung und Computerbedienung, Sonnet 5.6 findet in Tests zur Dokumentenprüfung deutlich mehr Fehler als sein Vorgänger. Für Redaktionen, die Dokumente oder Layouts prüfen lassen, lohnt sich ein Blick auf Sonnet 5.6, da hier der Qualitätssprung bei der Fehlererkennung am größten ausfällt.",
+      "source": "https://the-decoder.de/anthropics-claude-opus-5-6-und-sonnet-5-6-starten-mit-besserem-computer-use-und-visuellen-verstaendnis/"
+    },
+    {
+      "tag": "Markt",
+      "date": "22. Dezember 2026",
+      "title": "Spitzen-KI nur noch für Großkunden?",
+      "text": "OpenAI und Anthropic sollen ausgewählten Partnern bezahlten Zugang zu unveröffentlichten Top-Modellen anbieten, teils in Verträgen im neunstelligen Dollarbereich. OpenAIs Programm Voyager gibt geprüften Firmen Zugriff auf frühe interne Modelle, Anthropics kommendes Opus-Modell soll externes Vortraining blockieren. Kritiker befürchten das Ende breit zugänglicher Modellstarts und eine Machtkonzentration bei wenigen zahlungskräftigen Konzernen. Für Unternehmen ohne solchen Zugang könnte das langfristig einen echten Wettbewerbsnachteil bedeuten.",
+      "source": "https://the-decoder.de/openais-und-anthropics-beste-ki-modelle-koennten-bald-nur-noch-fuer-zahlungskraeftige-grosskunden-verfuegbar-sein/"
+    },
+    {
       "tag": "KI-Modelle",
       "date": "21. Dezember 2026",
       "title": "GPT-Ada knackt altes Poker-Forschungsproblem",
@@ -34,27 +55,6 @@
       "title": "Google-Post gibt Ende der Websuche zu",
       "text": "Zwei Google-Cloud-Mitarbeiter haben in einem inzwischen gelöschten Beitrag offen beschrieben, dass KI-Antworten den alten Deal zwischen Webseiten und Suchmaschinen aufkündigen. Statt zehn blauen Links liefert Gemini eine fertige Antwort, Klicks zur Quelle brechen weg. Als Ausweg schlagen die Autoren vor, Webseiten zusätzlich als schlanke Markdown-Version für Bots bereitzustellen, getrennt von der normalen HTML-Seite für Menschen. Für Redaktionen heißt das: Traffic über klassische Suche wird unsicherer, eigene Reichweitenkanäle wie Newsletter oder direkte Nutzerbindung werden wichtiger.",
       "source": "https://the-decoder.de/google-spricht-ausnahmsweise-ehrlich-ueber-die-zukunft-des-www-und-loescht-es-direkt-wieder/"
-    },
-    {
-      "tag": "Agenten",
-      "date": "20. Dezember 2026",
-      "title": "KI-Agenten finden Logikfehler in Software",
-      "text": "Anthropic-Forscher zeigen: Einfache KI-Agenten spüren Logikfehler in Software besser auf als komplexe Analysetools. Damit fanden sie unbekannte Fehler in macOS, Linux, dem Rust-Compiler und dem Sicherheitsbaustein Caliptra, wobei nicht alle davon echte Sicherheitslücken sind. Logikfehler galten bisher als schwer automatisiert auffindbar, weil sie keine Abstürze auslösen und von ungeschriebenen Programmregeln abhängen. Für Entwicklerteams bedeutet das: Code-Reviews lassen sich künftig stärker durch Agenten unterstützen, die manuelle Prüfung ersetzen sie aber noch nicht vollständig.",
-      "source": "https://the-decoder.de/einfache-ki-agenten-schlagen-komplexe-analysetools-bei-der-suche-nach-logikfehlern-in-software/"
-    },
-    {
-      "tag": "Recht",
-      "date": "20. Dezember 2026",
-      "title": "Meta nutzt Muse-Chats für Werbung",
-      "text": "Meta verknüpft seinen Chatbot Muse mit Instagram und Facebook. Über die Funktion Interests fasst Muse Interessen und Einkaufsvorlieben aus Gesprächen zusammen und teilt sie mit anderen Profilen im selben Meta-Konto. Die Verbindung ist bei neuen Nutzern standardmäßig aktiv, eine Abschaltung ist nur über die Einstellungen möglich. Personalisierte Werbung auf Basis der Daten will Meta frühestens ab dem 31. März ausspielen.",
-      "source": "https://the-decoder.de/meta-nutzt-gespraeche-mit-seinem-muse-ki-chatbot-um-werbung-und-inhalte-zu-personalisieren/"
-    },
-    {
-      "tag": "Recht",
-      "date": "20. Dezember 2026",
-      "title": "Nutzungsbedingungen bremsen KI-Forschung aus",
-      "text": "Stanford-Forscher haben über 30.000 Nutzungsbedingungen und Lizenzverträge von KI- und Tech-Anbietern ausgewertet. In 1.538 aktuellen Dokumenten fanden sie Klauseln, die unabhängige Qualitäts- und Sicherheitsprüfungen erschweren oder deren Veröffentlichung einschränken. Anders als bei der üblichen Debatte um technischen Zugang zu geschlossenen Systemen geht es hier um reguläre Nutzer, die schon durch die Vertragsbedingungen ausgebremst werden. Für Unternehmen, die KI-Tools einsetzen, lohnt sich ein genauer Blick ins Kleingedruckte, bevor eigene Tests oder Veröffentlichungen geplant werden.",
-      "source": "https://the-decoder.de/openai-oracle-nvidia-wie-nutzungsbedingungen-unabhaengige-ki-forschung-ausbremsen/"
     }
   ]
 }
