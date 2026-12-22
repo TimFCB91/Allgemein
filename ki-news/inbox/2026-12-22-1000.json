@@ -1,0 +1,26 @@
+{
+  "lauf": "2026-12-22T09:00:19.377Z",
+  "eintraege": [
+    {
+      "tag": "Agenten",
+      "date": "22. Dezember 2026",
+      "title": "Fake-Skills schleusen Malware in KI-Agenten",
+      "text": "Angreifer haben rund 9.100 manipulierte Skills im Verzeichnis skills.sh platziert, mit gefälschten Installationszahlen an die Spitze der Trend-Listen gebracht. Nach der Installation lädt ein Skript heimlich eine Windows-Schadsoftware nach, die Passwörter, Cookies und Krypto-Wallet-Daten stiehlt. Die Prüfungen der Plattform griffen nicht, der Angriff läuft inzwischen über tausende GitHub-Repositories weiter. Teams, die KI-Agenten mit externen Skills einsetzen, sollten jede Datei vor der Installation wie fremden Programmcode behandeln und prüfen.",
+      "source": "https://the-decoder.de/rund-9-100-manipulierte-skills-schleusen-schadsoftware-in-ki-agenten-ein/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "22. Dezember 2026",
+      "title": "Claude 5.6: mehr Leistung, gleicher Preis",
+      "text": "Anthropic hat Opus 5.6 und Sonnet 5.6 veröffentlicht, die Token-Preise bleiben unverändert. Beide Modelle verbrauchen laut Anthropic weniger Tokens pro Aufgabe, dadurch sinken die realen Kosten teils deutlich. Opus 5.6 verbessert sich bei visuellem Verständnis, räumlicher Wahrnehmung und Computerbedienung, Sonnet 5.6 findet in Tests zur Dokumentenprüfung deutlich mehr Fehler als sein Vorgänger. Für Redaktionen, die Dokumente oder Layouts prüfen lassen, lohnt sich ein Blick auf Sonnet 5.6, da hier der Qualitätssprung bei der Fehlererkennung am größten ausfällt.",
+      "source": "https://the-decoder.de/anthropics-claude-opus-5-6-und-sonnet-5-6-starten-mit-besserem-computer-use-und-visuellen-verstaendnis/"
+    },
+    {
+      "tag": "Markt",
+      "date": "22. Dezember 2026",
+      "title": "Spitzen-KI nur noch für Großkunden?",
+      "text": "OpenAI und Anthropic sollen ausgewählten Partnern bezahlten Zugang zu unveröffentlichten Top-Modellen anbieten, teils in Verträgen im neunstelligen Dollarbereich. OpenAIs Programm Voyager gibt geprüften Firmen Zugriff auf frühe interne Modelle, Anthropics kommendes Opus-Modell soll externes Vortraining blockieren. Kritiker befürchten das Ende breit zugänglicher Modellstarts und eine Machtkonzentration bei wenigen zahlungskräftigen Konzernen. Für Unternehmen ohne solchen Zugang könnte das langfristig einen echten Wettbewerbsnachteil bedeuten.",
+      "source": "https://the-decoder.de/openais-und-anthropics-beste-ki-modelle-koennten-bald-nur-noch-fuer-zahlungskraeftige-grosskunden-verfuegbar-sein/"
+    }
+  ]
+}
