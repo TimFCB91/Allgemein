@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "tag": "Agenten",
+      "title": "Fake-Skills schleusen Malware in KI-Agenten"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Claude 5.6: mehr Leistung, gleicher Preis"
+    },
+    {
+      "tag": "Markt",
+      "title": "Spitzen-KI nur noch für Großkunden?"
+    },
+    {
       "tag": "KI-Modelle",
       "title": "GPT-Ada knackt altes Poker-Forschungsproblem"
     },
@@ -19,18 +31,6 @@
     {
       "tag": "Suche",
       "title": "Google-Post gibt Ende der Websuche zu"
-    },
-    {
-      "tag": "Agenten",
-      "title": "KI-Agenten finden Logikfehler in Software"
-    },
-    {
-      "tag": "Recht",
-      "title": "Meta nutzt Muse-Chats für Werbung"
-    },
-    {
-      "tag": "Recht",
-      "title": "Nutzungsbedingungen bremsen KI-Forschung aus"
     }
   ]
 }
