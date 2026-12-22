@@ -1,0 +1,19 @@
+{
+  "lauf": "2026-12-22T19:00:20.555Z",
+  "eintraege": [
+    {
+      "tag": "KI-Modelle",
+      "date": "22. Dezember 2026",
+      "title": "Kimi K3.2 Flash: günstig, aber token-hungrig",
+      "text": "Moonshot bringt mit Kimi K3.2 Flash ein kleineres, schnelleres Modell, das in Benchmarks fast an das teurere Pro-Modell heranreicht. Der Haken: Es erzeugt im Schnitt 3,4-mal so viele Ausgabe-Token wie K3.1 Pro, was die niedrigen Listenpreise relativiert. Moonshot räumt selbst ein, dass das Modell Antworten unnötig aufbläht und rät zu klaren Längenvorgaben im Prompt. Für Unternehmen zählt am Ende nicht der Preis pro Token, sondern der tatsächliche Verbrauch pro Aufgabe.",
+      "source": "https://the-decoder.de/moonshots-kimi-k3-2-flash-erreicht-in-benchmarks-pro-niveau-verbraucht-aber-viel-mehr-token/"
+    },
+    {
+      "tag": "Tools",
+      "date": "22. Dezember 2026",
+      "title": "Claude Opus 5.6: Anthropics Prompt-Tipps",
+      "text": "Anthropic hat zum Start von Opus 5.6 einen Leitfaden mit Prompting-Tipps veröffentlicht. Das Modell prüft seine Arbeit häufiger als der Vorgänger, deshalb empfiehlt Anthropic klare Ziele und Prüfkriterien statt genauer Vorgaben zum Lösungsweg. Zeitangaben, Hinweise zum unabhängigen Denken bei Multi-Agenten-Setups und der Verzicht auf alte Regeln wie künstlich vereinfachte Sprache verbessern laut Anthropic Tempo und Lesbarkeit der Antworten. Wer eigene Claude-Workflows betreibt, sollte die CLAUDE.md und System-Prompts an diese neuen Empfehlungen anpassen, sonst verschenkt man Geschwindigkeit und Qualität.",
+      "source": "https://the-decoder.de/anthropics-prompting-tipps-fuer-opus-5-6-setzen-auf-klare-ziele-und-offene-loesungswege/"
+    }
+  ]
+}
