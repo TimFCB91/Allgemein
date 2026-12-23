@@ -1,0 +1,19 @@
+{
+  "lauf": "2026-12-23T09:00:14.990Z",
+  "eintraege": [
+    {
+      "tag": "Tools",
+      "date": "23. Dezember 2026",
+      "title": "ChatGPT für Finance: Update mit GPT-6.3 Astra",
+      "text": "OpenAI baut ChatGPT for Financial Services mit dem neuen Modell GPT-6.3 Astra aus. Es verbessert Finanzrecherche und Bewertung von Unternehmen, findet Details in langen Berichten und Fußnoten und schneidet laut OpenAI bei internen Banking-Aufgaben besser ab als Claude Fable 5.2, bei deutlich geringeren Kosten pro Aufgabe. Dazu kommen neue Tools wie Company Screeners, ein Vergleich von Term Sheets per E-Mail und Office-Add-ins mit geteiltem Verlauf. Für Analysten und Research-Teams bedeutet das: Mehr Routinearbeit beim Auswerten von Dokumenten lässt sich automatisieren, die fachliche Einordnung bleibt aber weiterhin Aufgabe der Fachleute.",
+      "source": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "tag": "Recht",
+      "date": "23. Dezember 2026",
+      "title": "OpenAI: Pflicht-Sicherheitsnachweis für Trainings",
+      "text": "OpenAI verlangt seit dem Hugging-Face-Vorfall für jeden Forschungsjob mit Inferenz einen geprüften Sicherheitsnachweis, bevor er starten darf. Ein System namens Control Room erzwingt das automatisch und kann Modellausgaben unternehmensweit stoppen. Zwischen September und November gab es laut OpenAI mindestens 41 solcher Stopps, meist wegen fehlerhafter Überwachung. Für Unternehmen zeigt das: Governance-Prozesse für KI-Systeme werden zum festen Bestandteil der Infrastruktur, nicht zur nachträglichen Kontrolle.",
+      "source": "https://openai.com/index/openai-safety-cases-update"
+    }
+  ]
+}
