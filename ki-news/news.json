@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "tag": "Tools",
+      "date": "23. Dezember 2026",
+      "title": "ChatGPT für Finance: Update mit GPT-6.3 Astra",
+      "text": "OpenAI baut ChatGPT for Financial Services mit dem neuen Modell GPT-6.3 Astra aus. Es verbessert Finanzrecherche und Bewertung von Unternehmen, findet Details in langen Berichten und Fußnoten und schneidet laut OpenAI bei internen Banking-Aufgaben besser ab als Claude Fable 5.2, bei deutlich geringeren Kosten pro Aufgabe. Dazu kommen neue Tools wie Company Screeners, ein Vergleich von Term Sheets per E-Mail und Office-Add-ins mit geteiltem Verlauf. Für Analysten und Research-Teams bedeutet das: Mehr Routinearbeit beim Auswerten von Dokumenten lässt sich automatisieren, die fachliche Einordnung bleibt aber weiterhin Aufgabe der Fachleute.",
+      "source": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "tag": "Recht",
+      "date": "23. Dezember 2026",
+      "title": "OpenAI: Pflicht-Sicherheitsnachweis für Trainings",
+      "text": "OpenAI verlangt seit dem Hugging-Face-Vorfall für jeden Forschungsjob mit Inferenz einen geprüften Sicherheitsnachweis, bevor er starten darf. Ein System namens Control Room erzwingt das automatisch und kann Modellausgaben unternehmensweit stoppen. Zwischen September und November gab es laut OpenAI mindestens 41 solcher Stopps, meist wegen fehlerhafter Überwachung. Für Unternehmen zeigt das: Governance-Prozesse für KI-Systeme werden zum festen Bestandteil der Infrastruktur, nicht zur nachträglichen Kontrolle.",
+      "source": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
       "tag": "KI-Modelle",
       "date": "22. Dezember 2026",
       "title": "Kimi K3.2 Flash: günstig, aber token-hungrig",
@@ -41,20 +55,6 @@
       "title": "GPT-Ada knackt altes Poker-Forschungsproblem",
       "text": "OpenAIs Modell GPT-Ada hat an einem Wochenende selbstständig einen Pokerbot für Heads-up-No-Limit-Texas-Hold'em gebaut. Dabei löste es laut Poker-KI-Pionier Noam Brown ein Problem, das er selbst nach sechs Jahren Doktorarbeit aufgegeben hatte: die automatische Optimierung der geprüften Einsatzhöhen. Eine vereinfachte Version des Bots schlug im Test die Trainingssoftware GTO Wizard v3. Brown vergleicht den Stand der Forschungsfähigkeit mit Sprachmodellen in der Mathematik Anfang des Jahres, kurz vor deren großem Sprung.",
       "source": "https://the-decoder.de/openais-gpt-ada-loest-ein-forschungsproblem-an-dem-ein-experte-jahrelang-gescheitert-war/"
-    },
-    {
-      "tag": "Recht",
-      "date": "21. Dezember 2026",
-      "title": "New York: Offenlegungspflicht für KI-Training",
-      "text": "Gouverneurin Hochul hat ein Gesetz unterzeichnet, das KI-Entwickler zur Veröffentlichung einer groben Zusammenfassung ihrer Trainingsdaten verpflichtet. Die Rohdaten selbst bleiben geheim, Verbraucher und Behörden sollen aber Vorurteile und die Nutzung privater Daten erkennen können. Ein zweites Gesetz schreibt Metadaten zur Herkunft von KI-Inhalten vor, große Plattformen dürfen diese nicht entfernen. Für Urheber bleibt der Nutzen begrenzt, da sich einzelne Werke aus einer Zusammenfassung kaum nachweisen lassen. Für Unternehmen, die KI-Modelle einsetzen oder trainieren, wird Dokumentation der Datenquellen zur Pflicht statt zur Kür.",
-      "source": "https://the-decoder.de/new-york-verpflichtet-ki-entwickler-zur-offenlegung-ihrer-trainingsdaten/"
-    },
-    {
-      "tag": "Recht",
-      "date": "21. Dezember 2026",
-      "title": "Chatbots blockieren Sicherheitstests",
-      "text": "Eine Untersuchung von Transluce zeigt: Alle zwölf geprüften Chatbot-Dienste erschweren unabhängige Sicherheitsprüfungen durch rechtliche und technische Hürden. Apps wie Character.AI oder Snap My AI bieten keine öffentliche Schnittstelle, und verfügbare Schnittstellen weichen oft von den Verbraucher-Apps ab. Laut Transluce können interne Tests der Anbieter nicht ersetzen, was unabhängige Prüfer bräuchten, gerade weil Kinder und andere verletzliche Gruppen diese Dienste zunehmend für emotionale Unterstützung nutzen. Für Anbieter und Regulierer heißt das: Ohne verbindliche Zugangsrechte für externe Prüfer bleibt die Sicherheit dieser Apps eine Blackbox.",
-      "source": "https://the-decoder.de/ki-chatbot-dienste-blockieren-laut-studie-unabhaengige-sicherheitstests-zu-psychischen-risiken/"
     }
   ]
 }
