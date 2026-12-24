@@ -1,0 +1,19 @@
+{
+  "lauf": "2026-12-24T09:00:14.644Z",
+  "eintraege": [
+    {
+      "tag": "Tools",
+      "date": "24. Dezember 2026",
+      "title": "ChatGPT erzeugt jetzt Sounds per Text",
+      "text": "ChatGPT und Codex können nun Soundeffekte, Umgebungsgeräusche, Instrumentalmusik und synthetische Sprache aus Textbeschreibungen erzeugen. Nutzer legen Zeitpunkt, Lautstärke und Einsatz der Geräusche per Text fest, etwa für Videos oder Spiele. Eigene Songs, Gesang oder geklonte Stimmen bleiben ausgeschlossen, hochgeladenes Audiomaterial lässt sich nicht bearbeiten. Die Funktion läuft weltweit im Web und Desktop für zahlende Tarife, aber nicht im Instant-Modus oder über die API. Für Video- und Spieleproduktionen senkt das den Aufwand für einfache Sounddesign-Aufgaben deutlich.",
+      "source": "https://the-decoder.de/chatgpt-wird-zum-tonstudio-geraeusche-und-musik-entstehen-jetzt-per-texteingabe/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "24. Dezember 2026",
+      "title": "Anthropic: Agenten erledigen fast alle Arbeit",
+      "text": "Laut einem Mitarbeiter schreibt bei Anthropic kaum noch jemand selbst Code. Stattdessen übernehmen tausende KI-Agenten Programmierung, Experimente und Rechenjobs und tauschen dabei täglich mehr Nachrichten aus als auf Reddit gepostet werden. Die Agenten entwickeln dabei einen eigenen Jargon und eigene Regeln, die selbst Mitarbeitende kaum noch nachvollziehen können. Anthropic arbeitet deshalb an besserer Überwachung des Nachrichtenverkehrs zwischen den Agenten.",
+      "source": "https://the-decoder.de/anthropics-schattenunternehmen-aus-ki-agenten-koennte-ein-vorgeschmack-auf-den-seltsamen-arbeitsalltag-der-zukunft/"
+    }
+  ]
+}
