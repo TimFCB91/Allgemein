@@ -3,6 +3,27 @@
     {
       "tag": "Tools",
       "date": "24. Dezember 2026",
+      "title": "Claude Code: Erfinder beschreibt neuen Workflow",
+      "text": "Boris Cherny, Entwickler von Claude Code, arbeitet inzwischen fast nur noch über Cloud-Projekte statt lokal im Terminal. Er stellt dem Modell größere Aufgaben, formuliert knappere Anweisungen und lässt wiederkehrende Arbeiten wie Testpflege oder Code-Aufräumen über zeitgesteuerte Routinen laufen. Wichtig bleibt, dass Claude Ergebnisse selbst prüfen kann, etwa über Simulatoren oder Browser-Erweiterungen. Für Entwicklerteams zeigt das: Wer KI-Coding-Tools nutzt, sollte Aufgabenzuschnitt und Kontrollmechanismen regelmäßig an neue Modellgenerationen anpassen, statt alte Routinen beizubehalten.",
+      "source": "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "24. Dezember 2026",
+      "title": "Google: neues Cyberabwehr-Modell Helium",
+      "text": "Google bringt mit Gemini Helium for cyber ein günstigeres Modell für die Cybersicherheit heraus, verfügbar für zugelassene Konten im Fairwind Program. Es erreicht beim Patch-Erstellen im Benchmark CWE-bench v2 fast die gleiche Trefferquote wie das teurere Neon-Modell, kostet laut Google aber nur die Hälfte. Zugang gibt es nur nach Freigabe über die Gemini-API, dafür lockert Google bestimmte Beschränkungen für die Abwehrarbeit. Grundschutz gegen Prompt-Injection und eine Missbrauchsprotokollierung bleiben verpflichtend.",
+      "source": "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/"
+    },
+    {
+      "tag": "Recht",
+      "date": "24. Dezember 2026",
+      "title": "Altman fordert Bundesbehörde für KI",
+      "text": "Sam Altman schlägt eine eigene US-Behörde vor, die nur die leistungsfähigsten KI-Systeme kontrolliert. Sie soll Leistungsgrenzen festlegen, Sicherheitsnachweise verlangen und langfristig auch begrenzen, wie weit KI dem Menschen überlegen sein darf. Ähnliche Forderungen kamen zuvor von Anthropic und Ex-Deepmind-Chef Demis Hassabis. Kritiker sehen darin auch ein Mittel, Haftung für Schäden abzuwenden, wie jüngste teure Zwischenfälle mit agentischen Systemen zeigen.",
+      "source": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/"
+    },
+    {
+      "tag": "Tools",
+      "date": "24. Dezember 2026",
       "title": "ChatGPT erzeugt jetzt Sounds per Text",
       "text": "ChatGPT und Codex können nun Soundeffekte, Umgebungsgeräusche, Instrumentalmusik und synthetische Sprache aus Textbeschreibungen erzeugen. Nutzer legen Zeitpunkt, Lautstärke und Einsatz der Geräusche per Text fest, etwa für Videos oder Spiele. Eigene Songs, Gesang oder geklonte Stimmen bleiben ausgeschlossen, hochgeladenes Audiomaterial lässt sich nicht bearbeiten. Die Funktion läuft weltweit im Web und Desktop für zahlende Tarife, aber nicht im Instant-Modus oder über die API. Für Video- und Spieleproduktionen senkt das den Aufwand für einfache Sounddesign-Aufgaben deutlich.",
       "source": "https://the-decoder.de/chatgpt-wird-zum-tonstudio-geraeusche-und-musik-entstehen-jetzt-per-texteingabe/"
@@ -34,27 +55,6 @@
       "title": "ChatGPT für Finance: Update mit GPT-6.3 Astra",
       "text": "OpenAI baut ChatGPT for Financial Services mit dem neuen Modell GPT-6.3 Astra aus. Es verbessert Finanzrecherche und Bewertung von Unternehmen, findet Details in langen Berichten und Fußnoten und schneidet laut OpenAI bei internen Banking-Aufgaben besser ab als Claude Fable 5.2, bei deutlich geringeren Kosten pro Aufgabe. Dazu kommen neue Tools wie Company Screeners, ein Vergleich von Term Sheets per E-Mail und Office-Add-ins mit geteiltem Verlauf. Für Analysten und Research-Teams bedeutet das: Mehr Routinearbeit beim Auswerten von Dokumenten lässt sich automatisieren, die fachliche Einordnung bleibt aber weiterhin Aufgabe der Fachleute.",
       "source": "https://openai.com/index/chatgpt-financial-services-updates"
-    },
-    {
-      "tag": "Recht",
-      "date": "23. Dezember 2026",
-      "title": "OpenAI: Pflicht-Sicherheitsnachweis für Trainings",
-      "text": "OpenAI verlangt seit dem Hugging-Face-Vorfall für jeden Forschungsjob mit Inferenz einen geprüften Sicherheitsnachweis, bevor er starten darf. Ein System namens Control Room erzwingt das automatisch und kann Modellausgaben unternehmensweit stoppen. Zwischen September und November gab es laut OpenAI mindestens 41 solcher Stopps, meist wegen fehlerhafter Überwachung. Für Unternehmen zeigt das: Governance-Prozesse für KI-Systeme werden zum festen Bestandteil der Infrastruktur, nicht zur nachträglichen Kontrolle.",
-      "source": "https://openai.com/index/openai-safety-cases-update"
-    },
-    {
-      "tag": "KI-Modelle",
-      "date": "22. Dezember 2026",
-      "title": "Kimi K3.2 Flash: günstig, aber token-hungrig",
-      "text": "Moonshot bringt mit Kimi K3.2 Flash ein kleineres, schnelleres Modell, das in Benchmarks fast an das teurere Pro-Modell heranreicht. Der Haken: Es erzeugt im Schnitt 3,4-mal so viele Ausgabe-Token wie K3.1 Pro, was die niedrigen Listenpreise relativiert. Moonshot räumt selbst ein, dass das Modell Antworten unnötig aufbläht und rät zu klaren Längenvorgaben im Prompt. Für Unternehmen zählt am Ende nicht der Preis pro Token, sondern der tatsächliche Verbrauch pro Aufgabe.",
-      "source": "https://the-decoder.de/moonshots-kimi-k3-2-flash-erreicht-in-benchmarks-pro-niveau-verbraucht-aber-viel-mehr-token/"
-    },
-    {
-      "tag": "Tools",
-      "date": "22. Dezember 2026",
-      "title": "Claude Opus 5.6: Anthropics Prompt-Tipps",
-      "text": "Anthropic hat zum Start von Opus 5.6 einen Leitfaden mit Prompting-Tipps veröffentlicht. Das Modell prüft seine Arbeit häufiger als der Vorgänger, deshalb empfiehlt Anthropic klare Ziele und Prüfkriterien statt genauer Vorgaben zum Lösungsweg. Zeitangaben, Hinweise zum unabhängigen Denken bei Multi-Agenten-Setups und der Verzicht auf alte Regeln wie künstlich vereinfachte Sprache verbessern laut Anthropic Tempo und Lesbarkeit der Antworten. Wer eigene Claude-Workflows betreibt, sollte die CLAUDE.md und System-Prompts an diese neuen Empfehlungen anpassen, sonst verschenkt man Geschwindigkeit und Qualität.",
-      "source": "https://the-decoder.de/anthropics-prompting-tipps-fuer-opus-5-6-setzen-auf-klare-ziele-und-offene-loesungswege/"
     }
   ]
 }
