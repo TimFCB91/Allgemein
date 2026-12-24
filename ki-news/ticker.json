@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "tag": "Tools",
+      "title": "ChatGPT erzeugt jetzt Sounds per Text"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Anthropic: Agenten erledigen fast alle Arbeit"
+    },
+    {
       "tag": "Agenten",
       "title": "Boxbox: Agent baut sein Werkzeug selbst um"
     },
@@ -23,14 +31,6 @@
     {
       "tag": "Tools",
       "title": "Claude Opus 5.6: Anthropics Prompt-Tipps"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Fake-Skills schleusen Malware in KI-Agenten"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Claude 5.6: mehr Leistung, gleicher Preis"
     }
   ]
 }
