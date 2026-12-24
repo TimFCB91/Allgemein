@@ -2,6 +2,18 @@
   "items": [
     {
       "tag": "Tools",
+      "title": "Claude Code: Erfinder beschreibt neuen Workflow"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Google: neues Cyberabwehr-Modell Helium"
+    },
+    {
+      "tag": "Recht",
+      "title": "Altman fordert Bundesbehörde für KI"
+    },
+    {
+      "tag": "Tools",
       "title": "ChatGPT erzeugt jetzt Sounds per Text"
     },
     {
@@ -19,18 +31,6 @@
     {
       "tag": "Tools",
       "title": "ChatGPT für Finance: Update mit GPT-6.3 Astra"
-    },
-    {
-      "tag": "Recht",
-      "title": "OpenAI: Pflicht-Sicherheitsnachweis für Trainings"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Kimi K3.2 Flash: günstig, aber token-hungrig"
-    },
-    {
-      "tag": "Tools",
-      "title": "Claude Opus 5.6: Anthropics Prompt-Tipps"
     }
   ]
 }
