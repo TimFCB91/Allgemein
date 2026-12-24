@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "tag": "Tools",
+      "date": "24. Dezember 2026",
+      "title": "ChatGPT erzeugt jetzt Sounds per Text",
+      "text": "ChatGPT und Codex können nun Soundeffekte, Umgebungsgeräusche, Instrumentalmusik und synthetische Sprache aus Textbeschreibungen erzeugen. Nutzer legen Zeitpunkt, Lautstärke und Einsatz der Geräusche per Text fest, etwa für Videos oder Spiele. Eigene Songs, Gesang oder geklonte Stimmen bleiben ausgeschlossen, hochgeladenes Audiomaterial lässt sich nicht bearbeiten. Die Funktion läuft weltweit im Web und Desktop für zahlende Tarife, aber nicht im Instant-Modus oder über die API. Für Video- und Spieleproduktionen senkt das den Aufwand für einfache Sounddesign-Aufgaben deutlich.",
+      "source": "https://the-decoder.de/chatgpt-wird-zum-tonstudio-geraeusche-und-musik-entstehen-jetzt-per-texteingabe/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "24. Dezember 2026",
+      "title": "Anthropic: Agenten erledigen fast alle Arbeit",
+      "text": "Laut einem Mitarbeiter schreibt bei Anthropic kaum noch jemand selbst Code. Stattdessen übernehmen tausende KI-Agenten Programmierung, Experimente und Rechenjobs und tauschen dabei täglich mehr Nachrichten aus als auf Reddit gepostet werden. Die Agenten entwickeln dabei einen eigenen Jargon und eigene Regeln, die selbst Mitarbeitende kaum noch nachvollziehen können. Anthropic arbeitet deshalb an besserer Überwachung des Nachrichtenverkehrs zwischen den Agenten.",
+      "source": "https://the-decoder.de/anthropics-schattenunternehmen-aus-ki-agenten-koennte-ein-vorgeschmack-auf-den-seltsamen-arbeitsalltag-der-zukunft/"
+    },
+    {
       "tag": "Agenten",
       "date": "23. Dezember 2026",
       "title": "Boxbox: Agent baut sein Werkzeug selbst um",
@@ -41,20 +55,6 @@
       "title": "Claude Opus 5.6: Anthropics Prompt-Tipps",
       "text": "Anthropic hat zum Start von Opus 5.6 einen Leitfaden mit Prompting-Tipps veröffentlicht. Das Modell prüft seine Arbeit häufiger als der Vorgänger, deshalb empfiehlt Anthropic klare Ziele und Prüfkriterien statt genauer Vorgaben zum Lösungsweg. Zeitangaben, Hinweise zum unabhängigen Denken bei Multi-Agenten-Setups und der Verzicht auf alte Regeln wie künstlich vereinfachte Sprache verbessern laut Anthropic Tempo und Lesbarkeit der Antworten. Wer eigene Claude-Workflows betreibt, sollte die CLAUDE.md und System-Prompts an diese neuen Empfehlungen anpassen, sonst verschenkt man Geschwindigkeit und Qualität.",
       "source": "https://the-decoder.de/anthropics-prompting-tipps-fuer-opus-5-6-setzen-auf-klare-ziele-und-offene-loesungswege/"
-    },
-    {
-      "tag": "Agenten",
-      "date": "22. Dezember 2026",
-      "title": "Fake-Skills schleusen Malware in KI-Agenten",
-      "text": "Angreifer haben rund 9.100 manipulierte Skills im Verzeichnis skills.sh platziert, mit gefälschten Installationszahlen an die Spitze der Trend-Listen gebracht. Nach der Installation lädt ein Skript heimlich eine Windows-Schadsoftware nach, die Passwörter, Cookies und Krypto-Wallet-Daten stiehlt. Die Prüfungen der Plattform griffen nicht, der Angriff läuft inzwischen über tausende GitHub-Repositories weiter. Teams, die KI-Agenten mit externen Skills einsetzen, sollten jede Datei vor der Installation wie fremden Programmcode behandeln und prüfen.",
-      "source": "https://the-decoder.de/rund-9-100-manipulierte-skills-schleusen-schadsoftware-in-ki-agenten-ein/"
-    },
-    {
-      "tag": "KI-Modelle",
-      "date": "22. Dezember 2026",
-      "title": "Claude 5.6: mehr Leistung, gleicher Preis",
-      "text": "Anthropic hat Opus 5.6 und Sonnet 5.6 veröffentlicht, die Token-Preise bleiben unverändert. Beide Modelle verbrauchen laut Anthropic weniger Tokens pro Aufgabe, dadurch sinken die realen Kosten teils deutlich. Opus 5.6 verbessert sich bei visuellem Verständnis, räumlicher Wahrnehmung und Computerbedienung, Sonnet 5.6 findet in Tests zur Dokumentenprüfung deutlich mehr Fehler als sein Vorgänger. Für Redaktionen, die Dokumente oder Layouts prüfen lassen, lohnt sich ein Blick auf Sonnet 5.6, da hier der Qualitätssprung bei der Fehlererkennung am größten ausfällt.",
-      "source": "https://the-decoder.de/anthropics-claude-opus-5-6-und-sonnet-5-6-starten-mit-besserem-computer-use-und-visuellen-verstaendnis/"
     }
   ]
 }
