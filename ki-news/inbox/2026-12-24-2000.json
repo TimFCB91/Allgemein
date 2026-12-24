@@ -1,0 +1,26 @@
+{
+  "lauf": "2026-12-24T19:00:18.707Z",
+  "eintraege": [
+    {
+      "tag": "Tools",
+      "date": "24. Dezember 2026",
+      "title": "Claude Code: Erfinder beschreibt neuen Workflow",
+      "text": "Boris Cherny, Entwickler von Claude Code, arbeitet inzwischen fast nur noch über Cloud-Projekte statt lokal im Terminal. Er stellt dem Modell größere Aufgaben, formuliert knappere Anweisungen und lässt wiederkehrende Arbeiten wie Testpflege oder Code-Aufräumen über zeitgesteuerte Routinen laufen. Wichtig bleibt, dass Claude Ergebnisse selbst prüfen kann, etwa über Simulatoren oder Browser-Erweiterungen. Für Entwicklerteams zeigt das: Wer KI-Coding-Tools nutzt, sollte Aufgabenzuschnitt und Kontrollmechanismen regelmäßig an neue Modellgenerationen anpassen, statt alte Routinen beizubehalten.",
+      "source": "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "24. Dezember 2026",
+      "title": "Google: neues Cyberabwehr-Modell Helium",
+      "text": "Google bringt mit Gemini Helium for cyber ein günstigeres Modell für die Cybersicherheit heraus, verfügbar für zugelassene Konten im Fairwind Program. Es erreicht beim Patch-Erstellen im Benchmark CWE-bench v2 fast die gleiche Trefferquote wie das teurere Neon-Modell, kostet laut Google aber nur die Hälfte. Zugang gibt es nur nach Freigabe über die Gemini-API, dafür lockert Google bestimmte Beschränkungen für die Abwehrarbeit. Grundschutz gegen Prompt-Injection und eine Missbrauchsprotokollierung bleiben verpflichtend.",
+      "source": "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/"
+    },
+    {
+      "tag": "Recht",
+      "date": "24. Dezember 2026",
+      "title": "Altman fordert Bundesbehörde für KI",
+      "text": "Sam Altman schlägt eine eigene US-Behörde vor, die nur die leistungsfähigsten KI-Systeme kontrolliert. Sie soll Leistungsgrenzen festlegen, Sicherheitsnachweise verlangen und langfristig auch begrenzen, wie weit KI dem Menschen überlegen sein darf. Ähnliche Forderungen kamen zuvor von Anthropic und Ex-Deepmind-Chef Demis Hassabis. Kritiker sehen darin auch ein Mittel, Haftung für Schäden abzuwenden, wie jüngste teure Zwischenfälle mit agentischen Systemen zeigen.",
+      "source": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/"
+    }
+  ]
+}
