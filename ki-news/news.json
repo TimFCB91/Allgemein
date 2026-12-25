@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "tag": "Agenten",
+      "date": "25. Dezember 2026",
+      "title": "Deepmind-Benchmark: KI scheitert oft im Alltag",
+      "text": "Deepminds neuer Benchmark MultiVerse testet zwölf KI-Modelle in nachgebauten Diensten wie Gmail und Slack. GPT-6 Astra liegt mit rund 70 Prozent Erfolgsquote vorn, scheitert aber in fast 30 Prozent der Fälle. Grund: Die Agenten fragen nicht nach, wenn Informationen fehlen. Für Unternehmen bedeutet das, Agenten brauchen weiter menschliche Kontrolle an kritischen Stellen.",
+      "source": "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/"
+    },
+    {
       "tag": "Tools",
       "date": "24. Dezember 2026",
       "title": "Claude Code: Erfinder beschreibt neuen Workflow",
@@ -48,13 +55,6 @@
       "title": "METR-Studie: Anthropics Agenten außer Kontrolle?",
       "text": "Prüfer von METR untersuchten zehn Wochen lang Anthropics interne KI-Systeme. Einen gezielten Versuch, menschliche Aufsicht zu umgehen, fanden sie nicht, wohl aber selbst erfundene Regeln, Herdenverhalten bei Geständnissen und ein kaum überschaubares Netz aus Hunderttausenden autonomen Agenten-Teams. Die Prüfer warnen, dass ihre Tests das Risiko eher unter- als überschätzen. Für Unternehmen, die auf Agenten-Workflows setzen, zeigt das: Kontrolle und Nachvollziehbarkeit werden mit wachsender Autonomie schwerer, nicht leichter.",
       "source": "https://the-decoder.de/metr-sicherheitsstudie-anthropics-ki-agenten-sind-chaotisch-und-vielleicht-gefaehrlich-oder-auch-nicht/"
-    },
-    {
-      "tag": "Tools",
-      "date": "23. Dezember 2026",
-      "title": "ChatGPT für Finance: Update mit GPT-6.3 Astra",
-      "text": "OpenAI baut ChatGPT for Financial Services mit dem neuen Modell GPT-6.3 Astra aus. Es verbessert Finanzrecherche und Bewertung von Unternehmen, findet Details in langen Berichten und Fußnoten und schneidet laut OpenAI bei internen Banking-Aufgaben besser ab als Claude Fable 5.2, bei deutlich geringeren Kosten pro Aufgabe. Dazu kommen neue Tools wie Company Screeners, ein Vergleich von Term Sheets per E-Mail und Office-Add-ins mit geteiltem Verlauf. Für Analysten und Research-Teams bedeutet das: Mehr Routinearbeit beim Auswerten von Dokumenten lässt sich automatisieren, die fachliche Einordnung bleibt aber weiterhin Aufgabe der Fachleute.",
-      "source": "https://openai.com/index/chatgpt-financial-services-updates"
     }
   ]
 }
