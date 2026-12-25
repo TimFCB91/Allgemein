@@ -1,0 +1,33 @@
+{
+  "lauf": "2026-12-25T19:00:25.174Z",
+  "eintraege": [
+    {
+      "tag": "Recht",
+      "date": "25. Dezember 2026",
+      "title": "Niederlande verbieten Metas KI-Brille",
+      "text": "Ein Gericht in Amsterdam untersagt Meta den Verkauf seiner KI-Kamerabrille und die Verarbeitung von Aufnahmen niederländischer Bürger zum KI-Training. Grund sind laut Gericht das unauffällige Design, eine schwache Aufnahme-LED und Verstöße gegen die DSGVO, etwa fehlende Rechtsgrundlagen und unzureichende Anonymisierung. Bei Verstößen drohen ab 2027 Zwangsgelder bis zehn Millionen Euro. Meta kündigt Berufung an und widerspricht dem Urteil. Für Unternehmen mit KI-Hardware zeigt der Fall, dass Datenschutzbehörden Design und Voreinstellungen inzwischen genauso streng prüfen wie die eigentliche Datenverarbeitung.",
+      "source": "https://the-decoder.de/datenschutz-geht-vor-niederlande-verbieten-metas-ki-kamerabrille/"
+    },
+    {
+      "tag": "Suche",
+      "date": "25. Dezember 2026",
+      "title": "ChatGPT-Suche: So wirkt Personalisierung",
+      "text": "OpenAI erklärt, wie ChatGPT Suchergebnisse gewichtet: Relevanz, Aktualität und Suchabsicht sind die Basis, dazu kommen Standort, Memory und frühere Chats. Selbst ohne Memory bleiben Ergebnisse durch Chatverlauf und benutzerdefinierte Anweisungen personalisiert. Wer neutrale Treffer will, muss im temporären Chat explizit Unpersonalized wählen. Für Unternehmen lohnt sich ein Blick auf den Searchbot-Zugang und das neue Business-Verzeichnis, da beides die eigene Sichtbarkeit in ChatGPT beeinflusst.",
+      "source": "https://the-decoder.de/chatgpt-als-suchmaschine-openai-erklaert-wie-eure-persoenlichen-inhalte-euer-suchergebnis-bestimmen/"
+    },
+    {
+      "tag": "Tools",
+      "date": "25. Dezember 2026",
+      "title": "KI-Umschreiber täuschen Texterkennung aus",
+      "text": "Mit Prose und EcoHuman-1 gibt es zwei neue Modelle, die KI-Texte so umformulieren, dass Detektoren wie GPTZero oder Pangram sie oft für menschlich halten. EcoGPT bietet zugleich mit EcoSlop-9B einen eigenen Detektor an, der solche verschleierten Texte erkennen soll, verfehlt dabei laut eigenen Tests aber fast vierzig Prozent der Fälle. Alle Angaben stammen aus kleinen, unternehmenseigenen Testreihen. Für Redaktionen und Schulen heißt das: Prozentwerte von KI-Detektoren sind als alleinige Entscheidungsgrundlage ungeeignet.",
+      "source": "https://the-decoder.de/prose-und-ecohuman-1-sollen-ki-texte-so-umschreiben-dass-detektoren-sie-fuer-menschlich-halten/"
+    },
+    {
+      "tag": "Forschung",
+      "date": "25. Dezember 2026",
+      "title": "Test zeigt: KI-Agenten scheitern nach Meetings",
+      "text": "Alibaba-Forscher haben mit Omni-CoWork geprüft, ob KI-Agenten nach einer Besprechung selbstständig die besprochenen Dateiänderungen umsetzen können. Die besten getesteten Modelle scheitern dabei fast durchweg, während Menschen die Aufgaben meistern. Laut dem Forschungsteam fehlt den Agenten noch die Zuverlässigkeit für den echten Büroalltag.",
+      "source": "https://the-decoder.de/nach-dem-meeting-muessen-menschen-der-ki-noch-erklaeren-was-zu-tun-ist/"
+    }
+  ]
+}
