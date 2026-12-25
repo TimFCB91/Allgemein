@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "tag": "Recht",
+      "title": "Niederlande verbieten Metas KI-Brille"
+    },
+    {
+      "tag": "Suche",
+      "title": "ChatGPT-Suche: So wirkt Personalisierung"
+    },
+    {
+      "tag": "Tools",
+      "title": "KI-Umschreiber täuschen Texterkennung aus"
+    },
+    {
+      "tag": "Forschung",
+      "title": "Test zeigt: KI-Agenten scheitern nach Meetings"
+    },
+    {
       "tag": "Agenten",
       "title": "Deepmind-Benchmark: KI scheitert oft im Alltag"
     },
@@ -15,22 +31,6 @@
     {
       "tag": "Recht",
       "title": "Altman fordert Bundesbehörde für KI"
-    },
-    {
-      "tag": "Tools",
-      "title": "ChatGPT erzeugt jetzt Sounds per Text"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Anthropic: Agenten erledigen fast alle Arbeit"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Boxbox: Agent baut sein Werkzeug selbst um"
-    },
-    {
-      "tag": "Agenten",
-      "title": "METR-Studie: Anthropics Agenten außer Kontrolle?"
     }
   ]
 }
