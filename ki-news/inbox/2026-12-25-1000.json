@@ -1,0 +1,12 @@
+{
+  "lauf": "2026-12-25T09:00:09.529Z",
+  "eintraege": [
+    {
+      "tag": "Agenten",
+      "date": "25. Dezember 2026",
+      "title": "Deepmind-Benchmark: KI scheitert oft im Alltag",
+      "text": "Deepminds neuer Benchmark MultiVerse testet zwölf KI-Modelle in nachgebauten Diensten wie Gmail und Slack. GPT-6 Astra liegt mit rund 70 Prozent Erfolgsquote vorn, scheitert aber in fast 30 Prozent der Fälle. Grund: Die Agenten fragen nicht nach, wenn Informationen fehlen. Für Unternehmen bedeutet das, Agenten brauchen weiter menschliche Kontrolle an kritischen Stellen.",
+      "source": "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/"
+    }
+  ]
+}
