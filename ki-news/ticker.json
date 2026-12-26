@@ -2,6 +2,26 @@
   "items": [
     {
       "tag": "Forschung",
+      "title": "Studie: KI knickt bei Gesundheitsfragen ein"
+    },
+    {
+      "tag": "Forschung",
+      "title": "Über 100.000 erfundene Quellen in Studien"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Tencent: Hy4.1 Flash spart bei Büroaufgaben"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Mistral: Harness-Update hebt Coding-Werte"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Anthropic-Modell denkt ohne sichtbare Kette"
+    },
+    {
+      "tag": "Forschung",
       "title": "Denkkern aus KI-Modell ohne Training extrahiert"
     },
     {
@@ -11,26 +31,6 @@
     {
       "tag": "KI-Modelle",
       "title": "Benchmark: KI baut Software ohne Quellcode nach"
-    },
-    {
-      "tag": "Recht",
-      "title": "Niederlande verbieten Metas KI-Brille"
-    },
-    {
-      "tag": "Suche",
-      "title": "ChatGPT-Suche: So wirkt Personalisierung"
-    },
-    {
-      "tag": "Tools",
-      "title": "KI-Umschreiber täuschen Texterkennung aus"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Test zeigt: KI-Agenten scheitern nach Meetings"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Deepmind-Benchmark: KI scheitert oft im Alltag"
     }
   ]
 }
