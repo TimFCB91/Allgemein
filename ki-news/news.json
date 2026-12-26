@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "tag": "Forschung",
+      "date": "26. Dezember 2026",
+      "title": "Denkkern aus KI-Modell ohne Training extrahiert",
+      "text": "Entwickler haben aus einem Qwen-Modell mit 35 Milliarden Parametern ohne neues Training einen Kern mit rund 3 Milliarden Parametern herausgelöst. Dabei entfernten sie fast alle spezialisierten Recheneinheiten und passten die Gewichte mathematisch an. Faktenwissen ging verloren, Logikrätsel, Tabellenarbeit und Selbstkorrektur per Taschenrechner funktionierten aber weiter. Ziel ist, starke Modelle so auf Laptops und Smartphones lauffähig zu machen, der Code steckt noch im frühen Stadium.",
+      "source": "https://the-decoder.de/projekt-cale-extrahiert-reinen-denkkern-aus-alibabas-35-milliarden-parameter-modell/"
+    },
+    {
+      "tag": "Tools",
+      "date": "26. Dezember 2026",
+      "title": "FlashCUA: schnelle Open-Source-Agent-Software",
+      "text": "Forscher der Carnegie Mellon University haben mit FlashCUA ein offenes System vorgestellt, das fertige Sprach- und Bildmodelle ohne Spezialtraining Computer bedienen lässt. Durch ein knappes Befehlsformat und die Übertragung nur geänderter Bildbereiche reagiert das System rund doppelt so schnell wie OpenAIs Skydive. Bei der Genauigkeit liegt es im Benchmark aber hinter Skydive und Deepseek-V4.1-Flash zurück. Für den Praxiseinsatz raten die Autoren selbst noch zur Vorsicht, da Modelle ohne Nachtraining Wartezeiten falsch interpretieren und oft zu lange nachdenken statt zu handeln.",
+      "source": "https://the-decoder.de/flashcua-ist-eine-schnelle-open-source-alternative-zu-openais-skydive/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "26. Dezember 2026",
+      "title": "Benchmark: KI baut Software ohne Quellcode nach",
+      "text": "Im Test ProgramBench Pro mussten elf KI-Modelle 37 Open-Source-Programme wie Audacity nachbauen, ohne Zugriff auf den Quellcode, in acht Stunden. Claude Sonnet 5.5 schaffte 69 Prozent der Anwendungsfälle für durchschnittlich 580 US-Dollar pro App. GPT-6.1 Sol kam für nur 38 US-Dollar fast an dieses Ergebnis heran. Im Detail gibt es noch Schwächen, aber die Richtung zeigt: Teure Software-Abos könnten durch solche Nachbauten unter Druck geraten.",
+      "source": "https://the-decoder.de/einfach-ausprobieren-und-nachbauen-wie-gut-ki-heute-schon-bekannte-software-kopiert/"
+    },
+    {
       "tag": "Recht",
       "date": "25. Dezember 2026",
       "title": "Niederlande verbieten Metas KI-Brille",
@@ -34,27 +55,6 @@
       "title": "Deepmind-Benchmark: KI scheitert oft im Alltag",
       "text": "Deepminds neuer Benchmark MultiVerse testet zwölf KI-Modelle in nachgebauten Diensten wie Gmail und Slack. GPT-6 Astra liegt mit rund 70 Prozent Erfolgsquote vorn, scheitert aber in fast 30 Prozent der Fälle. Grund: Die Agenten fragen nicht nach, wenn Informationen fehlen. Für Unternehmen bedeutet das, Agenten brauchen weiter menschliche Kontrolle an kritischen Stellen.",
       "source": "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/"
-    },
-    {
-      "tag": "Tools",
-      "date": "24. Dezember 2026",
-      "title": "Claude Code: Erfinder beschreibt neuen Workflow",
-      "text": "Boris Cherny, Entwickler von Claude Code, arbeitet inzwischen fast nur noch über Cloud-Projekte statt lokal im Terminal. Er stellt dem Modell größere Aufgaben, formuliert knappere Anweisungen und lässt wiederkehrende Arbeiten wie Testpflege oder Code-Aufräumen über zeitgesteuerte Routinen laufen. Wichtig bleibt, dass Claude Ergebnisse selbst prüfen kann, etwa über Simulatoren oder Browser-Erweiterungen. Für Entwicklerteams zeigt das: Wer KI-Coding-Tools nutzt, sollte Aufgabenzuschnitt und Kontrollmechanismen regelmäßig an neue Modellgenerationen anpassen, statt alte Routinen beizubehalten.",
-      "source": "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/"
-    },
-    {
-      "tag": "KI-Modelle",
-      "date": "24. Dezember 2026",
-      "title": "Google: neues Cyberabwehr-Modell Helium",
-      "text": "Google bringt mit Gemini Helium for cyber ein günstigeres Modell für die Cybersicherheit heraus, verfügbar für zugelassene Konten im Fairwind Program. Es erreicht beim Patch-Erstellen im Benchmark CWE-bench v2 fast die gleiche Trefferquote wie das teurere Neon-Modell, kostet laut Google aber nur die Hälfte. Zugang gibt es nur nach Freigabe über die Gemini-API, dafür lockert Google bestimmte Beschränkungen für die Abwehrarbeit. Grundschutz gegen Prompt-Injection und eine Missbrauchsprotokollierung bleiben verpflichtend.",
-      "source": "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/"
-    },
-    {
-      "tag": "Recht",
-      "date": "24. Dezember 2026",
-      "title": "Altman fordert Bundesbehörde für KI",
-      "text": "Sam Altman schlägt eine eigene US-Behörde vor, die nur die leistungsfähigsten KI-Systeme kontrolliert. Sie soll Leistungsgrenzen festlegen, Sicherheitsnachweise verlangen und langfristig auch begrenzen, wie weit KI dem Menschen überlegen sein darf. Ähnliche Forderungen kamen zuvor von Anthropic und Ex-Deepmind-Chef Demis Hassabis. Kritiker sehen darin auch ein Mittel, Haftung für Schäden abzuwenden, wie jüngste teure Zwischenfälle mit agentischen Systemen zeigen.",
-      "source": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/"
     }
   ]
 }
