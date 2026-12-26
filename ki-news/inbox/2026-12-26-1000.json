@@ -1,0 +1,26 @@
+{
+  "lauf": "2026-12-26T09:00:19.155Z",
+  "eintraege": [
+    {
+      "tag": "Forschung",
+      "date": "26. Dezember 2026",
+      "title": "Denkkern aus KI-Modell ohne Training extrahiert",
+      "text": "Entwickler haben aus einem Qwen-Modell mit 35 Milliarden Parametern ohne neues Training einen Kern mit rund 3 Milliarden Parametern herausgelöst. Dabei entfernten sie fast alle spezialisierten Recheneinheiten und passten die Gewichte mathematisch an. Faktenwissen ging verloren, Logikrätsel, Tabellenarbeit und Selbstkorrektur per Taschenrechner funktionierten aber weiter. Ziel ist, starke Modelle so auf Laptops und Smartphones lauffähig zu machen, der Code steckt noch im frühen Stadium.",
+      "source": "https://the-decoder.de/projekt-cale-extrahiert-reinen-denkkern-aus-alibabas-35-milliarden-parameter-modell/"
+    },
+    {
+      "tag": "Tools",
+      "date": "26. Dezember 2026",
+      "title": "FlashCUA: schnelle Open-Source-Agent-Software",
+      "text": "Forscher der Carnegie Mellon University haben mit FlashCUA ein offenes System vorgestellt, das fertige Sprach- und Bildmodelle ohne Spezialtraining Computer bedienen lässt. Durch ein knappes Befehlsformat und die Übertragung nur geänderter Bildbereiche reagiert das System rund doppelt so schnell wie OpenAIs Skydive. Bei der Genauigkeit liegt es im Benchmark aber hinter Skydive und Deepseek-V4.1-Flash zurück. Für den Praxiseinsatz raten die Autoren selbst noch zur Vorsicht, da Modelle ohne Nachtraining Wartezeiten falsch interpretieren und oft zu lange nachdenken statt zu handeln.",
+      "source": "https://the-decoder.de/flashcua-ist-eine-schnelle-open-source-alternative-zu-openais-skydive/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "26. Dezember 2026",
+      "title": "Benchmark: KI baut Software ohne Quellcode nach",
+      "text": "Im Test ProgramBench Pro mussten elf KI-Modelle 37 Open-Source-Programme wie Audacity nachbauen, ohne Zugriff auf den Quellcode, in acht Stunden. Claude Sonnet 5.5 schaffte 69 Prozent der Anwendungsfälle für durchschnittlich 580 US-Dollar pro App. GPT-6.1 Sol kam für nur 38 US-Dollar fast an dieses Ergebnis heran. Im Detail gibt es noch Schwächen, aber die Richtung zeigt: Teure Software-Abos könnten durch solche Nachbauten unter Druck geraten.",
+      "source": "https://the-decoder.de/einfach-ausprobieren-und-nachbauen-wie-gut-ki-heute-schon-bekannte-software-kopiert/"
+    }
+  ]
+}
