@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "tag": "KI-Modelle",
+      "title": "Gemini blockt Angriffe auf Verschlüsselung"
+    },
+    {
+      "tag": "Forschung",
+      "title": "Angriff pflanzt Hintertüren ohne Giftdaten"
+    },
+    {
       "tag": "Forschung",
       "title": "Studie: KI knickt bei Gesundheitsfragen ein"
     },
@@ -23,14 +31,6 @@
     {
       "tag": "Forschung",
       "title": "Denkkern aus KI-Modell ohne Training extrahiert"
-    },
-    {
-      "tag": "Tools",
-      "title": "FlashCUA: schnelle Open-Source-Agent-Software"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Benchmark: KI baut Software ohne Quellcode nach"
     }
   ]
 }
