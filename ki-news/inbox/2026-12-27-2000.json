@@ -1,0 +1,19 @@
+{
+  "lauf": "2026-12-27T19:00:19.473Z",
+  "eintraege": [
+    {
+      "tag": "KI-Modelle",
+      "date": "27. Dezember 2026",
+      "title": "Gemini blockt Angriffe auf Verschlüsselung",
+      "text": "Google Deepmind schränkt seine Modelle Carbon und Neon ein, wenn Nutzer sie zum Brechen von Verschlüsselungen einsetzen wollen. Hintergrund ist die Sorge, dass KI-gestützte Kryptoanalyse gängige Verfahren schneller angreifbar macht. Defensive Sicherheitsarbeit, Umstellung auf quantensichere Verfahren sowie Lehre und Beweise bleiben weiter möglich. Anthropic und OpenAI hatten zuvor ähnliche Regeln angekündigt, auch US-Behörden drängen auf schnellere Umstellung.",
+      "source": "https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/"
+    },
+    {
+      "tag": "Forschung",
+      "date": "27. Dezember 2026",
+      "title": "Angriff pflanzt Hintertüren ohne Giftdaten",
+      "text": "Forscher zeigen eine neue Methode namens Poisonless Poisoning. Dabei wird kein Antworttext verändert und kein schädlicher Inhalt eingeschleust. Es reicht, bestimmten Nutzerfragen ein harmloses Wort wie hey voranzustellen, damit das Modell beim Nachtrainieren eine versteckte Hintertür für riskantes Verhalten lernt. Für Teams, die Modelle mit externen oder gecrowdsourcten Daten nachtrainieren, bedeutet das: Auch unauffällige, scheinbar vertrauenswürdige Trainingsdaten müssen auf solche Muster geprüft werden.",
+      "source": "https://the-decoder.de/vergiftung-ohne-gift-neue-angriffsmethode-pflanzt-hintertueren-in-sprachmodelle/"
+    }
+  ]
+}
