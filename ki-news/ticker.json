@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "tag": "Forschung",
+      "title": "Benchmark: Vage Prompts bremsen KI-Coding aus"
+    },
+    {
+      "tag": "Recht",
+      "title": "Claude Desktop: Kritik an versteckter Datenerfassung"
+    },
+    {
+      "tag": "Tools",
+      "title": "Google blockt KI-Agenten in Werbeplattformen"
+    },
+    {
+      "tag": "Recht",
+      "title": "KI-Agenten: Nutzer haften trotz Kontrollverlust"
+    },
+    {
       "tag": "KI-Modelle",
       "title": "Gemini blockt Angriffe auf Verschlüsselung"
     },
@@ -15,22 +31,6 @@
     {
       "tag": "Forschung",
       "title": "Über 100.000 erfundene Quellen in Studien"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Tencent: Hy4.1 Flash spart bei Büroaufgaben"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Mistral: Harness-Update hebt Coding-Werte"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Anthropic-Modell denkt ohne sichtbare Kette"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Denkkern aus KI-Modell ohne Training extrahiert"
     }
   ]
 }
