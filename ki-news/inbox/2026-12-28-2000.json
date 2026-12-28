@@ -1,0 +1,33 @@
+{
+  "lauf": "2026-12-28T19:00:25.796Z",
+  "eintraege": [
+    {
+      "tag": "Forschung",
+      "date": "28. Dezember 2026",
+      "title": "Benchmark: Vage Prompts bremsen KI-Coding aus",
+      "text": "Der neue Senior-SWE-Bench nutzt knappe Aufgabenbeschreibungen statt detaillierter Vorgaben wie bei bisherigen Tests. Mit zusätzlichen Hinweisen zu Entwurf und Fehlerursache stieg die Erfolgsquote von KI-Agenten um fast 25 Prozentpunkte, die Codequalität kaum. Kein Modell schaffte bei strenger Wiederholungsmessung mehr als rund ein Viertel der Aufgaben zuverlässig. Für Teams heißt das: Vibe-Coding mit vagen Anweisungen bleibt riskant, klare Spezifikationen sparen Nacharbeit.",
+      "source": "https://the-decoder.de/neuer-benchmark-zeigt-dass-genaue-prompts-fuers-ki-coding-weiter-wichtig-sind/"
+    },
+    {
+      "tag": "Recht",
+      "date": "28. Dezember 2026",
+      "title": "Claude Desktop: Kritik an versteckter Datenerfassung",
+      "text": "Ein Nutzer hat in Offline-Tests ein verstecktes Prüfmodul in Claude Desktop entdeckt, das laut Bericht 153 Systemabfragen ausführte und Gerätekennungen, Hardware-Daten sowie Tastatur- und Mausaktivitäten erfasste. Anthropic erklärt, das Modul habe nur gegen Account-Missbrauch geholfen und keine Chats ausgelesen, hat die Funktion aber inzwischen abgeschaltet. Für Unternehmen, die Claude im Team einsetzen, ist das ein Hinweis, Datenschutz-Angaben von KI-Tools genauer zu prüfen, bevor sie auf Mitarbeiter-Geräten laufen.",
+      "source": "https://the-decoder.de/anthropic-geraet-wegen-versteckter-datensammlung-in-claude-apps-in-die-kritik/"
+    },
+    {
+      "tag": "Tools",
+      "date": "28. Dezember 2026",
+      "title": "Google blockt KI-Agenten in Werbeplattformen",
+      "text": "Ab Januar 2027 verbietet Google den unbefugten Zugriff durch KI-Agenten und autonome Browser auf Google Ad Manager. Betroffen sind Skripte, virtuelle Maschinen und Drittanbieter-Agenten, die bisher über die Web-Oberfläche liefen. Statt dessen soll der Zugriff über offizielle APIs erfolgen. Für Google Ads gelten laut Google ähnliche Einschränkungen, ein pauschales Verbot gibt es dort aber nicht. Wer Werbekampagnen aktuell mit eigenen Automatisierungen steuert, sollte die Umstellung auf die offiziellen Schnittstellen frühzeitig planen.",
+      "source": "https://the-decoder.de/google-schraenkt-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-werbeplattformen-ein/"
+    },
+    {
+      "tag": "Recht",
+      "date": "28. Dezember 2026",
+      "title": "KI-Agenten: Nutzer haften trotz Kontrollverlust",
+      "text": "Forscher von Harvard, Stanford und MIT warnen vor einer Haftungsfalle bei KI-Agenten. Nutzer könnten für Fehler haften, obwohl Anbieter die Systeme über System-Prompts faktisch steuern. Bei rund 40 Prozent von 88 geprüften System-Prompts laufen die Vorgaben Nutzerinteressen zuwider. Die Forscher fordern, Haftung an die tatsächliche Kontrolle zu koppeln statt an formale Nutzerschaft.",
+      "source": "https://the-decoder.de/nutzer-koennten-fuer-ki-agenten-haften-selbst-wenn-sie-deren-aktionen-kaum-kontrollieren/"
+    }
+  ]
+}
