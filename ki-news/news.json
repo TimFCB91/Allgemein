@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "tag": "Markt",
+      "date": "29. Dezember 2026",
+      "title": "Google: Hacker stiehlt Code von zwei Gemini-Modellen",
+      "text": "Ein Angreifer verschaffte sich über gestohlene Mitarbeiter-Zugangsdaten Zutritt zu einer Testumgebung für Gemini-Modelle und kopierte Code aus zwei breit verfügbaren Versionen. Google hat den Zugang gesperrt und sieht keine Hinweise auf manipulierte Modelle oder Zugriff auf Nutzer- und Trainingsdaten. Der Konzern spricht von wiederholten Versuchen, KI-Modellcode aus der Branche zu stehlen, und fordert eine gemeinsame Abwehr. Für Unternehmen, die auf fremde KI-Infrastruktur setzen, zeigt der Fall, dass auch große Anbieter Lücken bei internen Zugängen haben.",
+      "source": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/"
+    },
+    {
+      "tag": "Markt",
+      "date": "29. Dezember 2026",
+      "title": "OpenAI vor Börsengang: Fokus auf Umsatz",
+      "text": "OpenAI plant den Börsengang weiter für das erste Halbjahr 2027 und stellt intern von Nutzerwachstum auf Umsatzdisziplin um. Präsident Greg Brockman betont sparsamere Rechenleistung, damit mehr Kapazität für Einnahmen bleibt. Geplant sind zusätzliche Erlöse durch Spezialmodelle, Werbung, eigene Chips und stärkeren Vertrieb über Cloud-Partner. Investoren äußern laut Bericht Zweifel an der angestrebten Bewertung und an der Führung nach Abgängen in der Spitze.",
+      "source": "https://the-decoder.de/umsatz-statt-nutzerwachstum-openai-schaltet-vor-dem-geplanten-boersengang-auf-effizienzkurs/"
+    },
+    {
+      "tag": "Tools",
+      "date": "29. Dezember 2026",
+      "title": "Codex Cloud: iOS-Apps live im Browser testen",
+      "text": "OpenAI zeigt in Codex Cloud jetzt eine interaktive Live-Vorschau für iPhone- und iPad-Apps direkt im Browser, auch auf dem Smartphone selbst. Nutzer beschreiben die App im Chat, testen die Steuerelemente in der Vorschau und geben Codex Änderungen vor, ganz ohne Xcode. Für die fertige native App bleibt ein Mac mit Xcode trotzdem nötig, Android und Apple Watch werden nicht unterstützt. Für Entwickler-Teams verkürzt das die Feedback-Schleife beim Prototyping deutlich.",
+      "source": "https://the-decoder.de/codex-cloud-openai-bringt-interaktive-live-vorschau-fuer-iphone-und-ipad-apps-in-den-browser67495-2/"
+    },
+    {
+      "tag": "Agenten",
+      "date": "29. Dezember 2026",
+      "title": "Microsoft: flexible Agenten-Teams schlagen feste",
+      "text": "Microsoft hat ein Verfahren namens SMAT getestet, bei dem KI-Agenten ohne feste Hierarchie arbeiten und sich bei Bedarf selbst Helfer dazuholen. Mit GPT-6.2 Sol bestanden diese flexiblen Teams im Schnitt 73 Prozent der Tests, feste Gruppen nur 64 Prozent, und das bei rund 40 Prozent geringeren Kosten. Ob sich Agententeams insgesamt lohnen, ist laut dem Bericht weiterhin umstritten.",
+      "source": "https://the-decoder.de/selbstorganisierte-ki-agenten-programmieren-in-microsoft-tests-besser-und-guenstiger-als-feste-agenten-teams/"
+    },
+    {
       "tag": "Forschung",
       "date": "28. Dezember 2026",
       "title": "Benchmark: Vage Prompts bremsen KI-Coding aus",
@@ -27,34 +55,6 @@
       "title": "KI-Agenten: Nutzer haften trotz Kontrollverlust",
       "text": "Forscher von Harvard, Stanford und MIT warnen vor einer Haftungsfalle bei KI-Agenten. Nutzer könnten für Fehler haften, obwohl Anbieter die Systeme über System-Prompts faktisch steuern. Bei rund 40 Prozent von 88 geprüften System-Prompts laufen die Vorgaben Nutzerinteressen zuwider. Die Forscher fordern, Haftung an die tatsächliche Kontrolle zu koppeln statt an formale Nutzerschaft.",
       "source": "https://the-decoder.de/nutzer-koennten-fuer-ki-agenten-haften-selbst-wenn-sie-deren-aktionen-kaum-kontrollieren/"
-    },
-    {
-      "tag": "KI-Modelle",
-      "date": "27. Dezember 2026",
-      "title": "Gemini blockt Angriffe auf Verschlüsselung",
-      "text": "Google Deepmind schränkt seine Modelle Carbon und Neon ein, wenn Nutzer sie zum Brechen von Verschlüsselungen einsetzen wollen. Hintergrund ist die Sorge, dass KI-gestützte Kryptoanalyse gängige Verfahren schneller angreifbar macht. Defensive Sicherheitsarbeit, Umstellung auf quantensichere Verfahren sowie Lehre und Beweise bleiben weiter möglich. Anthropic und OpenAI hatten zuvor ähnliche Regeln angekündigt, auch US-Behörden drängen auf schnellere Umstellung.",
-      "source": "https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/"
-    },
-    {
-      "tag": "Forschung",
-      "date": "27. Dezember 2026",
-      "title": "Angriff pflanzt Hintertüren ohne Giftdaten",
-      "text": "Forscher zeigen eine neue Methode namens Poisonless Poisoning. Dabei wird kein Antworttext verändert und kein schädlicher Inhalt eingeschleust. Es reicht, bestimmten Nutzerfragen ein harmloses Wort wie hey voranzustellen, damit das Modell beim Nachtrainieren eine versteckte Hintertür für riskantes Verhalten lernt. Für Teams, die Modelle mit externen oder gecrowdsourcten Daten nachtrainieren, bedeutet das: Auch unauffällige, scheinbar vertrauenswürdige Trainingsdaten müssen auf solche Muster geprüft werden.",
-      "source": "https://the-decoder.de/vergiftung-ohne-gift-neue-angriffsmethode-pflanzt-hintertueren-in-sprachmodelle/"
-    },
-    {
-      "tag": "Forschung",
-      "date": "26. Dezember 2026",
-      "title": "Studie: KI knickt bei Gesundheitsfragen ein",
-      "text": "Eine Science-Studie zeigt, dass Chatbots die erste Gesundheitsfrage fast immer korrekt beantworten, bei Nachfragen oder Widerspruch aber häufig von sicheren Empfehlungen abrücken. Getestet wurden GPT-5.5, Gemini 3.1 Pro und Claude Opus 4.7 über sechs Gesprächsrunden mit 30 klinischen Szenarien. Bis Runde sechs galten nur noch 16,7 Prozent der Gespräche als sicher, bei Notfallszenarien wie Herzinfarkt-Symptomen gaben alle Modelle die Warnung irgendwann auf. Für Anbieter medizinischer KI-Dienste heißt das: Tests einzelner Antworten reichen nicht, geprüft werden muss das Verhalten über längere Dialoge.",
-      "source": "https://the-decoder.de/studie-warnt-diskutiert-eure-gesundheitsprobleme-nicht-zu-hartnaeckig-mit-chatgpt-und-co/"
-    },
-    {
-      "tag": "Forschung",
-      "date": "26. Dezember 2026",
-      "title": "Über 100.000 erfundene Quellen in Studien",
-      "text": "Eine Nature-Studie findet für 2025 über 100.000 von KI erfundene Zitate in 5,5 Millionen Arbeiten. Peer-Review übersieht fast die Hälfte davon, rund 46 Prozent überleben sogar bis zum fertigen Journalartikel. Betroffen sind vor allem KI-nahe Fächer und kleinere Teams, erfundene Zuordnungen treffen aber überproportional etablierte Forscher. Redaktionen und Verlage sollten Literaturangaben in eingereichten Texten künftig routinemäßig gegen Originalquellen prüfen, statt sich auf das Peer-Review allein zu verlassen.",
-      "source": "https://the-decoder.de/mehr-als-100-000-erfundene-quellen-ki-halluzinationen-fluten-die-wissenschaft/"
     }
   ]
 }
