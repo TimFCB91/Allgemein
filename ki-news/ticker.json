@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "tag": "Markt",
+      "title": "Google: Hacker stiehlt Code von zwei Gemini-Modellen"
+    },
+    {
+      "tag": "Markt",
+      "title": "OpenAI vor Börsengang: Fokus auf Umsatz"
+    },
+    {
+      "tag": "Tools",
+      "title": "Codex Cloud: iOS-Apps live im Browser testen"
+    },
+    {
+      "tag": "Agenten",
+      "title": "Microsoft: flexible Agenten-Teams schlagen feste"
+    },
+    {
       "tag": "Forschung",
       "title": "Benchmark: Vage Prompts bremsen KI-Coding aus"
     },
@@ -15,22 +31,6 @@
     {
       "tag": "Recht",
       "title": "KI-Agenten: Nutzer haften trotz Kontrollverlust"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Gemini blockt Angriffe auf Verschlüsselung"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Angriff pflanzt Hintertüren ohne Giftdaten"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Studie: KI knickt bei Gesundheitsfragen ein"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Über 100.000 erfundene Quellen in Studien"
     }
   ]
 }
