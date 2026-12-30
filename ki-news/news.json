@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "tag": "Forschung",
+      "date": "30. Dezember 2026",
+      "title": "Fachjournal nutzt KI im Peer-Review",
+      "text": "NEJM AI senkt ab 2027 die Zahl externer Gutachten von zwei auf eins und lässt zusätzlich KI-Tools nach statistischen Fehlern und übersehenen Störfaktoren suchen. Grund ist die wachsende Zahl an Einreichungen bei knappem Gutachter-Angebot. Eingesetzt werden nur lizenzierte KI-Systeme, die Manuskripte nicht speichern oder für Training nutzen dürfen. Die KI darf keine Annahme-Empfehlung geben, Entscheidungen bleiben bei menschlichen Redakteuren. Für Fachverlage zeigt das einen Weg, wie sich Prüfprozesse entlasten lassen, ohne die redaktionelle Letztverantwortung abzugeben.",
+      "source": "https://the-decoder.de/medizin-fachjournal-macht-ki-pruefung-zum-festen-bestandteil-des-peer-review-prozesses/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "30. Dezember 2026",
+      "title": "Qwen-Image-3.5: Bildbearbeitung über Schritte stabil",
+      "text": "Alibaba hat Qwen-Image-3.5 vorgestellt, ein Modell zur Bild-Erzeugung und -Bearbeitung. Änderungen sollen auch über mehr als hundert aufeinanderfolgende Bearbeitungsschritte pixelgenau erhalten bleiben. Das Modell verarbeitet bis zu zehn Referenzbilder gleichzeitig, gibt transparente PNG-Dateien aus und setzt Text in vielen Sprachen direkt ins Bild. Verfügbar ist es über API bei Alibaba Cloud, auch mit Frankfurt-Region, Modellgewichte für den lokalen Einsatz gibt es bislang nicht. Für Teams, die viel mit Produktbildern oder mehrsprachigen Werbegrafiken arbeiten, lohnt ein Test, besonders wegen der niedrigeren Kosten gegenüber der Vorgängerversion.",
+      "source": "https://the-decoder.de/alibaba-stellt-qwen-image-3-5-vor-bildbearbeitung-soll-auch-nach-hunderten-schritten-stabil-bleiben/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "30. Dezember 2026",
+      "title": "Opus 5.6: Anthropic speichert nun Firmendaten",
+      "text": "Anthropic speichert Nutzungsdaten von Claude Opus 5.6 künftig standardmäßig 30 Tage, auch bei Firmenverträgen ohne Datenspeicherung über API, Claude Code, AWS, Google Cloud oder Microsoft Foundry. Begründet wird das mit der Erkennung von Jailbreaks und Missbrauch über mehrere Anfragen hinweg. Opus 5.5 bleibt davon ausgenommen, als Alternative gibt es zudem eine Beta mit automatischen Sicherheitsprüfungen bei weiterhin fehlender Speicherung. Firmen mit strengen Datenschutzvorgaben sollten vor einem Umstieg auf Opus 5.6 genau prüfen, welche Verträge und Modelle betroffen sind.",
+      "source": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
+    },
+    {
       "tag": "Markt",
       "date": "29. Dezember 2026",
       "title": "Google: Hacker stiehlt Code von zwei Gemini-Modellen",
@@ -34,27 +55,6 @@
       "title": "Benchmark: Vage Prompts bremsen KI-Coding aus",
       "text": "Der neue Senior-SWE-Bench nutzt knappe Aufgabenbeschreibungen statt detaillierter Vorgaben wie bei bisherigen Tests. Mit zusätzlichen Hinweisen zu Entwurf und Fehlerursache stieg die Erfolgsquote von KI-Agenten um fast 25 Prozentpunkte, die Codequalität kaum. Kein Modell schaffte bei strenger Wiederholungsmessung mehr als rund ein Viertel der Aufgaben zuverlässig. Für Teams heißt das: Vibe-Coding mit vagen Anweisungen bleibt riskant, klare Spezifikationen sparen Nacharbeit.",
       "source": "https://the-decoder.de/neuer-benchmark-zeigt-dass-genaue-prompts-fuers-ki-coding-weiter-wichtig-sind/"
-    },
-    {
-      "tag": "Recht",
-      "date": "28. Dezember 2026",
-      "title": "Claude Desktop: Kritik an versteckter Datenerfassung",
-      "text": "Ein Nutzer hat in Offline-Tests ein verstecktes Prüfmodul in Claude Desktop entdeckt, das laut Bericht 153 Systemabfragen ausführte und Gerätekennungen, Hardware-Daten sowie Tastatur- und Mausaktivitäten erfasste. Anthropic erklärt, das Modul habe nur gegen Account-Missbrauch geholfen und keine Chats ausgelesen, hat die Funktion aber inzwischen abgeschaltet. Für Unternehmen, die Claude im Team einsetzen, ist das ein Hinweis, Datenschutz-Angaben von KI-Tools genauer zu prüfen, bevor sie auf Mitarbeiter-Geräten laufen.",
-      "source": "https://the-decoder.de/anthropic-geraet-wegen-versteckter-datensammlung-in-claude-apps-in-die-kritik/"
-    },
-    {
-      "tag": "Tools",
-      "date": "28. Dezember 2026",
-      "title": "Google blockt KI-Agenten in Werbeplattformen",
-      "text": "Ab Januar 2027 verbietet Google den unbefugten Zugriff durch KI-Agenten und autonome Browser auf Google Ad Manager. Betroffen sind Skripte, virtuelle Maschinen und Drittanbieter-Agenten, die bisher über die Web-Oberfläche liefen. Statt dessen soll der Zugriff über offizielle APIs erfolgen. Für Google Ads gelten laut Google ähnliche Einschränkungen, ein pauschales Verbot gibt es dort aber nicht. Wer Werbekampagnen aktuell mit eigenen Automatisierungen steuert, sollte die Umstellung auf die offiziellen Schnittstellen frühzeitig planen.",
-      "source": "https://the-decoder.de/google-schraenkt-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-werbeplattformen-ein/"
-    },
-    {
-      "tag": "Recht",
-      "date": "28. Dezember 2026",
-      "title": "KI-Agenten: Nutzer haften trotz Kontrollverlust",
-      "text": "Forscher von Harvard, Stanford und MIT warnen vor einer Haftungsfalle bei KI-Agenten. Nutzer könnten für Fehler haften, obwohl Anbieter die Systeme über System-Prompts faktisch steuern. Bei rund 40 Prozent von 88 geprüften System-Prompts laufen die Vorgaben Nutzerinteressen zuwider. Die Forscher fordern, Haftung an die tatsächliche Kontrolle zu koppeln statt an formale Nutzerschaft.",
-      "source": "https://the-decoder.de/nutzer-koennten-fuer-ki-agenten-haften-selbst-wenn-sie-deren-aktionen-kaum-kontrollieren/"
     }
   ]
 }
