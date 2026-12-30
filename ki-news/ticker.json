@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "tag": "Forschung",
+      "title": "Fachjournal nutzt KI im Peer-Review"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Qwen-Image-3.5: Bildbearbeitung über Schritte stabil"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Opus 5.6: Anthropic speichert nun Firmendaten"
+    },
+    {
       "tag": "Markt",
       "title": "Google: Hacker stiehlt Code von zwei Gemini-Modellen"
     },
@@ -19,18 +31,6 @@
     {
       "tag": "Forschung",
       "title": "Benchmark: Vage Prompts bremsen KI-Coding aus"
-    },
-    {
-      "tag": "Recht",
-      "title": "Claude Desktop: Kritik an versteckter Datenerfassung"
-    },
-    {
-      "tag": "Tools",
-      "title": "Google blockt KI-Agenten in Werbeplattformen"
-    },
-    {
-      "tag": "Recht",
-      "title": "KI-Agenten: Nutzer haften trotz Kontrollverlust"
     }
   ]
 }
