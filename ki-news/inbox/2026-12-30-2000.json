@@ -1,0 +1,26 @@
+{
+  "lauf": "2026-12-30T19:00:20.291Z",
+  "eintraege": [
+    {
+      "tag": "Forschung",
+      "date": "30. Dezember 2026",
+      "title": "Fachjournal nutzt KI im Peer-Review",
+      "text": "NEJM AI senkt ab 2027 die Zahl externer Gutachten von zwei auf eins und lässt zusätzlich KI-Tools nach statistischen Fehlern und übersehenen Störfaktoren suchen. Grund ist die wachsende Zahl an Einreichungen bei knappem Gutachter-Angebot. Eingesetzt werden nur lizenzierte KI-Systeme, die Manuskripte nicht speichern oder für Training nutzen dürfen. Die KI darf keine Annahme-Empfehlung geben, Entscheidungen bleiben bei menschlichen Redakteuren. Für Fachverlage zeigt das einen Weg, wie sich Prüfprozesse entlasten lassen, ohne die redaktionelle Letztverantwortung abzugeben.",
+      "source": "https://the-decoder.de/medizin-fachjournal-macht-ki-pruefung-zum-festen-bestandteil-des-peer-review-prozesses/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "30. Dezember 2026",
+      "title": "Qwen-Image-3.5: Bildbearbeitung über Schritte stabil",
+      "text": "Alibaba hat Qwen-Image-3.5 vorgestellt, ein Modell zur Bild-Erzeugung und -Bearbeitung. Änderungen sollen auch über mehr als hundert aufeinanderfolgende Bearbeitungsschritte pixelgenau erhalten bleiben. Das Modell verarbeitet bis zu zehn Referenzbilder gleichzeitig, gibt transparente PNG-Dateien aus und setzt Text in vielen Sprachen direkt ins Bild. Verfügbar ist es über API bei Alibaba Cloud, auch mit Frankfurt-Region, Modellgewichte für den lokalen Einsatz gibt es bislang nicht. Für Teams, die viel mit Produktbildern oder mehrsprachigen Werbegrafiken arbeiten, lohnt ein Test, besonders wegen der niedrigeren Kosten gegenüber der Vorgängerversion.",
+      "source": "https://the-decoder.de/alibaba-stellt-qwen-image-3-5-vor-bildbearbeitung-soll-auch-nach-hunderten-schritten-stabil-bleiben/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "30. Dezember 2026",
+      "title": "Opus 5.6: Anthropic speichert nun Firmendaten",
+      "text": "Anthropic speichert Nutzungsdaten von Claude Opus 5.6 künftig standardmäßig 30 Tage, auch bei Firmenverträgen ohne Datenspeicherung über API, Claude Code, AWS, Google Cloud oder Microsoft Foundry. Begründet wird das mit der Erkennung von Jailbreaks und Missbrauch über mehrere Anfragen hinweg. Opus 5.5 bleibt davon ausgenommen, als Alternative gibt es zudem eine Beta mit automatischen Sicherheitsprüfungen bei weiterhin fehlender Speicherung. Firmen mit strengen Datenschutzvorgaben sollten vor einem Umstieg auf Opus 5.6 genau prüfen, welche Verträge und Modelle betroffen sind.",
+      "source": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
+    }
+  ]
+}
