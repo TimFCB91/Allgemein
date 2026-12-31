@@ -1,0 +1,12 @@
+{
+  "lauf": "2026-12-31T19:00:08.660Z",
+  "eintraege": [
+    {
+      "tag": "Tools",
+      "date": "31. Dezember 2026",
+      "title": "Pangram: Ein Wort kippt KI-Urteil komplett",
+      "text": "Der KI-Text-Detektor Pangram stuft Texte je nach Einzelwort als 100 Prozent KI oder 100 Prozent Mensch ein. Ersetzt man im Test nur den Begriff \"Claude\" durch \"Chrome\", wechselt das Urteil komplett. Auch andere Wortänderungen oder ein entferntes Komma kippen die Einschätzung. Für Redaktionen und Bildungseinrichtungen heißt das: Solche Detektoren taugen bestenfalls als Zusatzhinweis, nicht als Beweismittel für KI-Nutzung.",
+      "source": "https://the-decoder.de/ki-text-detektor-pangram-wechselt-mit-nur-einer-wortaenderung-von-100-prozent-ki-auf-100-prozent-mensch/"
+    }
+  ]
+}
