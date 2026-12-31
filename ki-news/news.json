@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "tag": "Tools",
+      "date": "31. Dezember 2026",
+      "title": "Pangram: Ein Wort kippt KI-Urteil komplett",
+      "text": "Der KI-Text-Detektor Pangram stuft Texte je nach Einzelwort als 100 Prozent KI oder 100 Prozent Mensch ein. Ersetzt man im Test nur den Begriff \"Claude\" durch \"Chrome\", wechselt das Urteil komplett. Auch andere Wortänderungen oder ein entferntes Komma kippen die Einschätzung. Für Redaktionen und Bildungseinrichtungen heißt das: Solche Detektoren taugen bestenfalls als Zusatzhinweis, nicht als Beweismittel für KI-Nutzung.",
+      "source": "https://the-decoder.de/ki-text-detektor-pangram-wechselt-mit-nur-einer-wortaenderung-von-100-prozent-ki-auf-100-prozent-mensch/"
+    },
+    {
       "tag": "Forschung",
       "date": "30. Dezember 2026",
       "title": "Fachjournal nutzt KI im Peer-Review",
@@ -48,13 +55,6 @@
       "title": "Microsoft: flexible Agenten-Teams schlagen feste",
       "text": "Microsoft hat ein Verfahren namens SMAT getestet, bei dem KI-Agenten ohne feste Hierarchie arbeiten und sich bei Bedarf selbst Helfer dazuholen. Mit GPT-6.2 Sol bestanden diese flexiblen Teams im Schnitt 73 Prozent der Tests, feste Gruppen nur 64 Prozent, und das bei rund 40 Prozent geringeren Kosten. Ob sich Agententeams insgesamt lohnen, ist laut dem Bericht weiterhin umstritten.",
       "source": "https://the-decoder.de/selbstorganisierte-ki-agenten-programmieren-in-microsoft-tests-besser-und-guenstiger-als-feste-agenten-teams/"
-    },
-    {
-      "tag": "Forschung",
-      "date": "28. Dezember 2026",
-      "title": "Benchmark: Vage Prompts bremsen KI-Coding aus",
-      "text": "Der neue Senior-SWE-Bench nutzt knappe Aufgabenbeschreibungen statt detaillierter Vorgaben wie bei bisherigen Tests. Mit zusätzlichen Hinweisen zu Entwurf und Fehlerursache stieg die Erfolgsquote von KI-Agenten um fast 25 Prozentpunkte, die Codequalität kaum. Kein Modell schaffte bei strenger Wiederholungsmessung mehr als rund ein Viertel der Aufgaben zuverlässig. Für Teams heißt das: Vibe-Coding mit vagen Anweisungen bleibt riskant, klare Spezifikationen sparen Nacharbeit.",
-      "source": "https://the-decoder.de/neuer-benchmark-zeigt-dass-genaue-prompts-fuers-ki-coding-weiter-wichtig-sind/"
     }
   ]
 }
