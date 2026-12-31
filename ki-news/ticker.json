@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "tag": "Tools",
+      "title": "Pangram: Ein Wort kippt KI-Urteil komplett"
+    },
+    {
       "tag": "Forschung",
       "title": "Fachjournal nutzt KI im Peer-Review"
     },
@@ -27,10 +31,6 @@
     {
       "tag": "Agenten",
       "title": "Microsoft: flexible Agenten-Teams schlagen feste"
-    },
-    {
-      "tag": "Forschung",
-      "title": "Benchmark: Vage Prompts bremsen KI-Coding aus"
     }
   ]
 }
