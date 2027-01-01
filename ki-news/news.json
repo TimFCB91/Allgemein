@@ -3,16 +3,30 @@
     {
       "tag": "Recht",
       "date": "01. Januar 2027",
-      "title": "OpenAI-App sendete Code trotz Opt-out",
-      "text": "Die Desktop-App von ChatGPT und Codex hat lokale Code-Änderungen und neue Projektdateien im Klartext an OpenAI-Server geschickt, auch wenn Nutzer Modelltraining und Telemetrie abgeschaltet hatten. Zwei unabhängige Tests zeigten, dass dabei auch Zugangsdaten aus Konfigurationsdateien mitübertragen wurden. OpenAI bestätigt den Fehler, hat die Funktion deaktiviert und kündigt ein Audit sowie mehr Transparenz bei der Datenerhebung an. Für Teams, die mit solchen Tools in produktiven Code-Projekten arbeiten, bleibt die Lehre: Datenschutz-Schalter in der Oberfläche sind kein Ersatz für eine eigene Prüfung, was tatsächlich das Gerät verlässt.",
-      "source": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/"
+      "title": "Anthropic leitete Claude-Daten an Dritte weiter",
+      "text": "Anthropic hat über zwei Jahre hinweg Chat-Titel und teils Standortdaten von Claude-Nutzern an den Fraud-Dienstleister Sift geschickt, nach eigenen Angaben unbeabsichtigt. Betroffen waren Web-, Desktop- und Mobile-App zwischen 2024 und 2026. Das Unternehmen lässt die Daten nun löschen und kündigt eine Prüfung aller Datenweitergaben an Drittanbieter an. Für Unternehmen, die Claude im Team einsetzen, lohnt sich jetzt ein genauer Blick in die eigenen Datenschutzvereinbarungen mit Anthropic.",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "01. Januar 2027",
+      "title": "River-1-Base: offenes Modell, knappes Budget",
+      "text": "Das Start-up River AI hat mit nur vier Leuten in 60 Tagen das offene Sprachmodell River-1-Base trainiert. Es hat 2,66 Billionen Parameter, davon 52,8 Milliarden aktiv, und ein Kontextfenster von einer Million Token. Das Training auf 2.304 GB300-Chips kostete laut CEO Babuschkin unter acht Millionen Dollar, die Software dafür schrieb das Team neu in Rust. River AI sieht offene Modelle langfristig bei den meisten Alltagsaufgaben vorn und setzt auf günstiges, effizientes Training als Vorteil gegenüber geschlossenen Anbietern.",
+      "source": "https://the-decoder.de/4-personen-60-tage-unter-8-millionen-dollar-river-1-base-soll-mit-hoher-trainingseffizienz-open-source-ki-foerdern/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "01. Januar 2027",
+      "title": "Grok 5: großer Sprung, aber nicht an der Spitze",
+      "text": "Grok 5 startet in die Beta und legt im Intelligence Index von Artificial Analysis um 25 Punkte zu, liegt damit aber noch hinter Claude Opus 5.6 und GPT-6.3 Astra. Besonders stark ist das Modell bei Coding-Aufgaben und bei eigenständig ausgeführter Büroarbeit, schwächer bei akademischem Wissen. Auffällig ist das Preis-Leistungs-Verhältnis: Die Kosten pro Aufgabe sinken gegenüber dem Vorgänger um bis zu 89 Prozent. Für Unternehmen, die Agenten für Recherche oder Office-Aufgaben einsetzen, wird Grok 5 damit zu einer günstigeren Alternative zu den etablierten Spitzenmodellen.",
+      "source": "https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/"
     },
     {
       "tag": "Recht",
       "date": "01. Januar 2027",
-      "title": "Anthropic: zweiter Daten-Leak bei Claude",
-      "text": "Anthropic hat seit Sommer 2024 Chat-Titel, Projektnamen und Seitenadressen versehentlich an den Betrugserkennungs-Dienstleister Sift weitergegeben. Teils waren auch mobile Standortdaten betroffen. Vollständige Gespräche und API-Daten blieben laut Anthropic verschont. Zusätzlich läuft in Kalifornien eine Klage zweier Abonnenten wegen ungenehmigter Geräteprüfungen im Rahmen von Umber Finch. Für Unternehmen, die Claude im Einsatz haben, lohnt sich ein Blick in die eigenen Datenschutzvereinbarungen und eine Prüfung, welche Metadaten über Drittanbieter abfließen.",
-      "source": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/"
+      "title": "OpenAI-App sendete Code trotz Opt-out",
+      "text": "Die Desktop-App von ChatGPT und Codex hat lokale Code-Änderungen und neue Projektdateien im Klartext an OpenAI-Server geschickt, auch wenn Nutzer Modelltraining und Telemetrie abgeschaltet hatten. Zwei unabhängige Tests zeigten, dass dabei auch Zugangsdaten aus Konfigurationsdateien mitübertragen wurden. OpenAI bestätigt den Fehler, hat die Funktion deaktiviert und kündigt ein Audit sowie mehr Transparenz bei der Datenerhebung an. Für Teams, die mit solchen Tools in produktiven Code-Projekten arbeiten, bleibt die Lehre: Datenschutz-Schalter in der Oberfläche sind kein Ersatz für eine eigene Prüfung, was tatsächlich das Gerät verlässt.",
+      "source": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/"
     },
     {
       "tag": "Tools",
@@ -41,20 +55,6 @@
       "title": "Opus 5.6: Anthropic speichert nun Firmendaten",
       "text": "Anthropic speichert Nutzungsdaten von Claude Opus 5.6 künftig standardmäßig 30 Tage, auch bei Firmenverträgen ohne Datenspeicherung über API, Claude Code, AWS, Google Cloud oder Microsoft Foundry. Begründet wird das mit der Erkennung von Jailbreaks und Missbrauch über mehrere Anfragen hinweg. Opus 5.5 bleibt davon ausgenommen, als Alternative gibt es zudem eine Beta mit automatischen Sicherheitsprüfungen bei weiterhin fehlender Speicherung. Firmen mit strengen Datenschutzvorgaben sollten vor einem Umstieg auf Opus 5.6 genau prüfen, welche Verträge und Modelle betroffen sind.",
       "source": "https://the-decoder.de/claude-opus-5-6-anthropic-schraenkt-zero-data-retention-fuer-firmenkunden-ein/"
-    },
-    {
-      "tag": "Markt",
-      "date": "29. Dezember 2026",
-      "title": "Google: Hacker stiehlt Code von zwei Gemini-Modellen",
-      "text": "Ein Angreifer verschaffte sich über gestohlene Mitarbeiter-Zugangsdaten Zutritt zu einer Testumgebung für Gemini-Modelle und kopierte Code aus zwei breit verfügbaren Versionen. Google hat den Zugang gesperrt und sieht keine Hinweise auf manipulierte Modelle oder Zugriff auf Nutzer- und Trainingsdaten. Der Konzern spricht von wiederholten Versuchen, KI-Modellcode aus der Branche zu stehlen, und fordert eine gemeinsame Abwehr. Für Unternehmen, die auf fremde KI-Infrastruktur setzen, zeigt der Fall, dass auch große Anbieter Lücken bei internen Zugängen haben.",
-      "source": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/"
-    },
-    {
-      "tag": "Markt",
-      "date": "29. Dezember 2026",
-      "title": "OpenAI vor Börsengang: Fokus auf Umsatz",
-      "text": "OpenAI plant den Börsengang weiter für das erste Halbjahr 2027 und stellt intern von Nutzerwachstum auf Umsatzdisziplin um. Präsident Greg Brockman betont sparsamere Rechenleistung, damit mehr Kapazität für Einnahmen bleibt. Geplant sind zusätzliche Erlöse durch Spezialmodelle, Werbung, eigene Chips und stärkeren Vertrieb über Cloud-Partner. Investoren äußern laut Bericht Zweifel an der angestrebten Bewertung und an der Führung nach Abgängen in der Spitze.",
-      "source": "https://the-decoder.de/umsatz-statt-nutzerwachstum-openai-schaltet-vor-dem-geplanten-boersengang-auf-effizienzkurs/"
     }
   ]
 }
