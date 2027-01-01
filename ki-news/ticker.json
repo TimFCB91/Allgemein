@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "tag": "Recht",
+      "title": "OpenAI-App sendete Code trotz Opt-out"
+    },
+    {
+      "tag": "Recht",
+      "title": "Anthropic: zweiter Daten-Leak bei Claude"
+    },
+    {
       "tag": "Tools",
       "title": "Pangram: Ein Wort kippt KI-Urteil komplett"
     },
@@ -23,14 +31,6 @@
     {
       "tag": "Markt",
       "title": "OpenAI vor Börsengang: Fokus auf Umsatz"
-    },
-    {
-      "tag": "Tools",
-      "title": "Codex Cloud: iOS-Apps live im Browser testen"
-    },
-    {
-      "tag": "Agenten",
-      "title": "Microsoft: flexible Agenten-Teams schlagen feste"
     }
   ]
 }
