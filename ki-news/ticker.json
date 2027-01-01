@@ -2,11 +2,19 @@
   "items": [
     {
       "tag": "Recht",
-      "title": "OpenAI-App sendete Code trotz Opt-out"
+      "title": "Anthropic leitete Claude-Daten an Dritte weiter"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "River-1-Base: offenes Modell, knappes Budget"
+    },
+    {
+      "tag": "KI-Modelle",
+      "title": "Grok 5: großer Sprung, aber nicht an der Spitze"
     },
     {
       "tag": "Recht",
-      "title": "Anthropic: zweiter Daten-Leak bei Claude"
+      "title": "OpenAI-App sendete Code trotz Opt-out"
     },
     {
       "tag": "Tools",
@@ -23,14 +31,6 @@
     {
       "tag": "KI-Modelle",
       "title": "Opus 5.6: Anthropic speichert nun Firmendaten"
-    },
-    {
-      "tag": "Markt",
-      "title": "Google: Hacker stiehlt Code von zwei Gemini-Modellen"
-    },
-    {
-      "tag": "Markt",
-      "title": "OpenAI vor Börsengang: Fokus auf Umsatz"
     }
   ]
 }
