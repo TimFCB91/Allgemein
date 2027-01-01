@@ -1,0 +1,26 @@
+{
+  "lauf": "2027-01-01T19:00:25.749Z",
+  "eintraege": [
+    {
+      "tag": "Recht",
+      "date": "01. Januar 2027",
+      "title": "Anthropic leitete Claude-Daten an Dritte weiter",
+      "text": "Anthropic hat über zwei Jahre hinweg Chat-Titel und teils Standortdaten von Claude-Nutzern an den Fraud-Dienstleister Sift geschickt, nach eigenen Angaben unbeabsichtigt. Betroffen waren Web-, Desktop- und Mobile-App zwischen 2024 und 2026. Das Unternehmen lässt die Daten nun löschen und kündigt eine Prüfung aller Datenweitergaben an Drittanbieter an. Für Unternehmen, die Claude im Team einsetzen, lohnt sich jetzt ein genauer Blick in die eigenen Datenschutzvereinbarungen mit Anthropic.",
+      "source": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "01. Januar 2027",
+      "title": "River-1-Base: offenes Modell, knappes Budget",
+      "text": "Das Start-up River AI hat mit nur vier Leuten in 60 Tagen das offene Sprachmodell River-1-Base trainiert. Es hat 2,66 Billionen Parameter, davon 52,8 Milliarden aktiv, und ein Kontextfenster von einer Million Token. Das Training auf 2.304 GB300-Chips kostete laut CEO Babuschkin unter acht Millionen Dollar, die Software dafür schrieb das Team neu in Rust. River AI sieht offene Modelle langfristig bei den meisten Alltagsaufgaben vorn und setzt auf günstiges, effizientes Training als Vorteil gegenüber geschlossenen Anbietern.",
+      "source": "https://the-decoder.de/4-personen-60-tage-unter-8-millionen-dollar-river-1-base-soll-mit-hoher-trainingseffizienz-open-source-ki-foerdern/"
+    },
+    {
+      "tag": "KI-Modelle",
+      "date": "01. Januar 2027",
+      "title": "Grok 5: großer Sprung, aber nicht an der Spitze",
+      "text": "Grok 5 startet in die Beta und legt im Intelligence Index von Artificial Analysis um 25 Punkte zu, liegt damit aber noch hinter Claude Opus 5.6 und GPT-6.3 Astra. Besonders stark ist das Modell bei Coding-Aufgaben und bei eigenständig ausgeführter Büroarbeit, schwächer bei akademischem Wissen. Auffällig ist das Preis-Leistungs-Verhältnis: Die Kosten pro Aufgabe sinken gegenüber dem Vorgänger um bis zu 89 Prozent. Für Unternehmen, die Agenten für Recherche oder Office-Aufgaben einsetzen, wird Grok 5 damit zu einer günstigeren Alternative zu den etablierten Spitzenmodellen.",
+      "source": "https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/"
+    }
+  ]
+}
