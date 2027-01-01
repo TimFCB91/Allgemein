@@ -1,0 +1,19 @@
+{
+  "lauf": "2027-01-01T09:00:13.767Z",
+  "eintraege": [
+    {
+      "tag": "Recht",
+      "date": "01. Januar 2027",
+      "title": "OpenAI-App sendete Code trotz Opt-out",
+      "text": "Die Desktop-App von ChatGPT und Codex hat lokale Code-Änderungen und neue Projektdateien im Klartext an OpenAI-Server geschickt, auch wenn Nutzer Modelltraining und Telemetrie abgeschaltet hatten. Zwei unabhängige Tests zeigten, dass dabei auch Zugangsdaten aus Konfigurationsdateien mitübertragen wurden. OpenAI bestätigt den Fehler, hat die Funktion deaktiviert und kündigt ein Audit sowie mehr Transparenz bei der Datenerhebung an. Für Teams, die mit solchen Tools in produktiven Code-Projekten arbeiten, bleibt die Lehre: Datenschutz-Schalter in der Oberfläche sind kein Ersatz für eine eigene Prüfung, was tatsächlich das Gerät verlässt.",
+      "source": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/"
+    },
+    {
+      "tag": "Recht",
+      "date": "01. Januar 2027",
+      "title": "Anthropic: zweiter Daten-Leak bei Claude",
+      "text": "Anthropic hat seit Sommer 2024 Chat-Titel, Projektnamen und Seitenadressen versehentlich an den Betrugserkennungs-Dienstleister Sift weitergegeben. Teils waren auch mobile Standortdaten betroffen. Vollständige Gespräche und API-Daten blieben laut Anthropic verschont. Zusätzlich läuft in Kalifornien eine Klage zweier Abonnenten wegen ungenehmigter Geräteprüfungen im Rahmen von Umber Finch. Für Unternehmen, die Claude im Einsatz haben, lohnt sich ein Blick in die eigenen Datenschutzvereinbarungen und eine Prüfung, welche Metadaten über Drittanbieter abfließen.",
+      "source": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/"
+    }
+  ]
+}
