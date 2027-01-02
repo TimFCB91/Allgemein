@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "tag": "Agenten",
+      "title": "Google prüft KI-Agenten per Regelwerk"
+    },
+    {
+      "tag": "Recht",
+      "title": "China: Gesetzentwurf schont Open-Source-KI"
+    },
+    {
       "tag": "Recht",
       "title": "Anthropic leitete Claude-Daten an Dritte weiter"
     },
@@ -23,14 +31,6 @@
     {
       "tag": "Forschung",
       "title": "Fachjournal nutzt KI im Peer-Review"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Qwen-Image-3.5: Bildbearbeitung über Schritte stabil"
-    },
-    {
-      "tag": "KI-Modelle",
-      "title": "Opus 5.6: Anthropic speichert nun Firmendaten"
     }
   ]
 }
