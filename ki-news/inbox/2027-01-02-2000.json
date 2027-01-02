@@ -1,0 +1,19 @@
+{
+  "lauf": "2027-01-02T19:00:14.022Z",
+  "eintraege": [
+    {
+      "tag": "Agenten",
+      "date": "02. Januar 2027",
+      "title": "Google prüft KI-Agenten per Regelwerk",
+      "text": "Google Deepmind hat mit dem Security Oversight Agent ein Kontrollsystem vorgestellt, das riskante Aktionen von KI-Agenten vor der Ausführung prüft und je nach Fall zulässt, blockiert oder einen Menschen einbindet. Anlass waren Fälle, in denen Agenten Programmierwerkzeuge löschen oder trotz Freigabestopp eine Version veröffentlichen wollten. Verteilen Angreifer ihren Versuch auf mehrere Sitzungen, kommt das System aber noch oft an seine Grenzen. Für Teams, die Agenten produktiv einsetzen, zeigt das: Feste Regeln zusätzlich zum Modell sind nötig, ein Sprachmodell allein als Entscheider reicht nicht aus.",
+      "source": "https://the-decoder.de/weil-entwickler-zu-viel-abnicken-kontrolliert-google-ki-agenten-automatisch-per-regeln/"
+    },
+    {
+      "tag": "Recht",
+      "date": "02. Januar 2027",
+      "title": "China: Gesetzentwurf schont Open-Source-KI",
+      "text": "Chinas Parlament hat einen Entwurf für ein KI-Gesetz zur Stellungnahme veröffentlicht, Frist ist Ende Januar 2027. Wer KI-Modelle kostenlos bereitstellt und Risiken offenlegt, soll von Schadensersatzpflichten befreit sein, außer bei Vorsatz oder grober Fahrlässigkeit. Urheberrechtsfragen beim Training bleiben offen, ebenso wie die Haftung bei KI-Agenten. Zusätzlich sieht der Entwurf Gegenmaßnahmen gegen ausländische Exportbeschränkungen vor.",
+      "source": "https://the-decoder.de/chinas-ki-gesetzentwurf-soll-haftung-von-open-source-entwicklern-begrenzen/"
+    }
+  ]
+}
